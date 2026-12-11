@@ -1,0 +1,605 @@
+id,priority,kind,text,used_in,tone,voice
+almost-try-again,1,line,Almost! Try again.,All games: right/wrong answers,gentle,owl-en
+correct,1,line,Correct!,Typed-answer games,clear,owl-en
+great-listening,1,line,Great listening!,All games: tap-in-order,cheerful,owl-en
+great,1,line,Great!,Parrot Echo; All games: right/wrong answers; Starting quick check,cheerful,owl-en
+great-on-to-the-next-one,1,line,Great! On to the next one.,Today's practice,cheerful,owl-en
+ha-ha-good-talking,1,line,Ha ha! Good talking!,Parrot Echo,cheerful,owl-en
+here-is-a-hint,1,line,Here is a hint.,Hint button,helpful,owl-en
+here-is-one-to-try-again,1,line,Here is one to try again.,Review questions,gentle,owl-en
+here-is-the-right-answer,1,line,Here is the right answer.,All games: showing the answer,calm,owl-en
+here-is-the-right-order,1,line,Here is the right order.,Story Steps; All games: showing the order,calm,owl-en
+i-didnt-hear-you-try-again-a-bit-louder,1,line,"I didn't hear you. Try again, a bit louder.",Name It!,gentle,owl-en
+let-me-help-one-answer-is-gone-look-again,1,line,Let me help. One answer is gone. Look again.,Hint button,helpful,owl-en
+let-me-help-some-answers-are-gone-look-again,1,line,Let me help. Some answers are gone. Look again.,Hint button,helpful,owl-en
+listen-again,1,line,Listen again.,Sound Safari,clear,owl-en
+look-again,1,line,Look again.,Sorting games; Big and Small; Word Sort,gentle,owl-en
+morning-afternoon-evening-night,1,line,"Morning, afternoon, evening, night.",Treasure Map: Days,clear,owl-en
+nice,1,line,Nice!,Starting quick check,cheerful,owl-en
+not-enough,1,line,Not enough!,Build It: Make 10,gentle,owl-en
+not-quite,1,line,Not quite.,Spell the Picture,gentle,owl-en
+not-quite-here-is-a-hint,1,line,Not quite. Here is a hint.,Typed-answer games,helpful,owl-en
+not-quite-listen-again,1,line,Not quite. Listen again.,Spelling Bee,gentle,owl-en
+not-quite-try-again,1,line,Not quite. Try again.,Name It!; Spell the Picture; Typed-answer games,gentle,owl-en
+not-that-box,1,line,Not that box.,Sorting games,gentle,owl-en
+not-that-one-try-again,1,line,Not that one. Try again.,All games: right/wrong answers,gentle,owl-en
+not-that-word-yet-start-again-which-word-comes-first,1,line,Not that word yet. Start again. Which word comes first?,Sentence Builder,gentle,owl-en
+not-yet-read-them-again-what-happened-first,1,line,Not yet. Read them again. What happened first?,Story Steps,gentle,owl-en
+now-tap-check,1,line,Now tap Check.,Check-button games,clear,owl-en
+now-you-say-it,1,line,Now you say it.,Name It!,clear,owl-en
+okay-next-one,1,line,Okay! Next one.,Starting quick check,cheerful,owl-en
+oops-start-again,1,line,Oops! Start again.,Treasure Map: Numbers; Treasure Map: Days,gentle,owl-en
+oops-start-again-listen,1,line,Oops! Start again. Listen.,All games: tap-in-order,gentle,owl-en
+ready-set-go,1,line,"Ready, set, go!",Sprint games,cheerful,owl-en
+squawk-well-said,1,line,Squawk! Well said!,Parrot Echo,cheerful,owl-en
+stay-on-the-grey-line-try-again,1,line,Stay on the grey line. Try again.,Trace the Trail,gentle,owl-en
+super-speaking,1,line,Super speaking!,Parrot Echo,cheerful,owl-en
+thank-you-next-one,1,line,Thank you! Next one.,Starting quick check,cheerful,owl-en
+the-parrot-loves-it,1,line,The parrot loves it!,Parrot Echo,cheerful,owl-en
+think-again,1,line,Think again.,Opposites,clear,owl-en
+todays-practice-is-done,1,line,Today's practice is done!,Today's practice,clear,owl-en
+todays-practice-is-done-great-work,1,line,Today's practice is done! Great work.,Today's practice,clear,owl-en
+too-many,1,line,Too many!,Build It: Make 10,gentle,owl-en
+try-again,1,line,Try again.,All games: right/wrong answers; Number Order; Colours; Adding; Rhyme Rocket; Clap the Beat; First Sound Fishing; Missing Letter; Spell the Picture,gentle,owl-en
+watch-me,1,line,Watch me.,Hand help demo,helpful,owl-en
+well-done,1,line,Well done!,Parrot Echo; Sentence Builder; All games: right/wrong answers; Trace the Trail; Treasure Map: Days,cheerful,owl-en
+well-done-here-is-the-story,1,line,Well done! Here is the story.,Story Steps,cheerful,owl-en
+well-done-you-did-it-all,1,line,Well done! You did it all!,All games: tap-in-order,cheerful,owl-en
+yes,1,line,Yes!,Sorting games; All games: right/wrong answers; Starting quick check; Number Order; Shapes; Colours; Big and Small; Greater or Less; Telling Time; Fractions; Decimals; Tap What I Say; Sound Safari; Simon Says Tap; Rhyme Rocket; First Sound Fishing; Opposites; Word Sort; Letter Hunt; Caption Catch; Read and Answer; Missing Letter; Spell the Picture; Sort It: Heavy and Full; Sort It: Grammar; Owl's Market,cheerful,owl-en
+yes-all-done,1,line,Yes! All done!,All games: tap-in-order,cheerful,owl-en
+yes-great-pattern,1,line,Yes! Great pattern!,Patterns,cheerful,owl-en
+yes-it-is-light,1,line,Yes! It is light.,Sort It: Heavy and Full,cheerful,owl-en
+yes-it-is-longer,1,line,Yes! It is longer.,Sort It: Heavy and Full,cheerful,owl-en
+yes-it-is-shorter,1,line,Yes! It is shorter.,Sort It: Heavy and Full,cheerful,owl-en
+yes-it-is-taller,1,line,Yes! It is taller.,Sort It: Heavy and Full,cheerful,owl-en
+yes-less-than-half,1,line,Yes! Less than half.,Sort It: Heavy and Full,cheerful,owl-en
+yes-more-than-half,1,line,Yes! More than half.,Sort It: Heavy and Full,cheerful,owl-en
+yes-that-is-the-right-order,1,line,Yes! That is the right order.,Treasure Map: Days,cheerful,owl-en
+yes-that-one-is-different,1,line,Yes! That one is different.,Odd One Out,cheerful,owl-en
+yes-well-spotted,1,line,Yes! Well spotted.,Fix-It Doctor,cheerful,owl-en
+you-are-making-very-good-progress,1,line,You are making very good progress!,finishLevel,cheerful,owl-en
+you-built-it,1,line,You built it!,Building games,cheerful,owl-en
+you-can-play-it-again,1,line,You can play it again.,openGames,cheerful,owl-en
+you-finished-todays-practice,1,line,You finished today's practice.,openGames,cheerful,owl-en
+you-found-the-treasure,1,line,You found the treasure!,Treasure map games; Treasure Map: Numbers,cheerful,owl-en
+your-games-are-ready,1,line,Your games are ready.,Starting quick check; finishPlacement,cheerful,owl-en
+your-turn,1,line,Your turn!,Hand help demo,clear,owl-en
+a-boy-or-a-man-he,2,line,A boy or a man: he.,Sort It: Grammar,clear,owl-en
+a-circle-has-no-straight-sides,2,line,A circle has no straight sides.,Shapes,clear,owl-en
+a-girl-or-a-woman-she,2,line,A girl or a woman: she.,Sort It: Grammar,clear,owl-en
+add-them-up,2,line,Add them up.,Equal Groups,clear,owl-en
+add-up-the-coins-how-much-money-is-there,2,line,Add up the coins. How much money is there?,Coins and Change,clear,owl-en
+compare-them-one-by-one,2,line,Compare them one by one.,Big and Small,clear,owl-en
+count-the-coloured-parts-for-the-top-number-count-all-the-pa,2,line,Count the coloured parts for the top number. Count all the parts for the bottom number.,Fractions,clear,owl-en
+count-the-money-how-much-is-there,2,line,Count the money. How much is there?,Owl's Market,clear,owl-en
+count-the-tens-and-the-ones-what-number-is-it,2,line,Count the tens and the ones. What number is it?,Build It: Numbers,clear,owl-en
+count-the-tens-first-then-count-on-the-ones,2,line,"Count the tens first, then count on the ones.",Build It: Numbers,clear,owl-en
+count-them-one-by-one,2,line,Count them one by one.,Build It: Numbers,clear,owl-en
+count-what-is-left,2,line,Count what is left.,Plus and Minus,clear,owl-en
+do-we-say-a-or-an,2,line,"Do we say a, or an?",Sort It: Grammar,clear,owl-en
+each-picture-stands-for-a-number-find-the-missing-number,2,line,Each picture stands for a number. Find the missing number.,Brain Puzzles,clear,owl-en
+fewer-parts-means-bigger-parts,2,line,Fewer parts means bigger parts.,Fractions,clear,owl-en
+find-both-numbers-on-the-number-line-the-one-further-along-i,2,line,Find both numbers on the number line. The one further along is bigger.,More or Less,clear,owl-en
+find-the-middle-of-the-container-is-the-water-above-it-or-be,2,line,Find the middle of the container. Is the water above it or below it?,Sort It: Heavy and Full,clear,owl-en
+give-both-numbers-the-same-number-of-decimal-places-then-com,2,line,"Give both numbers the same number of decimal places, then compare.",Decimals,clear,owl-en
+good-reading,2,line,Good reading.,Yes or No Island,clear,owl-en
+how-many-altogether,2,line,How many altogether?,Adding; Equal Groups,clear,owl-en
+how-many-are-left,2,line,How many are left?,Taking Away,clear,owl-en
+how-many-blocks-each-tall-stick-is-ten,2,line,How many blocks? Each tall stick is ten.,Tens and Ones,clear,owl-en
+how-many-claps,2,line,How many claps?,Clap the Beat,clear,owl-en
+how-many-dots,2,line,How many dots?,Equal Groups,clear,owl-en
+how-many-dots-tap-the-number,2,line,How many dots? Tap the number.,Find the Number,clear,owl-en
+how-many-jumps,2,line,How many jumps?,skipHint,clear,owl-en
+how-many-more-make-100,2,line,How many more make 100?,Build It: Make 10,clear,owl-en
+how-many-tens-to-reach-100,2,line,How many tens to reach 100?,Build It: Make 10,clear,owl-en
+how-much-change-do-you-get,2,line,How much change do you get?,Owl's Market,clear,owl-en
+is-it-one-or-many,2,line,"Is it one, or many?",Sort It: Grammar,clear,owl-en
+is-the-green-stick-longer-or-shorter-than-the-grey-stick,2,line,Is the green stick longer or shorter than the grey stick?,Sort It: Heavy and Full,clear,owl-en
+is-the-green-tower-taller-or-shorter-than-the-grey-tower,2,line,Is the green tower taller or shorter than the grey tower?,Sort It: Heavy and Full,clear,owl-en
+it-is-about-more-than-one,2,line,It is about more than one.,Sort It: Grammar,clear,owl-en
+it-is-about-one,2,line,It is about one.,Sort It: Grammar,clear,owl-en
+it-reaches-the-middle,2,line,It reaches the middle.,Sort It: Heavy and Full,clear,owl-en
+it-reaches-the-top,2,line,It reaches the top.,Sort It: Heavy and Full,clear,owl-en
+learn-words-to-grow-flowers,2,line,Learn words to grow flowers!,openGarden,clear,owl-en
+lets-learn-english,2,line,Let's learn English.,openGames,clear,owl-en
+lets-match-them-one-to-one,2,line,Let's match them one to one.,More or Less,clear,owl-en
+lets-play-a-few-warm-up-questions,2,line,Let's play a few warm-up questions.,startPlacement,clear,owl-en
+lets-play,2,line,Let's play!,finishPlacement,clear,owl-en
+lets-put-one-dot-in-each-box,2,line,Let's put one dot in each box.,Find the Number,clear,owl-en
+lets-put-one-in-each-box,2,line,Let's put one in each box.,Adding,clear,owl-en
+lets-read-it-together,2,line,Let's read it together.,Caption Catch,helpful,owl-en
+lets-start-with-a-few-questions,2,line,Let's start with a few questions.,startStarting,clear,owl-en
+line-them-up-at-the-bottom-which-one-reaches-higher,2,line,Line them up at the bottom. Which one reaches higher?,Sort It: Heavy and Full,clear,owl-en
+line-them-up-at-the-start-which-one-goes-further,2,line,Line them up at the start. Which one goes further?,Sort It: Heavy and Full,clear,owl-en
+line-up-the-decimal-points-then-work-column-by-column,2,line,"Line up the decimal points, then work column by column.",decHint,clear,owl-en
+listen-carefully,2,line,Listen carefully.,Sound Safari,clear,owl-en
+listen,2,line,Listen!,Sound Safari,clear,owl-en
+look-at-both-as-pies-which-one-has-more-coloured,2,line,Look at both as pies. Which one has more coloured?,Fractions,clear,owl-en
+look-at-the-water,2,line,Look at the water.,Sort It: Heavy and Full,clear,owl-en
+look,2,line,Look.,Patterns,clear,owl-en
+make-a-sentence-tap-the-words-in-the-right-order,2,line,Make a sentence. Tap the words in the right order.,Sentence Builder,clear,owl-en
+many,2,line,Many.,Sort It: Grammar,clear,owl-en
+more-than-one-person-they,2,line,More than one person: they.,Sort It: Grammar,clear,owl-en
+move-the-others,2,line,Move the others.,Story Steps,clear,owl-en
+new-best,2,line,New best!,endSprint,clear,owl-en
+no-it-is-heavy,2,line,No! It is heavy.,Sort It: Heavy and Full,clear,owl-en
+now-put-them-together,2,line,Now put them together.,Plus and Minus,clear,owl-en
+only-count-the-ones-that-are-still-here,2,line,Only count the ones that are still here.,Taking Away,clear,owl-en
+pick-a-game,2,line,Pick a game.,openGames,clear,owl-en
+pick-a-level,2,line,Pick a level.,openLevels,clear,owl-en
+pick-the-sign,2,line,Pick the sign.,Greater or Less,clear,owl-en
+put-the-day-in-order,2,line,Put the day in order.,Treasure Map: Days,clear,owl-en
+put-the-times-of-day-in-order-start-with-the-morning,2,line,Put the times of day in order. Start with the morning.,Treasure Map: Days,clear,owl-en
+read-it-again-with-me,2,line,Read it again with me.,Yes or No Island,helpful,owl-en
+read-the-question-tap-yes-or-no,2,line,Read the question. Tap yes or no.,Yes or No Island,clear,owl-en
+read-the-sentences-put-them-in-the-boxes-in-story-order-what,2,line,Read the sentences. Put them in the boxes in story order. What happened first?,Story Steps,clear,owl-en
+read-the-story-again-carefully,2,line,Read the story again carefully.,Read and Answer,clear,owl-en
+read-the-story-then-answer-the-question,2,line,Read the story. Then answer the question.,Read and Answer,clear,owl-en
+read-the-words-then-tap-the-right-picture,2,line,Read the words. Then tap the right picture.,Caption Catch,clear,owl-en
+remember-the-order-of-operations,2,line,Remember the order of operations.,Order of Operations,clear,owl-en
+say-it-after-me,2,line,Say it after me.,Parrot Echo,clear,owl-en
+say-it-with-the-parrot,2,line,Say it with the parrot!,Parrot Echo,clear,owl-en
+say-the-word,2,line,Say the word.,Name It!,clear,owl-en
+start-with-the-biggest-coin-then-count-on,2,line,"Start with the biggest coin, then count on.",Owl's Market,clear,owl-en
+surprise,2,line,Surprise!,openGift,clear,owl-en
+tap-start-for-todays-practice,2,line,Tap start for today's practice.,openGames,clear,owl-en
+tap-todays-practice-or-pick-a-game,2,line,"Tap today's practice, or pick a game.",openGames,clear,owl-en
+the-ones-stay-the-same,2,line,The ones stay the same.,Build It: Numbers,clear,owl-en
+the-open-side-of-the-sign-faces-the-bigger-number,2,line,The open side of the sign faces the bigger number.,Greater or Less,clear,owl-en
+the-short-hand-shows-the-hour-the-long-hand-shows-the-minute,2,line,"The short hand shows the hour. The long hand shows the minutes. For the long hand, each number is 5 minutes.",Telling Time,clear,owl-en
+the-side-with-extra-ones-has-more,2,line,The side with extra ones has more.,More or Less,clear,owl-en
+there-is-no-water,2,line,There is no water.,Sort It: Heavy and Full,clear,owl-en
+these-ones-go-together-with-the-one-you-picked-which-one-is,2,line,These ones go together with the one you picked. Which one is different?,Odd One Out,clear,owl-en
+they-do-not-sound-the-same-at-the-end,2,line,They do not sound the same at the end.,Rhyme Rocket,clear,owl-en
+they-rhyme,2,line,They rhyme.,Rhyme Rocket,clear,owl-en
+they-start-with-different-sounds,2,line,They start with different sounds.,First Sound Fishing,clear,owl-en
+they-start-with-the-same-sound,2,line,They start with the same sound.,First Sound Fishing,clear,owl-en
+three-of-them-rhyme-which-one-does-not-rhyme,2,line,Three of them rhyme. Which one does not rhyme?,Rhyme Rocket,clear,owl-en
+type-it-once-more,2,line,Type it once more.,Spelling Bee,clear,owl-en
+what-comes-next,2,line,What comes next?,Patterns,clear,owl-en
+what-do-we-do-first,2,line,What do we do first?,Treasure Map: Days,clear,owl-en
+what-fraction-of-the-circle-is-shaded,2,line,What fraction of the circle is shaded?,Fractions,clear,owl-en
+what-goes-in-the-empty-spot,2,line,What goes in the empty spot?,Patterns,clear,owl-en
+what-happened-first,2,line,What happened first?,Story Steps,clear,owl-en
+what-is-the-missing-number,2,line,What is the missing number?,Missing Number,clear,owl-en
+what-number-comes-next-in-the-pattern,2,line,What number comes next in the pattern?,Number Patterns,clear,owl-en
+what-number-comes-next,2,line,What number comes next?,Number Jumps,clear,owl-en
+which-fraction-is-bigger,2,line,Which fraction is bigger?,Fractions,clear,owl-en
+which-number-is-bigger,2,line,Which number is bigger?,Decimals,clear,owl-en
+which-one-can-you-buy,2,line,Which one can you buy?,Owl's Market,clear,owl-en
+which-one-does-not-belong,2,line,Which one does not belong?,Word Sort,clear,owl-en
+which-one-is-different,2,line,Which one is different?,Odd One Out,clear,owl-en
+which-picture-is-missing-from-the-pattern,2,line,Which picture is missing from the pattern?,Patterns,clear,owl-en
+which-sentence-is-written-correctly,2,line,Which sentence is written correctly?,Fix-It Doctor,clear,owl-en
+who-is-it-about,2,line,Who is it about?,Sort It: Grammar,clear,owl-en
+0,3,number,0.,Numbers (said alone),clear,owl-en
+1,3,number,1.,Numbers (said alone),clear,owl-en
+10,3,number,10.,Numbers (said alone),clear,owl-en
+100,3,number,100.,Numbers (said alone),clear,owl-en
+11,3,number,11.,Numbers (said alone),clear,owl-en
+12,3,number,12.,Numbers (said alone),clear,owl-en
+13,3,number,13.,Numbers (said alone),clear,owl-en
+14,3,number,14.,Numbers (said alone),clear,owl-en
+15,3,number,15.,Numbers (said alone),clear,owl-en
+16,3,number,16.,Numbers (said alone),clear,owl-en
+17,3,number,17.,Numbers (said alone),clear,owl-en
+18,3,number,18.,Numbers (said alone),clear,owl-en
+19,3,number,19.,Numbers (said alone),clear,owl-en
+2,3,number,2.,Numbers (said alone),clear,owl-en
+20,3,number,20.,Numbers (said alone),clear,owl-en
+3,3,number,3.,Numbers (said alone),clear,owl-en
+30,3,number,30.,Numbers (said alone),clear,owl-en
+4,3,number,4.,Numbers (said alone),clear,owl-en
+40,3,number,40.,Numbers (said alone),clear,owl-en
+5,3,number,5.,Numbers (said alone),clear,owl-en
+50,3,number,50.,Numbers (said alone),clear,owl-en
+6,3,number,6.,Numbers (said alone),clear,owl-en
+60,3,number,60.,Numbers (said alone),clear,owl-en
+7,3,number,7.,Numbers (said alone),clear,owl-en
+70,3,number,70.,Numbers (said alone),clear,owl-en
+8,3,number,8.,Numbers (said alone),clear,owl-en
+80,3,number,80.,Numbers (said alone),clear,owl-en
+9,3,number,9.,Numbers (said alone),clear,owl-en
+90,3,number,90.,Numbers (said alone),clear,owl-en
+apple,3,word,apple.,English picture games (word said alone),clear,owl-en
+arm,3,word,arm.,English picture games (word said alone),clear,owl-en
+baby,3,word,baby.,English picture games (word said alone),clear,owl-en
+bag,3,word,bag.,English picture games (word said alone),clear,owl-en
+bajaj,3,word,bajaj.,English picture games (word said alone),clear,owl-en
+ball,3,word,ball.,English picture games (word said alone),clear,owl-en
+banana,3,word,banana.,English picture games (word said alone),clear,owl-en
+bed,3,word,bed.,English picture games (word said alone),clear,owl-en
+bike,3,word,bike.,English picture games (word said alone),clear,owl-en
+bird,3,word,bird.,English picture games (word said alone),clear,owl-en
+black,3,word,black.,Colours,clear,owl-en
+blue,3,word,blue.,Colours,clear,owl-en
+boat,3,word,boat.,English picture games (word said alone),clear,owl-en
+book,3,word,book.,English picture games (word said alone),clear,owl-en
+boy,3,word,boy.,English picture games (word said alone),clear,owl-en
+bread,3,word,bread.,English picture games (word said alone),clear,owl-en
+broom,3,word,broom.,English picture games (word said alone),clear,owl-en
+brown,3,word,brown.,Colours,clear,owl-en
+bus,3,word,bus.,English picture games (word said alone),clear,owl-en
+cake,3,word,cake.,English picture games (word said alone),clear,owl-en
+camel,3,word,camel.,English picture games (word said alone),clear,owl-en
+cap,3,word,cap.,English picture games (word said alone),clear,owl-en
+car,3,word,car.,English picture games (word said alone),clear,owl-en
+carrot,3,word,carrot.,English picture games (word said alone),clear,owl-en
+cat,3,word,cat.,English picture games (word said alone),clear,owl-en
+chair,3,word,chair.,English picture games (word said alone),clear,owl-en
+circle,3,word,circle.,Shapes,clear,owl-en
+clapping,3,word,clapping.,English picture games (word said alone),clear,owl-en
+climbing,3,word,climbing.,English picture games (word said alone),clear,owl-en
+clock,3,word,clock.,English picture games (word said alone),clear,owl-en
+coat,3,word,coat.,English picture games (word said alone),clear,owl-en
+cow,3,word,cow.,English picture games (word said alone),clear,owl-en
+crying,3,word,crying.,English picture games (word said alone),clear,owl-en
+cup,3,word,cup.,English picture games (word said alone),clear,owl-en
+dancing,3,word,dancing.,English picture games (word said alone),clear,owl-en
+doctor,3,word,doctor.,English picture games (word said alone),clear,owl-en
+dog,3,word,dog.,English picture games (word said alone),clear,owl-en
+door,3,word,door.,English picture games (word said alone),clear,owl-en
+dress,3,word,dress.,English picture games (word said alone),clear,owl-en
+drinking,3,word,drinking.,English picture games (word said alone),clear,owl-en
+duck,3,word,duck.,English picture games (word said alone),clear,owl-en
+ear,3,word,ear.,English picture games (word said alone),clear,owl-en
+eating,3,word,eating.,English picture games (word said alone),clear,owl-en
+egg,3,word,egg.,English picture games (word said alone),clear,owl-en
+elephant,3,word,elephant.,English picture games (word said alone),clear,owl-en
+eye,3,word,eye.,English picture games (word said alone),clear,owl-en
+father,3,word,father.,English picture games (word said alone),clear,owl-en
+finger,3,word,finger.,English picture games (word said alone),clear,owl-en
+fish,3,word,fish.,English picture games (word said alone),clear,owl-en
+flower,3,word,flower.,English picture games (word said alone),clear,owl-en
+foot,3,word,foot.,English picture games (word said alone),clear,owl-en
+frog,3,word,frog.,English picture games (word said alone),clear,owl-en
+girl,3,word,girl.,English picture games (word said alone),clear,owl-en
+glasses,3,word,glasses.,English picture games (word said alone),clear,owl-en
+gloves,3,word,gloves.,English picture games (word said alone),clear,owl-en
+goat,3,word,goat.,English picture games (word said alone),clear,owl-en
+grandfather,3,word,grandfather.,English picture games (word said alone),clear,owl-en
+grandmother,3,word,grandmother.,English picture games (word said alone),clear,owl-en
+green,3,word,green.,Colours,clear,owl-en
+grey,3,word,grey.,Colours,clear,owl-en
+hand,3,word,hand.,English picture games (word said alone),clear,owl-en
+heart,3,word,heart.,English picture games (word said alone); Shapes,clear,owl-en
+hen,3,word,hen.,English picture games (word said alone),clear,owl-en
+hexagon,3,word,hexagon.,Shapes,clear,owl-en
+horse,3,word,horse.,English picture games (word said alone),clear,owl-en
+house,3,word,house.,English picture games (word said alone),clear,owl-en
+key,3,word,key.,English picture games (word said alone),clear,owl-en
+laughing,3,word,laughing.,English picture games (word said alone),clear,owl-en
+leg,3,word,leg.,English picture games (word said alone),clear,owl-en
+lemon,3,word,lemon.,English picture games (word said alone),clear,owl-en
+lion,3,word,lion.,English picture games (word said alone),clear,owl-en
+mango,3,word,mango.,English picture games (word said alone),clear,owl-en
+meat,3,word,meat.,English picture games (word said alone),clear,owl-en
+milk,3,word,milk.,English picture games (word said alone),clear,owl-en
+monkey,3,word,monkey.,English picture games (word said alone),clear,owl-en
+moon,3,word,moon.,English picture games (word said alone),clear,owl-en
+mother,3,word,mother.,English picture games (word said alone),clear,owl-en
+mountain,3,word,mountain.,English picture games (word said alone),clear,owl-en
+mouth,3,word,mouth.,English picture games (word said alone),clear,owl-en
+nose,3,word,nose.,English picture games (word said alone),clear,owl-en
+orange,3,word,orange.,English picture games (word said alone); Colours,clear,owl-en
+oval,3,word,oval.,Shapes,clear,owl-en
+pentagon,3,word,pentagon.,Shapes,clear,owl-en
+phone,3,word,phone.,English picture games (word said alone),clear,owl-en
+pink,3,word,pink.,Colours,clear,owl-en
+plane,3,word,plane.,English picture games (word said alone),clear,owl-en
+plate,3,word,plate.,English picture games (word said alone),clear,owl-en
+police-officer,3,word,police officer.,English picture games (word said alone),clear,owl-en
+purple,3,word,purple.,Colours,clear,owl-en
+rabbit,3,word,rabbit.,English picture games (word said alone),clear,owl-en
+rain,3,word,rain.,English picture games (word said alone),clear,owl-en
+rectangle,3,word,rectangle.,Shapes,clear,owl-en
+red,3,word,red.,Colours,clear,owl-en
+rice,3,word,rice.,English picture games (word said alone),clear,owl-en
+ring,3,word,ring.,English picture games (word said alone),clear,owl-en
+running,3,word,running.,English picture games (word said alone),clear,owl-en
+scarf,3,word,scarf.,English picture games (word said alone),clear,owl-en
+school,3,word,school.,English picture games (word said alone),clear,owl-en
+sea,3,word,sea.,English picture games (word said alone),clear,owl-en
+sheep,3,word,sheep.,English picture games (word said alone),clear,owl-en
+shirt,3,word,shirt.,English picture games (word said alone),clear,owl-en
+shoe,3,word,shoe.,English picture games (word said alone),clear,owl-en
+singing,3,word,singing.,English picture games (word said alone),clear,owl-en
+sleeping,3,word,sleeping.,English picture games (word said alone),clear,owl-en
+soap,3,word,soap.,English picture games (word said alone),clear,owl-en
+sock,3,word,sock.,English picture games (word said alone),clear,owl-en
+spoon,3,word,spoon.,English picture games (word said alone),clear,owl-en
+square,3,word,square.,Shapes,clear,owl-en
+star,3,word,star.,English picture games (word said alone); Shapes,clear,owl-en
+sun,3,word,sun.,English picture games (word said alone),clear,owl-en
+swimming,3,word,swimming.,English picture games (word said alone),clear,owl-en
+tea,3,word,tea.,English picture games (word said alone),clear,owl-en
+teacher,3,word,teacher.,English picture games (word said alone),clear,owl-en
+television,3,word,television.,English picture games (word said alone),clear,owl-en
+thinking,3,word,thinking.,English picture games (word said alone),clear,owl-en
+tomato,3,word,tomato.,English picture games (word said alone),clear,owl-en
+tongue,3,word,tongue.,English picture games (word said alone),clear,owl-en
+tooth,3,word,tooth.,English picture games (word said alone),clear,owl-en
+train,3,word,train.,English picture games (word said alone),clear,owl-en
+tree,3,word,tree.,English picture games (word said alone),clear,owl-en
+triangle,3,word,triangle.,Shapes,clear,owl-en
+trousers,3,word,trousers.,English picture games (word said alone),clear,owl-en
+umbrella,3,word,umbrella.,English picture games (word said alone),clear,owl-en
+walking,3,word,walking.,English picture games (word said alone),clear,owl-en
+water,3,word,water.,English picture games (word said alone),clear,owl-en
+watermelon,3,word,watermelon.,English picture games (word said alone),clear,owl-en
+waving,3,word,waving.,English picture games (word said alone),clear,owl-en
+writing,3,word,writing.,English picture games (word said alone),clear,owl-en
+yellow,3,word,yellow.,Colours,clear,owl-en
+find-the-apple,4,word sentence,Find the apple.,English: Listen and tap,clear,owl-en
+find-the-arm,4,word sentence,Find the arm.,English: Listen and tap,clear,owl-en
+find-the-baby,4,word sentence,Find the baby.,English: Listen and tap,clear,owl-en
+find-the-bag,4,word sentence,Find the bag.,English: Listen and tap,clear,owl-en
+find-the-bajaj,4,word sentence,Find the bajaj.,English: Listen and tap,clear,owl-en
+find-the-ball,4,word sentence,Find the ball.,English: Listen and tap,clear,owl-en
+find-the-banana,4,word sentence,Find the banana.,English: Listen and tap,clear,owl-en
+find-the-bed,4,word sentence,Find the bed.,English: Listen and tap,clear,owl-en
+find-the-bike,4,word sentence,Find the bike.,English: Listen and tap,clear,owl-en
+find-the-bird,4,word sentence,Find the bird.,English: Listen and tap,clear,owl-en
+find-the-boat,4,word sentence,Find the boat.,English: Listen and tap,clear,owl-en
+find-the-book,4,word sentence,Find the book.,English: Listen and tap,clear,owl-en
+find-the-boy,4,word sentence,Find the boy.,English: Listen and tap,clear,owl-en
+find-the-bread,4,word sentence,Find the bread.,English: Listen and tap,clear,owl-en
+find-the-broom,4,word sentence,Find the broom.,English: Listen and tap,clear,owl-en
+find-the-bus,4,word sentence,Find the bus.,English: Listen and tap,clear,owl-en
+find-the-cake,4,word sentence,Find the cake.,English: Listen and tap,clear,owl-en
+find-the-camel,4,word sentence,Find the camel.,English: Listen and tap,clear,owl-en
+find-the-cap,4,word sentence,Find the cap.,English: Listen and tap,clear,owl-en
+find-the-car,4,word sentence,Find the car.,English: Listen and tap,clear,owl-en
+find-the-carrot,4,word sentence,Find the carrot.,English: Listen and tap,clear,owl-en
+find-the-cat,4,word sentence,Find the cat.,English: Listen and tap,clear,owl-en
+find-the-chair,4,word sentence,Find the chair.,English: Listen and tap,clear,owl-en
+find-the-circle,4,word sentence,Find the circle.,Shapes,clear,owl-en
+find-the-clock,4,word sentence,Find the clock.,English: Listen and tap,clear,owl-en
+find-the-coat,4,word sentence,Find the coat.,English: Listen and tap,clear,owl-en
+find-the-colour-black,4,word sentence,Find the colour black.,Colours,clear,owl-en
+find-the-colour-blue,4,word sentence,Find the colour blue.,Colours,clear,owl-en
+find-the-colour-brown,4,word sentence,Find the colour brown.,Colours,clear,owl-en
+find-the-colour-green,4,word sentence,Find the colour green.,Colours,clear,owl-en
+find-the-colour-grey,4,word sentence,Find the colour grey.,Colours,clear,owl-en
+find-the-colour-orange,4,word sentence,Find the colour orange.,Colours,clear,owl-en
+find-the-colour-pink,4,word sentence,Find the colour pink.,Colours,clear,owl-en
+find-the-colour-purple,4,word sentence,Find the colour purple.,Colours,clear,owl-en
+find-the-colour-red,4,word sentence,Find the colour red.,Colours,clear,owl-en
+find-the-colour-yellow,4,word sentence,Find the colour yellow.,Colours,clear,owl-en
+find-the-cow,4,word sentence,Find the cow.,English: Listen and tap,clear,owl-en
+find-the-cup,4,word sentence,Find the cup.,English: Listen and tap,clear,owl-en
+find-the-doctor,4,word sentence,Find the doctor.,English: Listen and tap,clear,owl-en
+find-the-dog,4,word sentence,Find the dog.,English: Listen and tap,clear,owl-en
+find-the-door,4,word sentence,Find the door.,English: Listen and tap,clear,owl-en
+find-the-dress,4,word sentence,Find the dress.,English: Listen and tap,clear,owl-en
+find-the-duck,4,word sentence,Find the duck.,English: Listen and tap,clear,owl-en
+find-the-ear,4,word sentence,Find the ear.,English: Listen and tap,clear,owl-en
+find-the-egg,4,word sentence,Find the egg.,English: Listen and tap,clear,owl-en
+find-the-elephant,4,word sentence,Find the elephant.,English: Listen and tap,clear,owl-en
+find-the-eye,4,word sentence,Find the eye.,English: Listen and tap,clear,owl-en
+find-the-father,4,word sentence,Find the father.,English: Listen and tap,clear,owl-en
+find-the-finger,4,word sentence,Find the finger.,English: Listen and tap,clear,owl-en
+find-the-fish,4,word sentence,Find the fish.,English: Listen and tap,clear,owl-en
+find-the-flower,4,word sentence,Find the flower.,English: Listen and tap,clear,owl-en
+find-the-foot,4,word sentence,Find the foot.,English: Listen and tap,clear,owl-en
+find-the-frog,4,word sentence,Find the frog.,English: Listen and tap,clear,owl-en
+find-the-girl,4,word sentence,Find the girl.,English: Listen and tap,clear,owl-en
+find-the-glasses,4,word sentence,Find the glasses.,English: Listen and tap,clear,owl-en
+find-the-gloves,4,word sentence,Find the gloves.,English: Listen and tap,clear,owl-en
+find-the-goat,4,word sentence,Find the goat.,English: Listen and tap,clear,owl-en
+find-the-grandfather,4,word sentence,Find the grandfather.,English: Listen and tap,clear,owl-en
+find-the-grandmother,4,word sentence,Find the grandmother.,English: Listen and tap,clear,owl-en
+find-the-hand,4,word sentence,Find the hand.,English: Listen and tap,clear,owl-en
+find-the-heart,4,word sentence,Find the heart.,English: Listen and tap; Shapes,clear,owl-en
+find-the-hen,4,word sentence,Find the hen.,English: Listen and tap,clear,owl-en
+find-the-hexagon,4,word sentence,Find the hexagon.,Shapes,clear,owl-en
+find-the-horse,4,word sentence,Find the horse.,English: Listen and tap,clear,owl-en
+find-the-house,4,word sentence,Find the house.,English: Listen and tap,clear,owl-en
+find-the-key,4,word sentence,Find the key.,English: Listen and tap,clear,owl-en
+find-the-leg,4,word sentence,Find the leg.,English: Listen and tap,clear,owl-en
+find-the-lemon,4,word sentence,Find the lemon.,English: Listen and tap,clear,owl-en
+find-the-lion,4,word sentence,Find the lion.,English: Listen and tap,clear,owl-en
+find-the-mango,4,word sentence,Find the mango.,English: Listen and tap,clear,owl-en
+find-the-meat,4,word sentence,Find the meat.,English: Listen and tap,clear,owl-en
+find-the-milk,4,word sentence,Find the milk.,English: Listen and tap,clear,owl-en
+find-the-monkey,4,word sentence,Find the monkey.,English: Listen and tap,clear,owl-en
+find-the-moon,4,word sentence,Find the moon.,English: Listen and tap,clear,owl-en
+find-the-mother,4,word sentence,Find the mother.,English: Listen and tap,clear,owl-en
+find-the-mountain,4,word sentence,Find the mountain.,English: Listen and tap,clear,owl-en
+find-the-mouth,4,word sentence,Find the mouth.,English: Listen and tap,clear,owl-en
+find-the-nose,4,word sentence,Find the nose.,English: Listen and tap,clear,owl-en
+find-the-number-1,4,word sentence,Find the number 1.,Find the Number,clear,owl-en
+find-the-number-10,4,word sentence,Find the number 10.,Find the Number,clear,owl-en
+find-the-number-11,4,word sentence,Find the number 11.,Find the Number,clear,owl-en
+find-the-number-12,4,word sentence,Find the number 12.,Find the Number,clear,owl-en
+find-the-number-13,4,word sentence,Find the number 13.,Find the Number,clear,owl-en
+find-the-number-14,4,word sentence,Find the number 14.,Find the Number,clear,owl-en
+find-the-number-15,4,word sentence,Find the number 15.,Find the Number,clear,owl-en
+find-the-number-16,4,word sentence,Find the number 16.,Find the Number,clear,owl-en
+find-the-number-17,4,word sentence,Find the number 17.,Find the Number,clear,owl-en
+find-the-number-18,4,word sentence,Find the number 18.,Find the Number,clear,owl-en
+find-the-number-19,4,word sentence,Find the number 19.,Find the Number,clear,owl-en
+find-the-number-2,4,word sentence,Find the number 2.,Find the Number,clear,owl-en
+find-the-number-20,4,word sentence,Find the number 20.,Find the Number,clear,owl-en
+find-the-number-3,4,word sentence,Find the number 3.,Find the Number,clear,owl-en
+find-the-number-4,4,word sentence,Find the number 4.,Find the Number,clear,owl-en
+find-the-number-5,4,word sentence,Find the number 5.,Find the Number,clear,owl-en
+find-the-number-6,4,word sentence,Find the number 6.,Find the Number,clear,owl-en
+find-the-number-7,4,word sentence,Find the number 7.,Find the Number,clear,owl-en
+find-the-number-8,4,word sentence,Find the number 8.,Find the Number,clear,owl-en
+find-the-number-9,4,word sentence,Find the number 9.,Find the Number,clear,owl-en
+find-the-orange,4,word sentence,Find the orange.,English: Listen and tap,clear,owl-en
+find-the-oval,4,word sentence,Find the oval.,Shapes,clear,owl-en
+find-the-pentagon,4,word sentence,Find the pentagon.,Shapes,clear,owl-en
+find-the-phone,4,word sentence,Find the phone.,English: Listen and tap,clear,owl-en
+find-the-plane,4,word sentence,Find the plane.,English: Listen and tap,clear,owl-en
+find-the-plate,4,word sentence,Find the plate.,English: Listen and tap,clear,owl-en
+find-the-police-officer,4,word sentence,Find the police officer.,English: Listen and tap,clear,owl-en
+find-the-rabbit,4,word sentence,Find the rabbit.,English: Listen and tap,clear,owl-en
+find-the-rain,4,word sentence,Find the rain.,English: Listen and tap,clear,owl-en
+find-the-rectangle,4,word sentence,Find the rectangle.,Shapes,clear,owl-en
+find-the-rice,4,word sentence,Find the rice.,English: Listen and tap,clear,owl-en
+find-the-ring,4,word sentence,Find the ring.,English: Listen and tap,clear,owl-en
+find-the-scarf,4,word sentence,Find the scarf.,English: Listen and tap,clear,owl-en
+find-the-school,4,word sentence,Find the school.,English: Listen and tap,clear,owl-en
+find-the-sea,4,word sentence,Find the sea.,English: Listen and tap,clear,owl-en
+find-the-sheep,4,word sentence,Find the sheep.,English: Listen and tap,clear,owl-en
+find-the-shirt,4,word sentence,Find the shirt.,English: Listen and tap,clear,owl-en
+find-the-shoe,4,word sentence,Find the shoe.,English: Listen and tap,clear,owl-en
+find-the-soap,4,word sentence,Find the soap.,English: Listen and tap,clear,owl-en
+find-the-sock,4,word sentence,Find the sock.,English: Listen and tap,clear,owl-en
+find-the-spoon,4,word sentence,Find the spoon.,English: Listen and tap,clear,owl-en
+find-the-square,4,word sentence,Find the square.,Shapes,clear,owl-en
+find-the-star,4,word sentence,Find the star.,English: Listen and tap; Shapes,clear,owl-en
+find-the-sun,4,word sentence,Find the sun.,English: Listen and tap,clear,owl-en
+find-the-tea,4,word sentence,Find the tea.,English: Listen and tap,clear,owl-en
+find-the-teacher,4,word sentence,Find the teacher.,English: Listen and tap,clear,owl-en
+find-the-television,4,word sentence,Find the television.,English: Listen and tap,clear,owl-en
+find-the-tomato,4,word sentence,Find the tomato.,English: Listen and tap,clear,owl-en
+find-the-tongue,4,word sentence,Find the tongue.,English: Listen and tap,clear,owl-en
+find-the-tooth,4,word sentence,Find the tooth.,English: Listen and tap,clear,owl-en
+find-the-train,4,word sentence,Find the train.,English: Listen and tap,clear,owl-en
+find-the-tree,4,word sentence,Find the tree.,English: Listen and tap,clear,owl-en
+find-the-triangle,4,word sentence,Find the triangle.,Shapes,clear,owl-en
+find-the-trousers,4,word sentence,Find the trousers.,English: Listen and tap,clear,owl-en
+find-the-umbrella,4,word sentence,Find the umbrella.,English: Listen and tap,clear,owl-en
+find-the-water,4,word sentence,Find the water.,English: Listen and tap,clear,owl-en
+find-the-watermelon,4,word sentence,Find the watermelon.,English: Listen and tap,clear,owl-en
+that-is-black,4,word sentence,That is black.,Colours,gentle,owl-en
+that-is-blue,4,word sentence,That is blue.,Colours,gentle,owl-en
+that-is-brown,4,word sentence,That is brown.,Colours,gentle,owl-en
+that-is-clapping,4,word sentence,That is clapping.,English: after a wrong tap,gentle,owl-en
+that-is-climbing,4,word sentence,That is climbing.,English: after a wrong tap,gentle,owl-en
+that-is-crying,4,word sentence,That is crying.,English: after a wrong tap,gentle,owl-en
+that-is-dancing,4,word sentence,That is dancing.,English: after a wrong tap,gentle,owl-en
+that-is-drinking,4,word sentence,That is drinking.,English: after a wrong tap,gentle,owl-en
+that-is-eating,4,word sentence,That is eating.,English: after a wrong tap,gentle,owl-en
+that-is-green,4,word sentence,That is green.,Colours,gentle,owl-en
+that-is-grey,4,word sentence,That is grey.,Colours,gentle,owl-en
+that-is-laughing,4,word sentence,That is laughing.,English: after a wrong tap,gentle,owl-en
+that-is-orange,4,word sentence,That is orange.,Colours,gentle,owl-en
+that-is-pink,4,word sentence,That is pink.,Colours,gentle,owl-en
+that-is-purple,4,word sentence,That is purple.,Colours,gentle,owl-en
+that-is-red,4,word sentence,That is red.,Colours,gentle,owl-en
+that-is-running,4,word sentence,That is running.,English: after a wrong tap,gentle,owl-en
+that-is-singing,4,word sentence,That is singing.,English: after a wrong tap,gentle,owl-en
+that-is-sleeping,4,word sentence,That is sleeping.,English: after a wrong tap,gentle,owl-en
+that-is-swimming,4,word sentence,That is swimming.,English: after a wrong tap,gentle,owl-en
+that-is-the-apple,4,word sentence,That is the apple.,English: after a wrong tap,gentle,owl-en
+that-is-the-arm,4,word sentence,That is the arm.,English: after a wrong tap,gentle,owl-en
+that-is-the-baby,4,word sentence,That is the baby.,English: after a wrong tap,gentle,owl-en
+that-is-the-bag,4,word sentence,That is the bag.,English: after a wrong tap,gentle,owl-en
+that-is-the-bajaj,4,word sentence,That is the bajaj.,English: after a wrong tap,gentle,owl-en
+that-is-the-ball,4,word sentence,That is the ball.,English: after a wrong tap,gentle,owl-en
+that-is-the-banana,4,word sentence,That is the banana.,English: after a wrong tap,gentle,owl-en
+that-is-the-bed,4,word sentence,That is the bed.,English: after a wrong tap,gentle,owl-en
+that-is-the-bike,4,word sentence,That is the bike.,English: after a wrong tap,gentle,owl-en
+that-is-the-bird,4,word sentence,That is the bird.,English: after a wrong tap,gentle,owl-en
+that-is-the-boat,4,word sentence,That is the boat.,English: after a wrong tap,gentle,owl-en
+that-is-the-book,4,word sentence,That is the book.,English: after a wrong tap,gentle,owl-en
+that-is-the-boy,4,word sentence,That is the boy.,English: after a wrong tap,gentle,owl-en
+that-is-the-bread,4,word sentence,That is the bread.,English: after a wrong tap,gentle,owl-en
+that-is-the-broom,4,word sentence,That is the broom.,English: after a wrong tap,gentle,owl-en
+that-is-the-bus,4,word sentence,That is the bus.,English: after a wrong tap,gentle,owl-en
+that-is-the-cake,4,word sentence,That is the cake.,English: after a wrong tap,gentle,owl-en
+that-is-the-camel,4,word sentence,That is the camel.,English: after a wrong tap,gentle,owl-en
+that-is-the-cap,4,word sentence,That is the cap.,English: after a wrong tap,gentle,owl-en
+that-is-the-car,4,word sentence,That is the car.,English: after a wrong tap,gentle,owl-en
+that-is-the-carrot,4,word sentence,That is the carrot.,English: after a wrong tap,gentle,owl-en
+that-is-the-cat,4,word sentence,That is the cat.,English: after a wrong tap,gentle,owl-en
+that-is-the-chair,4,word sentence,That is the chair.,English: after a wrong tap,gentle,owl-en
+that-is-the-clock,4,word sentence,That is the clock.,English: after a wrong tap,gentle,owl-en
+that-is-the-coat,4,word sentence,That is the coat.,English: after a wrong tap,gentle,owl-en
+that-is-the-cow,4,word sentence,That is the cow.,English: after a wrong tap,gentle,owl-en
+that-is-the-cup,4,word sentence,That is the cup.,English: after a wrong tap,gentle,owl-en
+that-is-the-doctor,4,word sentence,That is the doctor.,English: after a wrong tap,gentle,owl-en
+that-is-the-dog,4,word sentence,That is the dog.,English: after a wrong tap,gentle,owl-en
+that-is-the-door,4,word sentence,That is the door.,English: after a wrong tap,gentle,owl-en
+that-is-the-dress,4,word sentence,That is the dress.,English: after a wrong tap,gentle,owl-en
+that-is-the-duck,4,word sentence,That is the duck.,English: after a wrong tap,gentle,owl-en
+that-is-the-ear,4,word sentence,That is the ear.,English: after a wrong tap,gentle,owl-en
+that-is-the-egg,4,word sentence,That is the egg.,English: after a wrong tap,gentle,owl-en
+that-is-the-elephant,4,word sentence,That is the elephant.,English: after a wrong tap,gentle,owl-en
+that-is-the-eye,4,word sentence,That is the eye.,English: after a wrong tap,gentle,owl-en
+that-is-the-father,4,word sentence,That is the father.,English: after a wrong tap,gentle,owl-en
+that-is-the-finger,4,word sentence,That is the finger.,English: after a wrong tap,gentle,owl-en
+that-is-the-fish,4,word sentence,That is the fish.,English: after a wrong tap,gentle,owl-en
+that-is-the-flower,4,word sentence,That is the flower.,English: after a wrong tap,gentle,owl-en
+that-is-the-foot,4,word sentence,That is the foot.,English: after a wrong tap,gentle,owl-en
+that-is-the-frog,4,word sentence,That is the frog.,English: after a wrong tap,gentle,owl-en
+that-is-the-girl,4,word sentence,That is the girl.,English: after a wrong tap,gentle,owl-en
+that-is-the-glasses,4,word sentence,That is the glasses.,English: after a wrong tap,gentle,owl-en
+that-is-the-gloves,4,word sentence,That is the gloves.,English: after a wrong tap,gentle,owl-en
+that-is-the-goat,4,word sentence,That is the goat.,English: after a wrong tap,gentle,owl-en
+that-is-the-grandfather,4,word sentence,That is the grandfather.,English: after a wrong tap,gentle,owl-en
+that-is-the-grandmother,4,word sentence,That is the grandmother.,English: after a wrong tap,gentle,owl-en
+that-is-the-hand,4,word sentence,That is the hand.,English: after a wrong tap,gentle,owl-en
+that-is-the-heart,4,word sentence,That is the heart.,English: after a wrong tap,gentle,owl-en
+that-is-the-hen,4,word sentence,That is the hen.,English: after a wrong tap,gentle,owl-en
+that-is-the-horse,4,word sentence,That is the horse.,English: after a wrong tap,gentle,owl-en
+that-is-the-house,4,word sentence,That is the house.,English: after a wrong tap,gentle,owl-en
+that-is-the-key,4,word sentence,That is the key.,English: after a wrong tap,gentle,owl-en
+that-is-the-leg,4,word sentence,That is the leg.,English: after a wrong tap,gentle,owl-en
+that-is-the-lemon,4,word sentence,That is the lemon.,English: after a wrong tap,gentle,owl-en
+that-is-the-lion,4,word sentence,That is the lion.,English: after a wrong tap,gentle,owl-en
+that-is-the-mango,4,word sentence,That is the mango.,English: after a wrong tap,gentle,owl-en
+that-is-the-meat,4,word sentence,That is the meat.,English: after a wrong tap,gentle,owl-en
+that-is-the-milk,4,word sentence,That is the milk.,English: after a wrong tap,gentle,owl-en
+that-is-the-monkey,4,word sentence,That is the monkey.,English: after a wrong tap,gentle,owl-en
+that-is-the-moon,4,word sentence,That is the moon.,English: after a wrong tap,gentle,owl-en
+that-is-the-mother,4,word sentence,That is the mother.,English: after a wrong tap,gentle,owl-en
+that-is-the-mountain,4,word sentence,That is the mountain.,English: after a wrong tap,gentle,owl-en
+that-is-the-mouth,4,word sentence,That is the mouth.,English: after a wrong tap,gentle,owl-en
+that-is-the-nose,4,word sentence,That is the nose.,English: after a wrong tap,gentle,owl-en
+that-is-the-orange,4,word sentence,That is the orange.,English: after a wrong tap,gentle,owl-en
+that-is-the-phone,4,word sentence,That is the phone.,English: after a wrong tap,gentle,owl-en
+that-is-the-plane,4,word sentence,That is the plane.,English: after a wrong tap,gentle,owl-en
+that-is-the-plate,4,word sentence,That is the plate.,English: after a wrong tap,gentle,owl-en
+that-is-the-police-officer,4,word sentence,That is the police officer.,English: after a wrong tap,gentle,owl-en
+that-is-the-rabbit,4,word sentence,That is the rabbit.,English: after a wrong tap,gentle,owl-en
+that-is-the-rain,4,word sentence,That is the rain.,English: after a wrong tap,gentle,owl-en
+that-is-the-rice,4,word sentence,That is the rice.,English: after a wrong tap,gentle,owl-en
+that-is-the-ring,4,word sentence,That is the ring.,English: after a wrong tap,gentle,owl-en
+that-is-the-scarf,4,word sentence,That is the scarf.,English: after a wrong tap,gentle,owl-en
+that-is-the-school,4,word sentence,That is the school.,English: after a wrong tap,gentle,owl-en
+that-is-the-sea,4,word sentence,That is the sea.,English: after a wrong tap,gentle,owl-en
+that-is-the-sheep,4,word sentence,That is the sheep.,English: after a wrong tap,gentle,owl-en
+that-is-the-shirt,4,word sentence,That is the shirt.,English: after a wrong tap,gentle,owl-en
+that-is-the-shoe,4,word sentence,That is the shoe.,English: after a wrong tap,gentle,owl-en
+that-is-the-soap,4,word sentence,That is the soap.,English: after a wrong tap,gentle,owl-en
+that-is-the-sock,4,word sentence,That is the sock.,English: after a wrong tap,gentle,owl-en
+that-is-the-spoon,4,word sentence,That is the spoon.,English: after a wrong tap,gentle,owl-en
+that-is-the-star,4,word sentence,That is the star.,English: after a wrong tap,gentle,owl-en
+that-is-the-sun,4,word sentence,That is the sun.,English: after a wrong tap,gentle,owl-en
+that-is-the-tea,4,word sentence,That is the tea.,English: after a wrong tap,gentle,owl-en
+that-is-the-teacher,4,word sentence,That is the teacher.,English: after a wrong tap,gentle,owl-en
+that-is-the-television,4,word sentence,That is the television.,English: after a wrong tap,gentle,owl-en
+that-is-the-tomato,4,word sentence,That is the tomato.,English: after a wrong tap,gentle,owl-en
+that-is-the-tongue,4,word sentence,That is the tongue.,English: after a wrong tap,gentle,owl-en
+that-is-the-tooth,4,word sentence,That is the tooth.,English: after a wrong tap,gentle,owl-en
+that-is-the-train,4,word sentence,That is the train.,English: after a wrong tap,gentle,owl-en
+that-is-the-tree,4,word sentence,That is the tree.,English: after a wrong tap,gentle,owl-en
+that-is-the-trousers,4,word sentence,That is the trousers.,English: after a wrong tap,gentle,owl-en
+that-is-the-umbrella,4,word sentence,That is the umbrella.,English: after a wrong tap,gentle,owl-en
+that-is-the-water,4,word sentence,That is the water.,English: after a wrong tap,gentle,owl-en
+that-is-the-watermelon,4,word sentence,That is the watermelon.,English: after a wrong tap,gentle,owl-en
+that-is-thinking,4,word sentence,That is thinking.,English: after a wrong tap,gentle,owl-en
+that-is-walking,4,word sentence,That is walking.,English: after a wrong tap,gentle,owl-en
+that-is-waving,4,word sentence,That is waving.,English: after a wrong tap,gentle,owl-en
+that-is-writing,4,word sentence,That is writing.,English: after a wrong tap,gentle,owl-en
+that-is-yellow,4,word sentence,That is yellow.,Colours,gentle,owl-en
+who-is-clapping,4,word sentence,Who is clapping?,English: Listen and tap,clear,owl-en
+who-is-climbing,4,word sentence,Who is climbing?,English: Listen and tap,clear,owl-en
+who-is-crying,4,word sentence,Who is crying?,English: Listen and tap,clear,owl-en
+who-is-dancing,4,word sentence,Who is dancing?,English: Listen and tap,clear,owl-en
+who-is-drinking,4,word sentence,Who is drinking?,English: Listen and tap,clear,owl-en
+who-is-eating,4,word sentence,Who is eating?,English: Listen and tap,clear,owl-en
+who-is-laughing,4,word sentence,Who is laughing?,English: Listen and tap,clear,owl-en
+who-is-running,4,word sentence,Who is running?,English: Listen and tap,clear,owl-en
+who-is-singing,4,word sentence,Who is singing?,English: Listen and tap,clear,owl-en
+who-is-sleeping,4,word sentence,Who is sleeping?,English: Listen and tap,clear,owl-en
+who-is-swimming,4,word sentence,Who is swimming?,English: Listen and tap,clear,owl-en
+who-is-thinking,4,word sentence,Who is thinking?,English: Listen and tap,clear,owl-en
+who-is-walking,4,word sentence,Who is walking?,English: Listen and tap,clear,owl-en
+who-is-waving,4,word sentence,Who is waving?,English: Listen and tap,clear,owl-en
+who-is-writing,4,word sentence,Who is writing?,English: Listen and tap,clear,owl-en

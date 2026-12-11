@@ -14,9 +14,16 @@ self.addEventListener('fetch', e => {
       .catch(() => caches.match('index.html').then(r => r || caches.match('./'))));
     return;
   }
-  // icons, fonts: saved copy first
+  // the list of recorded voice lines: network first, so new recordings arrive; the saved copy offline
+  if (url.origin === location.origin && url.pathname.endsWith('/audio/en/lines.json')) {
+    e.respondWith(fetch(req).then(r => { if (r && r.ok) { const c = r.clone(); caches.open(CACHE).then(ca => ca.put(req, c)); } return r; })
+      .catch(() => caches.match(req)));
+    return;
+  }
+  // icons, fonts, voice clips (their names change when a clip is remade): saved copy first
   e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(r => {
-    if (r && (r.ok || r.type === 'opaque')) { const c = r.clone(); caches.open(CACHE).then(ca => ca.put(req, c)); }
+    // not a 206: the partial reply a voice clip can get can't be saved
+    if (r && (r.status === 200 || r.type === 'opaque')) { const c = r.clone(); caches.open(CACHE).then(ca => ca.put(req, c)); }
     return r;
   })));
 });

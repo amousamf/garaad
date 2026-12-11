@@ -1,0 +1,61 @@
+# Makes Garaad's recorded English voice with ElevenLabs and opens a pull request with the new clips.
+# Run it from the Actions tab: "English voice" > Run workflow. Needs, in Settings > Secrets and variables > Actions:
+#   secret   ELEVENLABS_API_KEY
+#   variable ELEVENLABS_VOICE_ID   (the voice to use, from ElevenLabs > Voices > your voice > ID)
+# Optional variables: ELEVENLABS_MODEL, ELEVENLABS_SPEED (default 0.9), ELEVENLABS_STABILITY, ELEVENLABS_SIMILARITY.
+# Clips uploaded by hand to audio/en/ only need the list rebuilt: that runs by itself on every push to audio/en/.
+name: English voice
+on:
+  workflow_dispatch:
+    inputs:
+      max_priority:
+        description: 'Make lines up to this priority (1 = feedback, 2 = instructions, 3 = words and numbers, 4 = word sentences)'
+        default: '1'
+      limit:
+        description: 'At most this many clips (0 = all)'
+        default: '0'
+  push:
+    branches: [main]
+    paths: ['audio/en/*.mp3', 'audio/en/script.csv']
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  make:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Make clips
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+          ELEVENLABS_MODEL: ${{ vars.ELEVENLABS_MODEL }}
+          ELEVENLABS_SPEED: ${{ vars.ELEVENLABS_SPEED }}
+          ELEVENLABS_STABILITY: ${{ vars.ELEVENLABS_STABILITY }}
+          ELEVENLABS_SIMILARITY: ${{ vars.ELEVENLABS_SIMILARITY }}
+        run: python3 tools/voices/generate.py --max-priority "${{ inputs.max_priority }}" --limit "${{ inputs.limit }}"
+      - name: Clips to listen to before merging
+        uses: actions/upload-artifact@v4
+        with:
+          name: english-voice-clips
+          path: audio/en/*.mp3
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: voices/english-${{ github.run_number }}
+          title: 'English voice: new clips (priority ${{ inputs.max_priority }})'
+          commit-message: 'Add English voice clips (priority ${{ inputs.max_priority }})'
+          body: |
+            New recorded English lines made with ElevenLabs. Download **english-voice-clips** from the workflow run to listen before merging.
+            To redo a clip, delete its mp3 on this branch and run the workflow again.
+  index:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/voices/generate.py --index-only
+      - run: |
+          git diff --quiet audio/en/lines.json && exit 0
+          git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
+          git add audio/en/lines.json && git commit -m "Update English voice list" && git push
