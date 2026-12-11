@@ -1109,13 +1109,29 @@ function chooseVoice(){
   }catch(e){}
 }
 try{ chooseVoice(); speechSynthesis.addEventListener ? speechSynthesis.addEventListener('voiceschanged',chooseVoice) : (speechSynthesis.onvoiceschanged=chooseVoice); }catch(e){}
+/* Somali names for the phone's English voice: "Nimco" is said "Nimo", "Faarax" "Faarah", "Cali" "Ali".
+   Only the spoken text changes, and only for the children's names and the names used in the games. */
+const SPOKEN_NAMES = {nimco:'Nimo', cali:'Ali', maxamed:'Mohamed', faarax:'Farah', cabdi:'Abdi', xasan:'Hasan', xuseen:'Husein',
+  cumar:'Umar', caasha:'Aasha', ciise:'Eesa', saciid:'Saeed', cismaan:'Osman', xaliimo:'Halima', khadiija:'Khadija', cabdullaahi:'Abdullahi',
+  cabdiraxmaan:'Abdirahman', maxamuud:'Mahmood', xamza:'Hamza', cilmi:'Ilmi', caydiid:'Aideed', xamdi:'Hamdi', cawo:'Awo', canab:'Anab'};
+function somaliSpoken(w){
+  const k=w.toLowerCase(); if(SPOKEN_NAMES[k]) return SPOKEN_NAMES[k];
+  if(/(ce|cy)$/.test(k) || !/x|c(?![hkc])|dh|ii|uu|ye$/.test(k)) return w;   // English-looking names (Grace, Lucy) stay as written
+  let t=k.replace(/x/g,'h').replace(/c(?![hkc])/g,'').replace(/dh/g,'d').replace(/ii/g,'ee').replace(/uu/g,'oo').replace(/e$/,'eh');
+  return t ? t.charAt(0).toUpperCase()+t.slice(1) : w;
+}
+function sayNames(text){
+  const names=new Set(NAMES);
+  try{ (store.profiles||[]).forEach(p=>String(p.name||'').split(/\s+/).forEach(n=>n&&names.add(n))); }catch(e){}
+  return String(text).replace(/[A-Za-z\u00C0-\u024F']+/g, w=>names.has(w) ? somaliSpoken(w) : w);
+}
 let sayToken=0;
 function speakOne(text,rate,token){
   return new Promise(res=>{
     if(token!==sayToken) return res();
     try{
       if(!cachedVoice) chooseVoice();
-      const u=new SpeechSynthesisUtterance(text);
+      const u=new SpeechSynthesisUtterance(sayNames(text));
       if(cachedVoice){ u.voice=cachedVoice; u.lang=cachedVoice.lang; } else u.lang='en-US';
       u.rate=rate; u.pitch=voiceIsFemale?1.1:1.35; u.volume=1;
       let done=false; const fin=()=>{ if(!done){ done=true; res(); } };
