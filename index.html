@@ -1124,6 +1124,56 @@ function speakOne(text,rate,token){
     }catch(e){ res(); }
   });
 }
+/* Recorded voice: audio/en/lines.json lists the English sentences that have a recording (made from
+   audio/en/script.csv). A sentence with a recording plays the mp3; any other sentence uses the phone's voice,
+   so the game still talks when a file is missing, fails to load or the list is empty. */
+const REC_EN = new Map();   // sentence key → file, e.g. 'not quite. try again' → 'not-quite-try-again.mp3?v=1a2b3c4d'
+const recKey = s => String(s).toLowerCase().replace(/[\u2018\u2019]/g,"'").replace(/\s+/g,' ').trim().replace(/[.!?]+$/,'').trim();
+const sentencesOf = t => String(t).match(/.*?[.!?]+(?=\s|$)|.+$/g) || [String(t)];   // splits at . ! ? before a space, so 2.5 stays whole
+function loadRecEn(){
+  fetch('audio/en/lines.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
+    if(!d||!d.lines) return;
+    Object.keys(d.lines).forEach(k=>REC_EN.set(recKey(k), d.lines[k]));
+    prefetchRecEn(Array.isArray(d.prefetch)?d.prefetch:[]);
+  }).catch(()=>{});
+}
+function prefetchRecEn(files){   // save the most-used clips while online, so they also play offline
+  const c=navigator.connection; if(!files.length || !navigator.onLine || (c && (c.saveData || /2g/.test(c.effectiveType||'')))) return;
+  let i=0; const next=()=>{ if(i>=files.length) return; fetch('audio/en/'+files[i++]).catch(()=>{}).finally(()=>setTimeout(next,150)); };
+  setTimeout(()=>{ next(); next(); }, 4000);
+}
+let clipEl=null;
+function playClip(file, token){
+  return new Promise(res=>{
+    if(token!==sayToken) return res(true);
+    if(!clipEl){ clipEl=new Audio(); clipEl.preload='auto'; }
+    const a=clipEl; let done=false, started=false, cap=null;
+    const fin=ok=>{ if(done) return; done=true; clearTimeout(wait1); clearTimeout(cap); a.onended=a.onerror=a.onplaying=null; res(ok); };
+    const wait1=setTimeout(()=>{ if(!started){ try{ a.pause(); }catch(e){} fin(false); } }, 1500);   // slow or missing file: use the phone's voice
+    a.onplaying=()=>{ started=true; clearTimeout(wait1); cap=setTimeout(()=>fin(true), ((isFinite(a.duration)?a.duration:4)+1)*1000); };
+    a.onended=()=>fin(true); a.onerror=()=>fin(false);
+    try{ a.src='audio/en/'+file; const pr=a.play(); if(pr&&pr.catch) pr.catch(()=>fin(false)); }catch(e){ fin(false); }
+  });
+}
+function stopClip(){ try{ if(clipEl) clipEl.pause(); }catch(e){} }
+/* one spoken part: the longest run of sentences that has a recording plays it; the rest is spoken by the phone */
+async function speakPart(text, rate, token){
+  text=String(text);
+  if(!REC_EN.size) return speakOne(text, rate, token);
+  const ss=sentencesOf(text).map(x=>x.trim()).filter(Boolean), steps=[];
+  for(let i=0;i<ss.length;){
+    let j=ss.length; while(j>i && !REC_EN.has(recKey(ss.slice(i,j).join(' ')))) j--;
+    if(j>i){ steps.push({f:REC_EN.get(recKey(ss.slice(i,j).join(' '))), t:ss.slice(i,j).join(' ')}); i=j; }
+    else { const last=steps[steps.length-1]; if(last && !last.f) last.t+=' '+ss[i]; else steps.push({t:ss[i]}); i++; }
+  }
+  if(!steps.some(x=>x.f)) return speakOne(text, rate, token);
+  for(let k=0;k<steps.length;k++){
+    if(token!==sayToken) return;
+    if(!(steps[k].f && await playClip(steps[k].f, token))) await speakOne(steps[k].t, rate, token);
+    if(k<steps.length-1) await wait(150);
+  }
+}
+loadRecEn();
 /* say(text) or say([part, part, …]) — parts are spoken one by one with a short pause between them */
 let revealing=false;   // true while showing an answer the child did not get: no "Yes!" or "Well done!"
 const PRAISE_START=/^\s*(yes|well done|great|correct|brilliant|good job|you did it)[^.!?]*[.!?]\s*/i;
@@ -1131,13 +1181,14 @@ async function say(parts,opts){
   opts=opts||{}; parts=Array.isArray(parts)?parts:[parts];
   if(revealing) parts=parts.map(p=>typeof p==='string'?p.replace(PRAISE_START,''):p).filter(p=>p!=='');
   const token=++sayToken;
-  if(muted||!('speechSynthesis' in window)){ await wait(opts.silentMs||500); return; }
+  if(muted||(!('speechSynthesis' in window) && !REC_EN.size)){ await wait(opts.silentMs||500); return; }
   try{ speechSynthesis.cancel(); }catch(e){}
+  stopClip();
   const base = me ? {little:.75, middle:.82, older:.9}[bandOf(me)] : .82;
   const rate = opts.rate || (subject==='english' ? Math.min(base,.78) : base);
   for(let i=0;i<parts.length;i++){
     if(token!==sayToken) return;
-    await speakOne(parts[i], rate, token);
+    await speakPart(parts[i], rate, token);
     if(i<parts.length-1) await wait(opts.gap||450);
   }
 }
@@ -1758,7 +1809,7 @@ const picBtns = (list,cls) => choices(list.map(it=>`<button class="opt pic${cls?
 const targetCard = (e,w,id) => `<div class="target"${id?` id="${id}"`:''}><span class="te">${e}</span><span class="tw">${esc(w)}</span></div>`;
 const choiceBtn = (st,v) => st.querySelector(`[data-choice="${v}"]`);
 function learnWord(w){ if(!me||!ALL_WORDS.some(x=>x.w===w)) return; me.words=me.words||{}; if(!me.words[w]) me.words[w]=Date.now(); }
-function hush(){ sayToken++; try{ speechSynthesis.cancel(); }catch(e){} }
+function hush(){ sayToken++; try{ speechSynthesis.cancel(); }catch(e){} stopClip(); }
 
 /* ---------- Tap What I Say (listening) ---------- */
 function eTap(lv){
@@ -5498,7 +5549,7 @@ $('fRemove').addEventListener('click',()=>{
 $('backBtn').addEventListener('click',goBack);
 $('sayBtn').addEventListener('click',async()=>{ audio(); if(!q) return; if(q.seq&&!locked){ q.pos=0; $('stage').querySelectorAll('.opt.right').forEach(b=>{ b.classList.remove('right'); const n=b.querySelector('.stepno'); if(n) n.remove(); }); } if(q.pre){ hush(); await q.pre(); } say(questionParts(q)); });
 function renderMute(){ $('muteBtn').innerHTML=muted?ICON_SOUND_OFF:ICON_SOUND_ON; }
-$('muteBtn').addEventListener('click',()=>{ muted=!muted; try{ localStorage.setItem('cwm.muted',muted?'1':'0'); }catch(e){} if(muted){ try{speechSynthesis.cancel();}catch(e){} } renderMute(); if(current==='sPlay') renderCaps(); });
+$('muteBtn').addEventListener('click',()=>{ muted=!muted; try{ localStorage.setItem('cwm.muted',muted?'1':'0'); }catch(e){} if(muted){ try{speechSynthesis.cancel();}catch(e){} stopClip(); } renderMute(); if(current==='sPlay') renderCaps(); });
 document.addEventListener('keydown',e=>{
   if(current!=='sPlay'||!q||!q.pad) return;
   if(/^[0-9]$/.test(e.key)) onKey(e.key); else if(e.key==='.'&&q.decimal) onKey('.'); else if(e.key==='Backspace') onKey('del'); else if(e.key==='Enter') onKey('go');
