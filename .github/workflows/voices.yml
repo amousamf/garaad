@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       max_priority:
-        description: 'Make lines up to this priority (1 = feedback, 2 = instructions, 3 = words and numbers, 4 = word sentences)'
+        description: 'Make lines up to this priority (1 = feedback, 2 = instructions, 3 = words and numbers, 4 = word sentences, 5 = common game lines, 6 = less common game lines)'
         default: '1'
       limit:
         description: 'At most this many clips (0 = all)'
