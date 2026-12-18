@@ -603,3 +603,2203 @@ who-is-thinking,4,word sentence,Who is thinking?,English: Listen and tap,clear,o
 who-is-walking,4,word sentence,Who is walking?,English: Listen and tap,clear,owl-en
 who-is-waving,4,word sentence,Who is waving?,English: Listen and tap,clear,owl-en
 who-is-writing,4,word sentence,Who is writing?,English: Listen and tap,clear,owl-en
+hi-lets-start-with-a-few-questions,5,line,Hi! Let's start with a few questions.,Greetings and home screen,clear,owl-en
+great-job-your-games-are-ready-lets-play,5,line,Great job! Your games are ready. Let's play!,Greetings and home screen,clear,owl-en
+great-job-lets-play,5,line,Great job! Let's play!,Greetings and home screen,clear,owl-en
+well-done-you-finished-todays-practice-you-can-p,5,line,Well done! You finished today's practice. You can play it again.,Greetings and home screen,clear,owl-en
+hi-tap-start-for-todays-practice,5,line,Hi! Tap start for today's practice.,Greetings and home screen,clear,owl-en
+hi-lets-learn-english-pick-a-game,5,line,Hi! Let's learn English. Pick a game.,Greetings and home screen,clear,owl-en
+hi-tap-todays-practice-or-pick-a-game,5,line,"Hi! Tap today's practice, or pick a game.",Greetings and home screen,clear,owl-en
+welcome-to-your-garden,5,line,Welcome to your garden!,Greetings and home screen,clear,owl-en
+this-is-your-word-garden-learn-words-to-grow-flo,5,line,This is your word garden. Learn words to grow flowers!,Greetings and home screen,clear,owl-en
+well-done-you-are-making-very-good-progress,5,line,Well done! You are making very good progress!,Greetings and home screen,clear,owl-en
+hi-lets-play-a-few-warm-up-questions,5,line,Hi! Let's play a few warm-up questions.,Greetings and home screen,clear,owl-en
+adding,5,line,Adding.,"Game name before ""Pick a level.""",clear,owl-en
+plus-and-minus,5,line,Plus and Minus.,"Game name before ""Pick a level.""",clear,owl-en
+build-it-make-10,5,line,Build It: Make 10.,"Game name before ""Pick a level.""",clear,owl-en
+build-it-numbers,5,line,Build It: Numbers.,"Game name before ""Pick a level.""",clear,owl-en
+telling-time,5,line,Telling Time.,"Game name before ""Pick a level.""",clear,owl-en
+colours,5,line,Colours.,"Game name before ""Pick a level.""",clear,owl-en
+greater-or-less,5,line,Greater or Less.,"Game name before ""Pick a level.""",clear,owl-en
+counting,5,line,Counting.,"Game name before ""Pick a level.""",clear,owl-en
+doubles-and-halves,5,line,Doubles and Halves.,"Game name before ""Pick a level.""",clear,owl-en
+spelling-bee,5,line,Spelling Bee.,"Game name before ""Pick a level.""",clear,owl-en
+caption-catch,5,line,Caption Catch.,"Game name before ""Pick a level.""",clear,owl-en
+clap-the-beat,5,line,Clap the Beat.,"Game name before ""Pick a level.""",clear,owl-en
+first-sound-fishing,5,line,First Sound Fishing.,"Game name before ""Pick a level.""",clear,owl-en
+fix-it-doctor,5,line,Fix-It Doctor.,"Game name before ""Pick a level.""",clear,owl-en
+letter-hunt,5,line,Letter Hunt.,"Game name before ""Pick a level.""",clear,owl-en
+missing-letter,5,line,Missing Letter.,"Game name before ""Pick a level.""",clear,owl-en
+name-it,5,line,Name It!,"Game name before ""Pick a level.""",clear,owl-en
+opposites,5,line,Opposites.,"Game name before ""Pick a level.""",clear,owl-en
+parrot-echo,5,line,Parrot Echo.,"Game name before ""Pick a level.""",clear,owl-en
+read-and-answer,5,line,Read and Answer.,"Game name before ""Pick a level.""",clear,owl-en
+rhyme-rocket,5,line,Rhyme Rocket.,"Game name before ""Pick a level.""",clear,owl-en
+sound-safari,5,line,Sound Safari.,"Game name before ""Pick a level.""",clear,owl-en
+sentence-builder,5,line,Sentence Builder.,"Game name before ""Pick a level.""",clear,owl-en
+simon-says-tap,5,line,Simon Says Tap.,"Game name before ""Pick a level.""",clear,owl-en
+word-sort,5,line,Word Sort.,"Game name before ""Pick a level.""",clear,owl-en
+spell-the-picture,5,line,Spell the Picture.,"Game name before ""Pick a level.""",clear,owl-en
+story-steps,5,line,Story Steps.,"Game name before ""Pick a level.""",clear,owl-en
+tap-what-i-say,5,line,Tap What I Say.,"Game name before ""Pick a level.""",clear,owl-en
+trace-the-trail,5,line,Trace the Trail.,"Game name before ""Pick a level.""",clear,owl-en
+yes-or-no-island,5,line,Yes or No Island.,"Game name before ""Pick a level.""",clear,owl-en
+find-the-number,5,line,Find the Number.,"Game name before ""Pick a level.""",clear,owl-en
+equal-groups,5,line,Equal Groups.,"Game name before ""Pick a level.""",clear,owl-en
+missing-number,5,line,Missing Number.,"Game name before ""Pick a level.""",clear,owl-en
+owls-market,5,line,Owl's Market.,"Game name before ""Pick a level.""",clear,owl-en
+coins-and-change,5,line,Coins and Change.,"Game name before ""Pick a level.""",clear,owl-en
+more-or-less,5,line,More or Less.,"Game name before ""Pick a level.""",clear,owl-en
+odd-one-out,5,line,Odd One Out.,"Game name before ""Pick a level.""",clear,owl-en
+number-order,5,line,Number Order.,"Game name before ""Pick a level.""",clear,owl-en
+patterns,5,line,Patterns.,"Game name before ""Pick a level.""",clear,owl-en
+tens-and-ones,5,line,Tens and Ones.,"Game name before ""Pick a level.""",clear,owl-en
+sort-it-grammar,5,line,Sort It: Grammar.,"Game name before ""Pick a level.""",clear,owl-en
+shapes,5,line,Shapes.,"Game name before ""Pick a level.""",clear,owl-en
+big-and-small,5,line,Big and Small.,"Game name before ""Pick a level.""",clear,owl-en
+number-jumps,5,line,Number Jumps.,"Game name before ""Pick a level.""",clear,owl-en
+sort-it-heavy-and-full,5,line,Sort It: Heavy and Full.,"Game name before ""Pick a level.""",clear,owl-en
+60-second-challenge,5,line,60-Second Challenge.,"Game name before ""Pick a level.""",clear,owl-en
+story-sums,5,line,Story Sums.,"Game name before ""Pick a level.""",clear,owl-en
+taking-away,5,line,Taking Away.,"Game name before ""Pick a level.""",clear,owl-en
+treasure-map-days,5,line,Treasure Map: Days.,"Game name before ""Pick a level.""",clear,owl-en
+treasure-map-numbers,5,line,Treasure Map: Numbers.,"Game name before ""Pick a level.""",clear,owl-en
+savanna-sun,5,line,Savanna sun!,Colour theme picker,clear,owl-en
+ocean-blue,5,line,Ocean blue!,Colour theme picker,clear,owl-en
+night-sky,5,line,Night sky!,Colour theme picker,clear,owl-en
+21,5,number,21.,Counting and number lists,clear,owl-en
+22,5,number,22.,Counting and number lists,clear,owl-en
+23,5,number,23.,Counting and number lists,clear,owl-en
+24,5,number,24.,Counting and number lists,clear,owl-en
+25,5,number,25.,Counting and number lists,clear,owl-en
+26,5,number,26.,Counting and number lists,clear,owl-en
+27,5,number,27.,Counting and number lists,clear,owl-en
+28,5,number,28.,Counting and number lists,clear,owl-en
+29,5,number,29.,Counting and number lists,clear,owl-en
+31,5,number,31.,Counting and number lists,clear,owl-en
+32,5,number,32.,Counting and number lists,clear,owl-en
+33,5,number,33.,Counting and number lists,clear,owl-en
+34,5,number,34.,Counting and number lists,clear,owl-en
+35,5,number,35.,Counting and number lists,clear,owl-en
+36,5,number,36.,Counting and number lists,clear,owl-en
+37,5,number,37.,Counting and number lists,clear,owl-en
+38,5,number,38.,Counting and number lists,clear,owl-en
+39,5,number,39.,Counting and number lists,clear,owl-en
+41,5,number,41.,Counting and number lists,clear,owl-en
+42,5,number,42.,Counting and number lists,clear,owl-en
+43,5,number,43.,Counting and number lists,clear,owl-en
+44,5,number,44.,Counting and number lists,clear,owl-en
+45,5,number,45.,Counting and number lists,clear,owl-en
+46,5,number,46.,Counting and number lists,clear,owl-en
+47,5,number,47.,Counting and number lists,clear,owl-en
+48,5,number,48.,Counting and number lists,clear,owl-en
+49,5,number,49.,Counting and number lists,clear,owl-en
+51,5,number,51.,Counting and number lists,clear,owl-en
+52,5,number,52.,Counting and number lists,clear,owl-en
+53,5,number,53.,Counting and number lists,clear,owl-en
+54,5,number,54.,Counting and number lists,clear,owl-en
+55,5,number,55.,Counting and number lists,clear,owl-en
+56,5,number,56.,Counting and number lists,clear,owl-en
+57,5,number,57.,Counting and number lists,clear,owl-en
+58,5,number,58.,Counting and number lists,clear,owl-en
+59,5,number,59.,Counting and number lists,clear,owl-en
+61,5,number,61.,Counting and number lists,clear,owl-en
+62,5,number,62.,Counting and number lists,clear,owl-en
+63,5,number,63.,Counting and number lists,clear,owl-en
+64,5,number,64.,Counting and number lists,clear,owl-en
+65,5,number,65.,Counting and number lists,clear,owl-en
+66,5,number,66.,Counting and number lists,clear,owl-en
+67,5,number,67.,Counting and number lists,clear,owl-en
+68,5,number,68.,Counting and number lists,clear,owl-en
+69,5,number,69.,Counting and number lists,clear,owl-en
+71,5,number,71.,Counting and number lists,clear,owl-en
+72,5,number,72.,Counting and number lists,clear,owl-en
+73,5,number,73.,Counting and number lists,clear,owl-en
+74,5,number,74.,Counting and number lists,clear,owl-en
+75,5,number,75.,Counting and number lists,clear,owl-en
+76,5,number,76.,Counting and number lists,clear,owl-en
+77,5,number,77.,Counting and number lists,clear,owl-en
+78,5,number,78.,Counting and number lists,clear,owl-en
+79,5,number,79.,Counting and number lists,clear,owl-en
+81,5,number,81.,Counting and number lists,clear,owl-en
+82,5,number,82.,Counting and number lists,clear,owl-en
+83,5,number,83.,Counting and number lists,clear,owl-en
+84,5,number,84.,Counting and number lists,clear,owl-en
+85,5,number,85.,Counting and number lists,clear,owl-en
+86,5,number,86.,Counting and number lists,clear,owl-en
+87,5,number,87.,Counting and number lists,clear,owl-en
+88,5,number,88.,Counting and number lists,clear,owl-en
+89,5,number,89.,Counting and number lists,clear,owl-en
+91,5,number,91.,Counting and number lists,clear,owl-en
+92,5,number,92.,Counting and number lists,clear,owl-en
+93,5,number,93.,Counting and number lists,clear,owl-en
+94,5,number,94.,Counting and number lists,clear,owl-en
+95,5,number,95.,Counting and number lists,clear,owl-en
+96,5,number,96.,Counting and number lists,clear,owl-en
+97,5,number,97.,Counting and number lists,clear,owl-en
+98,5,number,98.,Counting and number lists,clear,owl-en
+99,5,number,99.,Counting and number lists,clear,owl-en
+monday,5,word,Monday.,Days and months lists,clear,owl-en
+tuesday,5,word,Tuesday.,Days and months lists,clear,owl-en
+wednesday,5,word,Wednesday.,Days and months lists,clear,owl-en
+thursday,5,word,Thursday.,Days and months lists,clear,owl-en
+friday,5,word,Friday.,Days and months lists,clear,owl-en
+saturday,5,word,Saturday.,Days and months lists,clear,owl-en
+sunday,5,word,Sunday.,Days and months lists,clear,owl-en
+january,5,word,January.,Days and months lists,clear,owl-en
+february,5,word,February.,Days and months lists,clear,owl-en
+march,5,word,March.,Days and months lists,clear,owl-en
+april,5,word,April.,Days and months lists,clear,owl-en
+may,5,word,May.,Days and months lists,clear,owl-en
+june,5,word,June.,Days and months lists,clear,owl-en
+july,5,word,July.,Days and months lists,clear,owl-en
+august,5,word,August.,Days and months lists,clear,owl-en
+september,5,word,September.,Days and months lists,clear,owl-en
+october,5,word,October.,Days and months lists,clear,owl-en
+november,5,word,November.,Days and months lists,clear,owl-en
+december,5,word,December.,Days and months lists,clear,owl-en
+too-few,5,word,Too few!,"Adding, Counting, Find the Number",clear,owl-en
+more,5,word,more.,More or Less,clear,owl-en
+smallest,5,word,smallest.,Big and Small,clear,owl-en
+biggest,5,word,biggest.,Big and Small,clear,owl-en
+what-colour,5,word,What colour?,Colours,clear,owl-en
+moo,5,word,Moo!,Sound Safari,clear,owl-en
+no,5,word,No!,Yes or No Island,clear,owl-en
+waah,5,word,Waah!,Sound Safari,clear,owl-en
+tallest,5,word,tallest.,Big and Small,clear,owl-en
+meow,5,word,Meow!,Sound Safari,clear,owl-en
+baa,5,word,Baa!,Sound Safari,clear,owl-en
+maa,5,word,Maa!,Sound Safari,clear,owl-en
+hoo,5,word,Hoo!,Sound Safari,clear,owl-en
+hiss,5,word,Hiss!,Sound Safari,clear,owl-en
+ring-ring,5,word,Ring ring!,Sound Safari,clear,owl-en
+fewer,5,word,fewer.,More or Less,clear,owl-en
+shortest,5,word,shortest.,Big and Small,clear,owl-en
+ribbit,5,word,Ribbit!,Sound Safari,clear,owl-en
+buzz,5,word,Buzz!,Sound Safari,clear,owl-en
+tick-tock,5,word,Tick tock!,Sound Safari,clear,owl-en
+quack,5,word,Quack!,Sound Safari,clear,owl-en
+woof,5,word,Woof!,Sound Safari,clear,owl-en
+squeak,5,word,Squeak!,Sound Safari,clear,owl-en
+tweet,5,word,Tweet!,Sound Safari,clear,owl-en
+a-square,5,word,A square!,Shapes,clear,owl-en
+boom,5,word,Boom!,Sound Safari,clear,owl-en
+an-animal,5,word,an animal.,Word Sort,clear,owl-en
+a-person,5,word,a person.,Word Sort,clear,owl-en
+aah-aah,5,word,Aah aah!,Sound Safari,clear,owl-en
+king,5,word,king.,"Spelling Bee, First Sound Fishing, Letter Hunt",clear,owl-en
+pen,5,word,pen.,"Spelling Bee, First Sound Fishing, Letter Hunt",clear,owl-en
+a-circle,5,word,A circle!,Shapes,clear,owl-en
+neigh,5,word,Neigh!,Sound Safari,clear,owl-en
+a-triangle,5,word,A triangle!,Shapes,clear,owl-en
+choo-choo,5,word,Choo choo!,Sound Safari,clear,owl-en
+find-yellow,5,word,Find yellow.,Colours,clear,owl-en
+on,5,word,on.,Simon Says Tap,clear,owl-en
+young,5,word,young.,Opposites,clear,owl-en
+next-to,5,word,next to.,Simon Says Tap,clear,owl-en
+fox,5,word,fox.,"First Sound Fishing, Letter Hunt, Missing Letter",clear,owl-en
+day,5,word,day.,"Spelling Bee, Opposites",clear,owl-en
+night,5,word,night.,"Spelling Bee, Missing Letter, Opposites",clear,owl-en
+ding-dong,5,word,Ding dong!,Sound Safari,clear,owl-en
+beep-beep,5,word,Beep beep!,Sound Safari,clear,owl-en
+up,5,word,up.,Opposites,clear,owl-en
+chick,5,word,chick.,"Missing Letter, Spell the Picture",clear,owl-en
+find-orange,5,word,Find orange.,Colours,clear,owl-en
+shell,5,word,shell.,"Missing Letter, Rhyme Rocket, Spell the Picture",clear,owl-en
+find-green,5,word,Find green.,Colours,clear,owl-en
+ooh-ooh,5,word,Ooh ooh!,Sound Safari,clear,owl-en
+ant,5,word,ant.,"Missing Letter, Spell the Picture, Sort It: Grammar",clear,owl-en
+mouse,5,word,Mouse?,"First Sound Fishing, Rhyme Rocket",clear,owl-en
+crocodile,5,word,crocodile.,Clap the Beat,clear,owl-en
+old,5,word,old.,Opposites,clear,owl-en
+find-red,5,word,Find red.,Colours,clear,owl-en
+find-purple,5,word,Find purple.,Colours,clear,owl-en
+dry,5,word,dry.,Opposites,clear,owl-en
+asleep,5,word,asleep.,Opposites,clear,owl-en
+hat,5,word,Hat?,"First Sound Fishing, Rhyme Rocket",clear,owl-en
+awake,5,word,awake.,Opposites,clear,owl-en
+robot,5,word,Robot?,First Sound Fishing,clear,owl-en
+big,5,word,big.,"Spelling Bee, Opposites",clear,owl-en
+a-star,5,word,A star!,Shapes,clear,owl-en
+bell,5,word,Bell?,"First Sound Fishing, Rhyme Rocket",clear,owl-en
+slow,5,word,slow.,Opposites,clear,owl-en
+snake,5,word,Snake?,"First Sound Fishing, Rhyme Rocket",clear,owl-en
+box,5,word,box.,"Missing Letter, Rhyme Rocket, Spell the Picture",clear,owl-en
+whale,5,word,Whale?,"First Sound Fishing, Rhyme Rocket",clear,owl-en
+open,5,word,open.,Opposites,clear,owl-en
+web,5,word,web.,"Missing Letter, Spell the Picture",clear,owl-en
+bug,5,word,bug.,"Missing Letter, Spell the Picture",clear,owl-en
+roar,5,word,Roar!,Sound Safari,clear,owl-en
+helicopter,5,word,helicopter.,Clap the Beat,clear,owl-en
+pear,5,word,Pear?,"First Sound Fishing, Rhyme Rocket",clear,owl-en
+cold,5,word,cold.,Opposites,clear,owl-en
+stop,5,word,stop.,"Spelling Bee, Opposites",clear,owl-en
+rainbow,5,word,rainbow.,"Missing Letter, Spell the Picture",clear,owl-en
+find-blue,5,word,Find blue.,Colours,clear,owl-en
+snail,5,word,snail.,"Missing Letter, Rhyme Rocket, Spell the Picture",clear,owl-en
+butterfly,5,word,butterfly.,"Clap the Beat, Missing Letter, Spell the Picture",clear,owl-en
+gorilla,5,word,gorilla.,"Clap the Beat, First Sound Fishing, Letter Hunt",clear,owl-en
+hot,5,word,hot.,Opposites,clear,owl-en
+map,5,word,map.,"Missing Letter, Spell the Picture",clear,owl-en
+thumb,5,word,thumb.,"Missing Letter, Spell the Picture",clear,owl-en
+bee,5,word,bee.,"First Sound Fishing, Letter Hunt, Missing Letter",clear,owl-en
+caterpillar,5,word,caterpillar.,Clap the Beat,clear,owl-en
+fast,5,word,fast.,Opposites,clear,owl-en
+rose,5,word,Rose?,"First Sound Fishing, Rhyme Rocket",clear,owl-en
+lock,5,word,Lock?,"First Sound Fishing, Rhyme Rocket",clear,owl-en
+closed,5,word,closed.,Opposites,clear,owl-en
+ship,5,word,ship.,"Spelling Bee, Missing Letter, Spell the Picture",clear,owl-en
+under,5,word,under.,Simon Says Tap,clear,owl-en
+avocado,5,word,avocado.,Clap the Beat,clear,owl-en
+find-young,5,word,Find young.,Opposites,clear,owl-en
+go,5,word,go.,Opposites,clear,owl-en
+sad,5,word,sad.,Opposites,clear,owl-en
+dish,5,word,Dish?,Rhyme Rocket,clear,owl-en
+two,5,word,two.,Read and Answer,clear,owl-en
+bear,5,word,Bear?,"First Sound Fishing, Rhyme Rocket",clear,owl-en
+rocket,5,word,rocket.,"Clap the Beat, First Sound Fishing, Letter Hunt",clear,owl-en
+wolf,5,word,Wolf?,First Sound Fishing,clear,owl-en
+loud,5,word,loud.,Opposites,clear,owl-en
+happy,5,word,happy.,Opposites,clear,owl-en
+person,5,word,person.,Sort It: Grammar,clear,owl-en
+three,5,word,three.,Read and Answer,clear,owl-en
+bat,5,word,bat.,"Missing Letter, Spell the Picture",clear,owl-en
+cheese,5,word,cheese.,"Missing Letter, Spell the Picture",clear,owl-en
+van,5,word,van.,"Missing Letter, Spell the Picture",clear,owl-en
+good-morning,5,word,Good morning!,Parrot Echo,clear,owl-en
+tie,5,word,Tie?,Rhyme Rocket,clear,owl-en
+pencil,5,word,pencil.,"Clap the Beat, First Sound Fishing, Letter Hunt",clear,owl-en
+find-up,5,word,Find up.,Opposites,clear,owl-en
+down,5,word,down.,Opposites,clear,owl-en
+hargeisa,5,word,Hargeisa.,Read and Answer,clear,owl-en
+find-pink,5,word,Find pink.,Colours,clear,owl-en
+potato,5,word,Potato?,First Sound Fishing,clear,owl-en
+quiet,5,word,quiet.,Opposites,clear,owl-en
+feet,5,word,feet.,"Spelling Bee, Sort It: Grammar",clear,owl-en
+green-star,5,word,green star.,"Simon Says Tap, Shapes",clear,owl-en
+in,5,word,in.,Simon Says Tap,clear,owl-en
+behind,5,word,behind.,Simon Says Tap,clear,owl-en
+four,5,word,Four?,Rhyme Rocket,clear,owl-en
+chicken,5,word,chicken.,Clap the Beat,clear,owl-en
+find-awake,5,word,Find awake.,Opposites,clear,owl-en
+find-dry,5,word,Find dry.,Opposites,clear,owl-en
+dogs,5,word,dogs.,Sort It: Grammar,clear,owl-en
+cats,5,word,cats.,Sort It: Grammar,clear,owl-en
+rainy,5,word,rainy.,Read and Answer,clear,owl-en
+guitar,5,word,Guitar?,First Sound Fishing,clear,owl-en
+drum,5,word,Drum?,First Sound Fishing,clear,owl-en
+telephone,5,word,telephone.,Clap the Beat,clear,owl-en
+bicycle,5,word,bicycle.,Clap the Beat,clear,owl-en
+leaf,5,word,Leaf?,First Sound Fishing,clear,owl-en
+dinosaur,5,word,Dinosaur?,First Sound Fishing,clear,owl-en
+find-slow,5,word,Find slow.,Opposites,clear,owl-en
+find-day,5,word,Find day.,Opposites,clear,owl-en
+find-asleep,5,word,Find asleep.,Opposites,clear,owl-en
+kind,5,word,kind.,Read and Answer,clear,owl-en
+queen,5,word,queen.,"Missing Letter, Spell the Picture",clear,owl-en
+giraffe,5,word,giraffe.,"Missing Letter, Spell the Picture",clear,owl-en
+find-grey,5,word,Find grey.,Colours,clear,owl-en
+ten,5,word,Ten?,Rhyme Rocket,clear,owl-en
+turtle,5,word,Turtle?,First Sound Fishing,clear,owl-en
+sandwich,5,word,Sandwich?,First Sound Fishing,clear,owl-en
+wet,5,word,wet.,Opposites,clear,owl-en
+find-brown,5,word,Find brown.,Colours,clear,owl-en
+my-hand,5,word,my hand.,Parrot Echo,clear,owl-en
+panda,5,word,panda.,"Clap the Beat, First Sound Fishing, Letter Hunt",clear,owl-en
+octopus,5,word,octopus.,Clap the Beat,clear,owl-en
+gift,5,word,Gift?,First Sound Fishing,clear,owl-en
+grapes,5,word,Grapes?,First Sound Fishing,clear,owl-en
+find-old,5,word,Find old.,Opposites,clear,owl-en
+find-big,5,word,Find big.,Opposites,clear,owl-en
+shoes,5,word,shoes.,Sort It: Grammar,clear,owl-en
+books,5,word,books.,Sort It: Grammar,clear,owl-en
+spot,5,word,Spot.,Read and Answer,clear,owl-en
+on-mondays,5,word,on Mondays.,Read and Answer,clear,owl-en
+corn,5,word,corn.,"Missing Letter, Spell the Picture",clear,owl-en
+light,5,word,light.,"Spelling Bee, Missing Letter, Spell the Picture",clear,owl-en
+a-heart,5,word,A heart!,Shapes,clear,owl-en
+pineapple,5,word,pineapple.,"Clap the Beat, First Sound Fishing, Letter Hunt",clear,owl-en
+tired,5,word,tired.,Read and Answer,clear,owl-en
+green-circle,5,word,green circle.,Shapes,clear,owl-en
+red-triangle,5,word,red triangle.,"Simon Says Tap, Shapes",clear,owl-en
+find-black,5,word,Find black.,Colours,clear,owl-en
+thank-you,5,word,Thank you!,Parrot Echo,clear,owl-en
+pie,5,word,pie.,Rhyme Rocket,clear,owl-en
+toes,5,word,Toes?,Rhyme Rocket,clear,owl-en
+strawberry,5,word,strawberry.,Clap the Beat,clear,owl-en
+find-cold,5,word,Find cold.,Opposites,clear,owl-en
+find-open,5,word,Find open.,Opposites,clear,owl-en
+small,5,word,small.,Opposites,clear,owl-en
+nut,5,word,nut.,"Missing Letter, Spell the Picture",clear,owl-en
+shark,5,word,shark.,"Missing Letter, Spell the Picture",clear,owl-en
+balloon,5,word,Balloon?,Rhyme Rocket,clear,owl-en
+tiger,5,word,tiger.,"Clap the Beat, First Sound Fishing, Letter Hunt",clear,owl-en
+parrot,5,word,Parrot?,First Sound Fishing,clear,owl-en
+a-book,5,word,a book.,"Caption Catch, Sort It: Grammar",clear,owl-en
+eight-oclock,5,word,eight o'clock.,Read and Answer,clear,owl-en
+blue-square,5,word,blue square.,"Simon Says Tap, Shapes",clear,owl-en
+red-circle,5,word,red circle.,"Simon Says Tap, Shapes",clear,owl-en
+orange-triangle,5,word,orange triangle.,"Simon Says Tap, Shapes",clear,owl-en
+orange-star,5,word,orange star.,"Simon Says Tap, Shapes",clear,owl-en
+candle,5,word,candle.,Clap the Beat,clear,owl-en
+kangaroo,5,word,kangaroo.,Clap the Beat,clear,owl-en
+fire,5,word,Fire?,First Sound Fishing,clear,owl-en
+find-closed,5,word,Find closed.,Opposites,clear,owl-en
+find-sad,5,word,Find sad.,Opposites,clear,owl-en
+find-fast,5,word,Find fast.,Opposites,clear,owl-en
+find-happy,5,word,Find happy.,Opposites,clear,owl-en
+cars,5,word,cars.,Sort It: Grammar,clear,owl-en
+balls,5,word,balls.,Sort It: Grammar,clear,owl-en
+cups,5,word,cups.,Sort It: Grammar,clear,owl-en
+watches,5,word,watches.,Sort It: Grammar,clear,owl-en
+foxes,5,word,foxes.,Sort It: Grammar,clear,owl-en
+dishes,5,word,dishes.,Sort It: Grammar,clear,owl-en
+people,5,word,people.,Sort It: Grammar,clear,owl-en
+children,5,word,children.,Sort It: Grammar,clear,owl-en
+boxes,5,word,boxes.,"Spelling Bee, Sort It: Grammar",clear,owl-en
+yellow-triangle,5,word,yellow triangle.,"Simon Says Tap, Shapes",clear,owl-en
+green-square,5,word,green square.,"Simon Says Tap, Shapes",clear,owl-en
+blue-circle,5,word,blue circle.,"Simon Says Tap, Shapes",clear,owl-en
+green-triangle,5,word,green triangle.,"Simon Says Tap, Shapes",clear,owl-en
+orange-square,5,word,orange square.,"Simon Says Tap, Shapes",clear,owl-en
+blue-star,5,word,blue star.,"Simon Says Tap, Shapes",clear,owl-en
+two-eggs,5,word,two eggs.,Parrot Echo,clear,owl-en
+zebra,5,word,zebra.,Clap the Beat,clear,owl-en
+find-go,5,word,Find go.,Opposites,clear,owl-en
+find-loud,5,word,Find loud.,Opposites,clear,owl-en
+find-stop,5,word,Find stop.,Opposites,clear,owl-en
+the-apple,5,word,The apple!,"Simon Says Tap, Tap What I Say",clear,owl-en
+the-baby,5,word,The baby!,Tap What I Say,clear,owl-en
+the-tree,5,word,The tree!,"Simon Says Tap, Tap What I Say",clear,owl-en
+man,5,word,man.,Sort It: Grammar,clear,owl-en
+a-cat,5,word,a cat.,"Caption Catch, Sort It: Grammar",clear,owl-en
+ice-cream,5,word,ice cream.,Sort It: Grammar,clear,owl-en
+a-oval,5,word,A oval!,Shapes,clear,owl-en
+orange-circle,5,word,orange circle.,"Simon Says Tap, Shapes",clear,owl-en
+purple-triangle,5,word,purple triangle.,"Simon Says Tap, Shapes",clear,owl-en
+purple-square,5,word,purple square.,"Simon Says Tap, Shapes",clear,owl-en
+yellow-circle,5,word,yellow circle.,"Simon Says Tap, Shapes",clear,owl-en
+red-rectangle,5,word,red rectangle.,Shapes,clear,owl-en
+yellow-star,5,word,yellow star.,"Simon Says Tap, Shapes",clear,owl-en
+the-goat,5,word,The goat!,"Simon Says Tap, Tap What I Say",clear,owl-en
+the-fish,5,word,The fish!,"Simon Says Tap, Tap What I Say",clear,owl-en
+the-dog,5,word,The dog!,"Simon Says Tap, Tap What I Say",clear,owl-en
+the-cup,5,word,The cup!,"Simon Says Tap, Tap What I Say",clear,owl-en
+the-key,5,word,The key!,"Simon Says Tap, Tap What I Say",clear,owl-en
+the-doctor,5,word,The doctor!,Tap What I Say,clear,owl-en
+the-trousers,5,word,The trousers!,Tap What I Say,clear,owl-en
+the-shoe,5,word,The shoe!,"Simon Says Tap, Tap What I Say",clear,owl-en
+computer,5,word,computer.,Clap the Beat,clear,owl-en
+find-quiet,5,word,Find quiet.,Opposites,clear,owl-en
+find-down,5,word,Find down.,Opposites,clear,owl-en
+find-hot,5,word,Find hot.,Opposites,clear,owl-en
+pens,5,word,pens.,Sort It: Grammar,clear,owl-en
+eggs,5,word,eggs.,Sort It: Grammar,clear,owl-en
+dresses,5,word,dresses.,Sort It: Grammar,clear,owl-en
+one-person,5,word,One person.,Sort It: Grammar,clear,owl-en
+women,5,word,women.,Sort It: Grammar,clear,owl-en
+my-mother,5,word,My mother.,Sort It: Grammar,clear,owl-en
+the-children,5,word,The children.,Sort It: Grammar,clear,owl-en
+an-egg,5,word,an egg.,"Caption Catch, Sort It: Grammar",clear,owl-en
+desk,5,word,desk.,Spelling Bee,clear,owl-en
+the-cat,5,word,The cat!,"Simon Says Tap, Tap What I Say",clear,owl-en
+the-nose,5,word,The nose!,Tap What I Say,clear,owl-en
+the-bus,5,word,The bus!,"Simon Says Tap, Tap What I Say",clear,owl-en
+a-rectangle,5,word,A rectangle!,Shapes,clear,owl-en
+red-star,5,word,red star.,Shapes,clear,owl-en
+yellow-square,5,word,yellow square.,"Simon Says Tap, Shapes",clear,owl-en
+red-square,5,word,red square.,"Simon Says Tap, Shapes",clear,owl-en
+purple-circle,5,word,purple circle.,"Simon Says Tap, Shapes",clear,owl-en
+purple-heart,5,word,purple heart.,Shapes,clear,owl-en
+blue-triangle,5,word,blue triangle.,"Simon Says Tap, Shapes",clear,owl-en
+blue-oval,5,word,blue oval.,Shapes,clear,owl-en
+yellow-heart,5,word,yellow heart.,Shapes,clear,owl-en
+the-banana,5,word,The banana!,"Simon Says Tap, Tap What I Say",clear,owl-en
+the-tomato,5,word,The tomato!,Tap What I Say,clear,owl-en
+the-leg,5,word,The leg!,Tap What I Say,clear,owl-en
+the-heart,5,word,The heart!,Tap What I Say,clear,owl-en
+the-grandmother,5,word,The grandmother!,Tap What I Say,clear,owl-en
+the-boy,5,word,The boy!,Tap What I Say,clear,owl-en
+the-ring,5,word,The ring!,Tap What I Say,clear,owl-en
+the-cap,5,word,The cap!,"Simon Says Tap, Tap What I Say",clear,owl-en
+the-glasses,5,word,The glasses!,Tap What I Say,clear,owl-en
+the-train,5,word,The train!,Tap What I Say,clear,owl-en
+the-rain,5,word,The rain!,Tap What I Say,clear,owl-en
+the-mountain,5,word,The mountain!,Tap What I Say,clear,owl-en
+big-key,5,word,big key.,Simon Says Tap,clear,owl-en
+small-spoon,5,word,small spoon.,Simon Says Tap,clear,owl-en
+small-bus,5,word,small bus.,Simon Says Tap,clear,owl-en
+my-nose,5,word,my nose.,Parrot Echo,clear,owl-en
+three-birds,5,word,three birds.,Parrot Echo,clear,owl-en
+spider,5,word,spider.,Clap the Beat,clear,owl-en
+find-night,5,word,Find night.,Opposites,clear,owl-en
+find-wet,5,word,Find wet.,Opposites,clear,owl-en
+glass,5,word,glass.,Sort It: Grammar,clear,owl-en
+one-mouse,5,word,One mouse.,Sort It: Grammar,clear,owl-en
+my-brother,5,word,My brother.,Sort It: Grammar,clear,owl-en
+owl,5,word,owl.,Sort It: Grammar,clear,owl-en
+a-bag,5,word,a bag.,Caption Catch,clear,owl-en
+swim,5,word,swim.,Spelling Bee,clear,owl-en
+make,5,word,make.,Spelling Bee,clear,owl-en
+rope,5,word,rope.,Spelling Bee,clear,owl-en
+were,5,word,were.,Spelling Bee,clear,owl-en
+jumping,5,word,jumping.,Spelling Bee,clear,owl-en
+smiled,5,word,smiled.,Spelling Bee,clear,owl-en
+shopping,5,word,shopping.,Spelling Bee,clear,owl-en
+believe,5,word,believe.,Spelling Bee,clear,owl-en
+the-lion,5,word,The lion!,Tap What I Say,clear,owl-en
+the-hen,5,word,The hen!,Tap What I Say,clear,owl-en
+the-orange,5,word,The orange!,Tap What I Say,clear,owl-en
+the-meat,5,word,The meat!,Tap What I Say,clear,owl-en
+the-plate,5,word,The plate!,Tap What I Say,clear,owl-en
+the-book,5,word,The book!,"Simon Says Tap, Tap What I Say",clear,owl-en
+the-ball,5,word,The ball!,Tap What I Say,clear,owl-en
+the-hand,5,word,The hand!,Tap What I Say,clear,owl-en
+the-eye,5,word,The eye!,Tap What I Say,clear,owl-en
+the-finger,5,word,The finger!,Tap What I Say,clear,owl-en
+the-shirt,5,word,The shirt!,Tap What I Say,clear,owl-en
+the-bajaj,5,word,The bajaj!,Tap What I Say,clear,owl-en
+the-moon,5,word,The moon!,Tap What I Say,clear,owl-en
+one-tooth,5,word,One tooth.,Sort It: Grammar,clear,owl-en
+a-dog,5,word,a dog.,"Caption Catch, Sort It: Grammar",clear,owl-en
+a-ball,5,word,a ball.,"Caption Catch, Sort It: Grammar",clear,owl-en
+a-sock,5,word,a sock.,Caption Catch,clear,owl-en
+a-key,5,word,a key.,Caption Catch,clear,owl-en
+lamp,5,word,lamp.,Spelling Bee,clear,owl-en
+park,5,word,park.,Spelling Bee,clear,owl-en
+play,5,word,play.,Spelling Bee,clear,owl-en
+time,5,word,time.,Spelling Bee,clear,owl-en
+where,5,word,where.,Spelling Bee,clear,owl-en
+there,5,word,there.,Spelling Bee,clear,owl-en
+played,5,word,played.,Spelling Bee,clear,owl-en
+walk-slowly,5,word,Walk slowly.,Spelling Bee,clear,owl-en
+slowly,5,word,slowly.,Spelling Bee,clear,owl-en
+happiness,5,word,happiness.,Spelling Bee,clear,owl-en
+beautiful,5,word,beautiful.,Spelling Bee,clear,owl-en
+remember,5,word,remember.,Spelling Bee,clear,owl-en
+yellow-oval,5,word,yellow oval.,Shapes,clear,owl-en
+green-rectangle,5,word,green rectangle.,Shapes,clear,owl-en
+purple-star,5,word,purple star.,"Simon Says Tap, Shapes",clear,owl-en
+purple-rectangle,5,word,purple rectangle.,Shapes,clear,owl-en
+orange-rectangle,5,word,orange rectangle.,Shapes,clear,owl-en
+green-heart,5,word,green heart.,Shapes,clear,owl-en
+the-rabbit,5,word,The rabbit!,Tap What I Say,clear,owl-en
+the-sheep,5,word,The sheep!,Tap What I Say,clear,owl-en
+the-watermelon,5,word,The watermelon!,Tap What I Say,clear,owl-en
+the-rice,5,word,The rice!,Tap What I Say,clear,owl-en
+the-house,5,word,The house!,Tap What I Say,clear,owl-en
+the-door,5,word,The door!,Tap What I Say,clear,owl-en
+the-mouth,5,word,The mouth!,Tap What I Say,clear,owl-en
+the-foot,5,word,The foot!,Tap What I Say,clear,owl-en
+the-mother,5,word,The mother!,Tap What I Say,clear,owl-en
+the-teacher,5,word,The teacher!,Tap What I Say,clear,owl-en
+the-umbrella,5,word,The umbrella!,Tap What I Say,clear,owl-en
+the-coat,5,word,The coat!,Tap What I Say,clear,owl-en
+the-school,5,word,The school!,Tap What I Say,clear,owl-en
+the-car,5,word,The car!,"Simon Says Tap, Tap What I Say",clear,owl-en
+small-cat,5,word,small cat.,Simon Says Tap,clear,owl-en
+big-dog,5,word,big dog.,Simon Says Tap,clear,owl-en
+small-car,5,word,small car.,Simon Says Tap,clear,owl-en
+big-ball,5,word,big ball.,Simon Says Tap,clear,owl-en
+big-banana,5,word,big banana.,Simon Says Tap,clear,owl-en
+big-goat,5,word,big goat.,Simon Says Tap,clear,owl-en
+big-apple,5,word,big apple.,Simon Says Tap,clear,owl-en
+big-shoe,5,word,big shoe.,Simon Says Tap,clear,owl-en
+big-fish,5,word,big fish.,Simon Says Tap,clear,owl-en
+find-small,5,word,Find small.,Opposites,clear,owl-en
+one-cup,5,word,One cup.,Sort It: Grammar,clear,owl-en
+goats,5,word,goats.,Sort It: Grammar,clear,owl-en
+one-dress,5,word,One dress.,Sort It: Grammar,clear,owl-en
+brushes,5,word,brushes.,Sort It: Grammar,clear,owl-en
+one-foot,5,word,One foot.,Sort It: Grammar,clear,owl-en
+mice,5,word,mice.,Sort It: Grammar,clear,owl-en
+men,5,word,men.,Sort It: Grammar,clear,owl-en
+teeth,5,word,teeth.,Sort It: Grammar,clear,owl-en
+an-apple,5,word,an apple.,"Caption Catch, Sort It: Grammar",clear,owl-en
+a-goat,5,word,a goat.,"Caption Catch, Sort It: Grammar",clear,owl-en
+an-orange,5,word,an orange.,Sort It: Grammar,clear,owl-en
+a-frog,5,word,a frog.,Caption Catch,clear,owl-en
+a-coat,5,word,a coat.,Caption Catch,clear,owl-en
+jump,5,word,jump.,Spelling Bee,clear,owl-en
+long,5,word,long.,Spelling Bee,clear,owl-en
+that,5,word,that.,Spelling Bee,clear,owl-en
+the,5,word,the.,Spelling Bee,clear,owl-en
+one,5,word,one.,Spelling Bee,clear,owl-en
+are,5,word,are.,Spelling Bee,clear,owl-en
+run-quickly,5,word,Run quickly.,Spelling Bee,clear,owl-en
+quickly,5,word,quickly.,Spelling Bee,clear,owl-en
+wishes,5,word,wishes.,Spelling Bee,clear,owl-en
+because,5,word,because.,Spelling Bee,clear,owl-en
+knew,5,word,knew.,Spelling Bee,clear,owl-en
+too,5,word,too.,Spelling Bee,clear,owl-en
+the-frog,5,word,The frog!,Tap What I Say,clear,owl-en
+the-bird,5,word,The bird!,Tap What I Say,clear,owl-en
+the-camel,5,word,The camel!,Tap What I Say,clear,owl-en
+the-cow,5,word,The cow!,Tap What I Say,clear,owl-en
+the-tea,5,word,The tea!,Tap What I Say,clear,owl-en
+the-carrot,5,word,The carrot!,Tap What I Say,clear,owl-en
+the-chair,5,word,The chair!,Tap What I Say,clear,owl-en
+the-broom,5,word,The broom!,Tap What I Say,clear,owl-en
+the-bag,5,word,The bag!,Tap What I Say,clear,owl-en
+the-television,5,word,The television!,Tap What I Say,clear,owl-en
+the-spoon,5,word,The spoon!,Tap What I Say,clear,owl-en
+the-tongue,5,word,The tongue!,Tap What I Say,clear,owl-en
+the-tooth,5,word,The tooth!,Tap What I Say,clear,owl-en
+the-ear,5,word,The ear!,Tap What I Say,clear,owl-en
+the-girl,5,word,The girl!,Tap What I Say,clear,owl-en
+the-father,5,word,The father!,Tap What I Say,clear,owl-en
+the-sea,5,word,The sea!,Tap What I Say,clear,owl-en
+one-shoe,5,word,One shoe.,Sort It: Grammar,clear,owl-en
+one-book,5,word,One book.,Sort It: Grammar,clear,owl-en
+brush,5,word,brush.,Sort It: Grammar,clear,owl-en
+one-dog,5,word,One dog.,Sort It: Grammar,clear,owl-en
+one-man,5,word,One man.,Sort It: Grammar,clear,owl-en
+child,5,word,child.,Sort It: Grammar,clear,owl-en
+woman,5,word,woman.,Sort It: Grammar,clear,owl-en
+an-umbrella,5,word,an umbrella.,Sort It: Grammar,clear,owl-en
+a-car,5,word,a car.,"Caption Catch, Sort It: Grammar",clear,owl-en
+an-ant,5,word,an ant.,Sort It: Grammar,clear,owl-en
+a-boat,5,word,a boat.,Caption Catch,clear,owl-en
+a-cup,5,word,a cup.,Caption Catch,clear,owl-en
+a-bird,5,word,a bird.,Caption Catch,clear,owl-en
+four-mangos,5,word,four mangos.,Caption Catch,clear,owl-en
+nest,5,word,nest.,Spelling Bee,clear,owl-en
+tent,5,word,tent.,Spelling Bee,clear,owl-en
+this,5,word,this.,Spelling Bee,clear,owl-en
+good-night,5,word,Good night.,Spelling Bee,clear,owl-en
+name,5,word,name.,Spelling Bee,clear,owl-en
+bone,5,word,bone.,Spelling Bee,clear,owl-en
+some,5,word,some.,Spelling Bee,clear,owl-en
+they,5,word,they.,Spelling Bee,clear,owl-en
+sitting,5,word,sitting.,Spelling Bee,clear,owl-en
+helped,5,word,helped.,Spelling Bee,clear,owl-en
+stopped,5,word,stopped.,Spelling Bee,clear,owl-en
+helpful,5,word,helpful.,Spelling Bee,clear,owl-en
+babies,5,word,babies.,Spelling Bee,clear,owl-en
+question,5,word,question.,Spelling Bee,clear,owl-en
+favourite,5,word,favourite.,Spelling Bee,clear,owl-en
+different,5,word,different.,Spelling Bee,clear,owl-en
+answer,5,word,answer.,Spelling Bee,clear,owl-en
+together,5,word,together.,Spelling Bee,clear,owl-en
+right,5,word,right.,Spelling Bee,clear,owl-en
+wear,5,word,wear.,Spelling Bee,clear,owl-en
+their,5,word,their.,Spelling Bee,clear,owl-en
+hear,5,word,hear.,Spelling Bee,clear,owl-en
+green-oval,5,word,green oval.,Shapes,clear,owl-en
+orange-oval,5,word,orange oval.,Shapes,clear,owl-en
+purple-oval,5,word,purple oval.,Shapes,clear,owl-en
+yellow-rectangle,5,word,yellow rectangle.,Shapes,clear,owl-en
+red-heart,5,word,red heart.,Shapes,clear,owl-en
+the-elephant,5,word,The elephant!,Tap What I Say,clear,owl-en
+the-horse,5,word,The horse!,Tap What I Say,clear,owl-en
+the-duck,5,word,The duck!,Tap What I Say,clear,owl-en
+the-monkey,5,word,The monkey!,Tap What I Say,clear,owl-en
+the-milk,5,word,The milk!,Tap What I Say,clear,owl-en
+the-egg,5,word,The egg!,Tap What I Say,clear,owl-en
+the-lemon,5,word,The lemon!,Tap What I Say,clear,owl-en
+the-water,5,word,The water!,Tap What I Say,clear,owl-en
+the-soap,5,word,The soap!,Tap What I Say,clear,owl-en
+the-clock,5,word,The clock!,Tap What I Say,clear,owl-en
+the-arm,5,word,The arm!,Tap What I Say,clear,owl-en
+the-gloves,5,word,The gloves!,Tap What I Say,clear,owl-en
+the-flower,5,word,The flower!,Tap What I Say,clear,owl-en
+the-plane,5,word,The plane!,Tap What I Say,clear,owl-en
+the-sock,5,word,The sock!,Tap What I Say,clear,owl-en
+small-ball,5,word,small ball.,Simon Says Tap,clear,owl-en
+small-shoe,5,word,small shoe.,Simon Says Tap,clear,owl-en
+big-tree,5,word,big tree.,Simon Says Tap,clear,owl-en
+small-apple,5,word,small apple.,Simon Says Tap,clear,owl-en
+small-banana,5,word,small banana.,Simon Says Tap,clear,owl-en
+big-cat,5,word,big cat.,Simon Says Tap,clear,owl-en
+big-spoon,5,word,big spoon.,Simon Says Tap,clear,owl-en
+big-car,5,word,big car.,Simon Says Tap,clear,owl-en
+big-cap,5,word,big cap.,Simon Says Tap,clear,owl-en
+small-cap,5,word,small cap.,Simon Says Tap,clear,owl-en
+big-cup,5,word,big cup.,Simon Says Tap,clear,owl-en
+big-bus,5,word,big bus.,Simon Says Tap,clear,owl-en
+small-tree,5,word,small tree.,Simon Says Tap,clear,owl-en
+one-goat,5,word,One goat.,Sort It: Grammar,clear,owl-en
+one-cat,5,word,One cat.,Sort It: Grammar,clear,owl-en
+one-dish,5,word,One dish.,Sort It: Grammar,clear,owl-en
+one-glass,5,word,One glass.,Sort It: Grammar,clear,owl-en
+one-fox,5,word,One fox.,Sort It: Grammar,clear,owl-en
+one-bus,5,word,One bus.,Sort It: Grammar,clear,owl-en
+one-sheep,5,word,One sheep.,Sort It: Grammar,clear,owl-en
+a-banana,5,word,a banana.,Sort It: Grammar,clear,owl-en
+an-owl,5,word,an owl.,Sort It: Grammar,clear,owl-en
+a-tree,5,word,a tree.,Caption Catch,clear,owl-en
+a-lion,5,word,a lion.,Caption Catch,clear,owl-en
+a-ring,5,word,a ring.,Caption Catch,clear,owl-en
+a-cake,5,word,a cake.,Caption Catch,clear,owl-en
+a-bus,5,word,a bus.,Caption Catch,clear,owl-en
+a-lemon,5,word,a lemon.,Caption Catch,clear,owl-en
+a-bike,5,word,a bike.,Caption Catch,clear,owl-en
+a-tomato,5,word,a tomato.,Caption Catch,clear,owl-en
+five-cows,5,word,five cows.,Caption Catch,clear,owl-en
+three-bags,5,word,three bags.,Caption Catch,clear,owl-en
+chin,5,word,chin.,Spelling Bee,clear,owl-en
+shop,5,word,shop.,Spelling Bee,clear,owl-en
+with,5,word,with.,Spelling Bee,clear,owl-en
+food,5,word,food.,Spelling Bee,clear,owl-en
+home,5,word,home.,Spelling Bee,clear,owl-en
+have,5,word,have.,Spelling Bee,clear,owl-en
+come,5,word,come.,Spelling Bee,clear,owl-en
+friend,5,word,friend.,Spelling Bee,clear,owl-en
+you,5,word,you.,Spelling Bee,clear,owl-en
+said,5,word,said.,Spelling Bee,clear,owl-en
+wanted,5,word,wanted.,Spelling Bee,clear,owl-en
+painter,5,word,painter.,Spelling Bee,clear,owl-en
+careful,5,word,careful.,Spelling Bee,clear,owl-en
+important,5,word,important.,Spelling Bee,clear,owl-en
+island,5,word,island.,Spelling Bee,clear,owl-en
+write,5,word,write.,Spelling Bee,clear,owl-en
+here,5,word,here.,Spelling Bee,clear,owl-en
+new,5,word,new.,Spelling Bee,clear,owl-en
+see,5,word,see.,Spelling Bee,clear,owl-en
+the-cake,5,word,The cake!,Tap What I Say,clear,owl-en
+the-phone,5,word,The phone!,Tap What I Say,clear,owl-en
+the-bed,5,word,The bed!,Tap What I Say,clear,owl-en
+the-grandfather,5,word,The grandfather!,Tap What I Say,clear,owl-en
+the-dress,5,word,The dress!,Tap What I Say,clear,owl-en
+the-bike,5,word,The bike!,Tap What I Say,clear,owl-en
+the-sun,5,word,The sun!,Tap What I Say,clear,owl-en
+the-mango,5,word,The mango!,Tap What I Say,clear,owl-en
+the-boat,5,word,The boat!,Tap What I Say,clear,owl-en
+one-pen,5,word,One pen.,Sort It: Grammar,clear,owl-en
+one-car,5,word,One car.,Sort It: Grammar,clear,owl-en
+one-egg,5,word,One egg.,Sort It: Grammar,clear,owl-en
+one-ball,5,word,One ball.,Sort It: Grammar,clear,owl-en
+one-brush,5,word,One brush.,Sort It: Grammar,clear,owl-en
+one-child,5,word,One child.,Sort It: Grammar,clear,owl-en
+one-woman,5,word,One woman.,Sort It: Grammar,clear,owl-en
+a-cow,5,word,a cow.,Caption Catch,clear,owl-en
+a-shoe,5,word,a shoe.,Caption Catch,clear,owl-en
+a-cap,5,word,a cap.,Caption Catch,clear,owl-en
+a-rabbit,5,word,a rabbit.,Caption Catch,clear,owl-en
+a-duck,5,word,a duck.,Caption Catch,clear,owl-en
+a-plane,5,word,a plane.,Caption Catch,clear,owl-en
+a-monkey,5,word,a monkey.,Caption Catch,clear,owl-en
+a-train,5,word,a train.,Caption Catch,clear,owl-en
+a-spoon,5,word,a spoon.,Caption Catch,clear,owl-en
+four-rings,5,word,four rings.,Caption Catch,clear,owl-en
+four-planes,5,word,four planes.,Caption Catch,clear,owl-en
+two-dogs,5,word,two dogs.,Caption Catch,clear,owl-en
+four-apples,5,word,four apples.,Caption Catch,clear,owl-en
+five-bikes,5,word,five bikes.,Caption Catch,clear,owl-en
+three-boats,5,word,three boats.,Caption Catch,clear,owl-en
+five-birds,5,word,five birds.,Caption Catch,clear,owl-en
+three-rabbits,5,word,three rabbits.,Caption Catch,clear,owl-en
+three-buses,5,word,three buses.,Caption Catch,clear,owl-en
+four-monkeys,5,word,four monkeys.,Caption Catch,clear,owl-en
+two-rabbits,5,word,two rabbits.,Caption Catch,clear,owl-en
+two-horses,5,word,two horses.,Caption Catch,clear,owl-en
+three-stars,5,word,three stars.,Caption Catch,clear,owl-en
+four-socks,5,word,four socks.,Caption Catch,clear,owl-en
+three-mangos,5,word,three mangos.,Caption Catch,clear,owl-en
+four-cups,5,word,four cups.,Caption Catch,clear,owl-en
+two-goats,5,word,two goats.,Caption Catch,clear,owl-en
+five-cups,5,word,five cups.,Caption Catch,clear,owl-en
+three-cakes,5,word,three cakes.,Caption Catch,clear,owl-en
+two-keys,5,word,two keys.,Caption Catch,clear,owl-en
+four-frogs,5,word,four frogs.,Caption Catch,clear,owl-en
+three-frogs,5,word,three frogs.,Caption Catch,clear,owl-en
+three-planes,5,word,three planes.,Caption Catch,clear,owl-en
+five-oranges,5,word,five oranges.,Caption Catch,clear,owl-en
+three-cars,5,word,three cars.,Caption Catch,clear,owl-en
+two-carrots,5,word,two carrots.,Caption Catch,clear,owl-en
+three-keys,5,word,three keys.,Caption Catch,clear,owl-en
+three-trees,5,word,three trees.,Caption Catch,clear,owl-en
+five-caps,5,word,five caps.,Caption Catch,clear,owl-en
+five-apples,5,word,five apples.,Caption Catch,clear,owl-en
+two-rings,5,word,two rings.,Caption Catch,clear,owl-en
+four-balls,5,word,four balls.,Caption Catch,clear,owl-en
+four-phones,5,word,four phones.,Caption Catch,clear,owl-en
+was,5,word,was.,Spelling Bee,clear,owl-en
+library,5,word,library.,Spelling Bee,clear,owl-en
+son,5,word,son.,Spelling Bee,clear,owl-en
+some-boxes-are-empty,5,sentence,Some boxes are empty.,"Adding, Counting, Find the Number",clear,owl-en
+some-are-left-over,5,sentence,Some are left over.,"Adding, Counting, Find the Number",clear,owl-en
+you-said-1,5,sentence,You said 1.,"Adding, Counting, Clap the Beat",clear,owl-en
+count-them-all,5,sentence,Count them all.,Adding,clear,owl-en
+tap-the-numbers-from-the-smallest-to-the-biggest,5,sentence,Tap the numbers from the smallest to the biggest.,Treasure Map: Numbers,clear,owl-en
+what-time-does-the-clock-show,5,sentence,What time does the clock show?,Telling Time,clear,owl-en
+put-the-days-in-order,5,sentence,Put the days in order.,Treasure Map: Days,clear,owl-en
+what-is-this,5,sentence,What is this?,Name It!,clear,owl-en
+tap-the-stones-in-order,5,sentence,Tap the stones in order.,Treasure Map: Numbers,clear,owl-en
+count-the-empty-spaces,5,sentence,Count the empty spaces.,Build It: Make 10,clear,owl-en
+find-the-smallest-one,5,sentence,Find the smallest one.,Big and Small,clear,owl-en
+find-the-biggest-one,5,sentence,Find the biggest one.,Big and Small,clear,owl-en
+you-said-2,5,sentence,You said 2.,"Adding, Counting, Clap the Beat",clear,owl-en
+which-side-has-more,5,sentence,Which side has more?,More or Less,clear,owl-en
+a-sentence-starts-with-a-capital-letter-and-ends,5,sentence,A sentence starts with a capital letter and ends with a full stop.,Fix-It Doctor,clear,owl-en
+the-pattern-repeats-in-groups-of-3,5,sentence,The pattern repeats in groups of 3.,Patterns,clear,owl-en
+put-the-months-in-order,5,sentence,Put the months in order.,Treasure Map: Days,clear,owl-en
+you-said-4,5,sentence,You said 4.,"Adding, Counting, Find the Number",clear,owl-en
+start-with-monday,5,sentence,Start with Monday.,Treasure Map: Days,clear,owl-en
+1-go-away,5,sentence,1 go away.,Taking Away,clear,owl-en
+which-word-fits,5,sentence,Which word fits?,Sort It: Grammar,clear,owl-en
+you-said-3,5,sentence,You said 3.,"Adding, Counting, Find the Number",clear,owl-en
+names-of-people-places-days-and-months-and-the-w,5,sentence,"Names of people, places, days and months, and the word I, always have a capital letter.",Fix-It Doctor,clear,owl-en
+a-question-ends-with-a-question-mark,5,sentence,A question ends with a question mark.,Fix-It Doctor,clear,owl-en
+you-said-5,5,sentence,You said 5.,"Adding, Counting, Find the Number",clear,owl-en
+that-is-the-smallest-one,5,sentence,That is the smallest one.,Big and Small,clear,owl-en
+that-is-the-biggest-one,5,sentence,That is the biggest one.,Big and Small,clear,owl-en
+find-the-tallest-tower,5,sentence,Find the tallest tower.,Big and Small,clear,owl-en
+you-said-6,5,sentence,You said 6.,"Adding, Counting, Find the Number",clear,owl-en
+3-claps,5,sentence,3 claps!,Clap the Beat,clear,owl-en
+find-the-shortest-tower,5,sentence,Find the shortest tower.,Big and Small,clear,owl-en
+2-claps,5,sentence,2 claps!,Clap the Beat,clear,owl-en
+1-clap,5,sentence,1 clap!,Clap the Beat,clear,owl-en
+there-are-2-rows,5,sentence,There are 2 rows.,Equal Groups,clear,owl-en
+you-said-7,5,sentence,You said 7.,"Adding, Counting, Find the Number",clear,owl-en
+2-go-away,5,sentence,2 go away.,Taking Away,clear,owl-en
+how-many-more-make-10,5,sentence,How many more make 10?,Build It: Make 10,clear,owl-en
+you-said-0,5,sentence,You said 0.,Taking Away,clear,owl-en
+the-pattern-repeats-in-groups-of-2,5,sentence,The pattern repeats in groups of 2.,Patterns,clear,owl-en
+how-many-more-make-20,5,sentence,How many more make 20?,Build It: Make 10,clear,owl-en
+find-1,5,sentence,Find 1.,"Build It: Numbers, Find the Number, Owl's Market",clear,owl-en
+start-with-january,5,sentence,Start with January.,Treasure Map: Days,clear,owl-en
+2-take-away-1-is-1,5,sentence,2 take away 1 is 1.,Taking Away,clear,owl-en
+you-said-8,5,sentence,You said 8.,"Adding, Counting, Find the Number",clear,owl-en
+that-is-2,5,sentence,That is 2.,"Find the Number, Owl's Market",clear,owl-en
+find-2,5,sentence,Find 2.,"Build It: Numbers, Find the Number, Owl's Market",clear,owl-en
+tap-the-numbers-from-the-biggest-to-the-smallest,5,sentence,Tap the numbers from the biggest to the smallest.,Treasure Map: Numbers,clear,owl-en
+count-in-10s,5,sentence,Count in 10s.,Treasure Map: Numbers,clear,owl-en
+count-in-2s,5,sentence,Count in 2s.,Treasure Map: Numbers,clear,owl-en
+count-in-5s,5,sentence,Count in 5s.,Treasure Map: Numbers,clear,owl-en
+count-back-in-10s,5,sentence,Count back in 10s.,Treasure Map: Numbers,clear,owl-en
+how-many-now,5,sentence,How many now?,Story Sums,clear,owl-en
+who-came-first,5,sentence,Who came first?,Sound Safari,clear,owl-en
+who-came-last,5,sentence,Who came last?,Sound Safari,clear,owl-en
+we-use-an-before-a-vowel-sound-like-an-apple,5,sentence,"We use an before a vowel sound, like an apple.",Fix-It Doctor,clear,owl-en
+use-were-and-are-with-more-than-one-and-was-and,5,sentence,"Use were and are with more than one, and was and is with one.",Fix-It Doctor,clear,owl-en
+some-doing-words-change-in-the-past-go-becomes-w,5,sentence,"Some doing words change in the past: go becomes went, eat becomes ate.",Fix-It Doctor,clear,owl-en
+that-is-a-circle,5,sentence,That is a circle.,Shapes,clear,owl-en
+the-pattern-repeats-in-groups-of-4,5,sentence,The pattern repeats in groups of 4.,Patterns,clear,owl-en
+4-claps,5,sentence,4 claps!,Clap the Beat,clear,owl-en
+what-number-is-missing,5,sentence,What number is missing?,Number Order,clear,owl-en
+count-with-me-1-2-3-hmm,5,sentence,"Count with me: 1, 2, 3, hmm.",Number Order,clear,owl-en
+what-number-comes-before,5,sentence,What number comes before?,Number Order,clear,owl-en
+find-an-animal,5,sentence,Find an animal.,Word Sort,clear,owl-en
+find-3,5,sentence,Find 3.,"Build It: Numbers, Find the Number",clear,owl-en
+that-is-the-tallest-tower,5,sentence,That is the tallest tower.,Big and Small,clear,owl-en
+there-are-3-rows,5,sentence,There are 3 rows.,Equal Groups,clear,owl-en
+that-is-a-square,5,sentence,That is a square.,Shapes,clear,owl-en
+that-is-1,5,sentence,That is 1.,"Find the Number, Owl's Market",clear,owl-en
+find-a-person,5,sentence,Find a person.,Word Sort,clear,owl-en
+find-something-to-wear,5,sentence,Find something to wear.,Word Sort,clear,owl-en
+something-to-wear,5,sentence,something to wear.,Word Sort,clear,owl-en
+cluck-cluck-cluck,5,sentence,"Cluck, cluck, cluck!",Sound Safari,clear,owl-en
+that-is-4,5,sentence,That is 4.,Find the Number,clear,owl-en
+you-said-10,5,sentence,You said 10.,"Adding, Counting, Find the Number",clear,owl-en
+find-5,5,sentence,Find 5.,"Build It: Numbers, Find the Number, Owl's Market",clear,owl-en
+start-with-10,5,sentence,Start with 10.,Treasure Map: Numbers,clear,owl-en
+find-something-you-can-ride-in,5,sentence,Find something you can ride in.,Word Sort,clear,owl-en
+something-you-can-ride-in,5,sentence,something you can ride in.,Word Sort,clear,owl-en
+you-said-9,5,sentence,You said 9.,"Adding, Counting, Find the Number",clear,owl-en
+that-is-3,5,sentence,That is 3!,Find the Number,clear,owl-en
+we-are-counting-down,5,sentence,We are counting down.,Number Order,clear,owl-en
+which-side-has-fewer,5,sentence,Which side has fewer?,More or Less,clear,owl-en
+that-is-the-shortest-tower,5,sentence,That is the shortest tower.,Big and Small,clear,owl-en
+that-is-5,5,sentence,That is 5.,"Find the Number, Owl's Market",clear,owl-en
+who-says-moo,5,sentence,Who says moo?,Sound Safari,clear,owl-en
+find-something-in-the-house,5,sentence,Find something in the house.,Word Sort,clear,owl-en
+something-in-the-house,5,sentence,something in the house.,Word Sort,clear,owl-en
+find-a-part-of-the-body,5,sentence,Find a part of the body.,Word Sort,clear,owl-en
+a-part-of-the-body,5,sentence,a part of the body.,Word Sort,clear,owl-en
+find-something-to-eat-or-drink,5,sentence,Find something to eat or drink.,Word Sort,clear,owl-en
+something-to-eat-or-drink,5,sentence,something to eat or drink.,Word Sort,clear,owl-en
+he-she-or-they,5,sentence,"He, she, or they?",Sort It: Grammar,clear,owl-en
+3-take-away-1-is-2,5,sentence,3 take away 1 is 2.,Taking Away,clear,owl-en
+3-go-away,5,sentence,3 go away.,Taking Away,clear,owl-en
+the-cow-says-moo,5,sentence,The cow says Moo!,Sound Safari,clear,owl-en
+how-many-cars,5,sentence,How many cars?,Counting,clear,owl-en
+lets-put-one-car-in-each-box,5,sentence,Let's put one car in each box.,Counting,clear,owl-en
+4-sides,5,sentence,4 sides.,Shapes,clear,owl-en
+there-are-4-rows,5,sentence,There are 4 rows.,Equal Groups,clear,owl-en
+who-says-cluck,5,sentence,Who says cluck?,Sound Safari,clear,owl-en
+that-is-a-triangle,5,sentence,That is a triangle.,Shapes,clear,owl-en
+what-is-this-person-doing,5,sentence,What is this person doing?,Name It!,clear,owl-en
+3-take-away-2-is-1,5,sentence,3 take away 2 is 1.,Taking Away,clear,owl-en
+pitter-patter-pitter-patter,5,sentence,"Pitter patter, pitter patter.",Sound Safari,clear,owl-en
+you-pay-with-20,5,sentence,You pay with 20.,Owl's Market,clear,owl-en
+2-plus-1-is-3,5,sentence,2 plus 1 is 3!,Adding,clear,owl-en
+start-with-30,5,sentence,Start with 30.,Treasure Map: Numbers,clear,owl-en
+how-many-do-they-have-together,5,sentence,How many do they have together?,Story Sums,clear,owl-en
+how-many-does-she-have-now,5,sentence,How many does she have now?,Story Sums,clear,owl-en
+how-many-more-make-5,5,sentence,How many more make 5?,Build It: Make 10,clear,owl-en
+how-much-for-both,5,sentence,How much for both?,Owl's Market,clear,owl-en
+how-much-for-all-three,5,sentence,How much for all three?,Owl's Market,clear,owl-en
+who-says-waah,5,sentence,Who says waah?,Sound Safari,clear,owl-en
+find-4,5,sentence,Find 4.,"Build It: Numbers, Find the Number",clear,owl-en
+3-plus-1-is-4,5,sentence,3 plus 1 is 4!,Adding,clear,owl-en
+count-with-me-3-4-5-hmm,5,sentence,"Count with me: 3, 4, 5, hmm.",Number Order,clear,owl-en
+2-rows-of-2-make-4,5,sentence,2 rows of 2 make 4.,Equal Groups,clear,owl-en
+how-many-apples,5,sentence,How many apples?,Counting,clear,owl-en
+lets-put-one-apple-in-each-box,5,sentence,Let's put one apple in each box.,Counting,clear,owl-en
+1-plus-2-is-3,5,sentence,1 plus 2 is 3!,Adding,clear,owl-en
+2-rows-of-3-make-6,5,sentence,2 rows of 3 make 6.,Equal Groups,clear,owl-en
+how-many-fish,5,sentence,How many fish?,Counting,clear,owl-en
+lets-put-one-fish-in-each-box,5,sentence,Let's put one fish in each box.,Counting,clear,owl-en
+who-says-neigh,5,sentence,Who says neigh?,Sound Safari,clear,owl-en
+that-is-a-star,5,sentence,That is a star.,Shapes,clear,owl-en
+which-side-has-more-strawberries,5,sentence,Which side has more strawberries?,More or Less,clear,owl-en
+how-many-strawberries,5,sentence,How many strawberries?,Counting,clear,owl-en
+lets-put-one-strawberry-in-each-box,5,sentence,Let's put one strawberry in each box.,Counting,clear,owl-en
+4-go-away,5,sentence,4 go away.,Taking Away,clear,owl-en
+is-the-bottle-more-than-half-full-or-less-than-h,5,sentence,"Is the bottle more than half full, or less than half full?",Sort It: Heavy and Full,clear,owl-en
+start-with-sunday,5,sentence,Start with Sunday.,Treasure Map: Days,clear,owl-en
+the-cat-says-meow,5,sentence,The cat says Meow!,Sound Safari,clear,owl-en
+who-says-meow,5,sentence,Who says meow?,Sound Safari,clear,owl-en
+the-sheep-says-baa,5,sentence,The sheep says Baa!,Sound Safari,clear,owl-en
+who-says-hiss,5,sentence,Who says hiss?,Sound Safari,clear,owl-en
+how-many-sheep,5,sentence,How many sheep?,Counting,clear,owl-en
+lets-put-one-sheep-in-each-box,5,sentence,Let's put one sheep in each box.,Counting,clear,owl-en
+5-is-more-than-2,5,sentence,5 is more than 2.,More or Less,clear,owl-en
+4-plus-1-is-5,5,sentence,4 plus 1 is 5!,Adding,clear,owl-en
+how-many-ladybugs,5,sentence,How many ladybugs?,Counting,clear,owl-en
+lets-put-one-ladybug-in-each-box,5,sentence,Let's put one ladybug in each box.,Counting,clear,owl-en
+how-many-turtles,5,sentence,How many turtles?,Counting,clear,owl-en
+lets-put-one-turtle-in-each-box,5,sentence,Let's put one turtle in each box.,Counting,clear,owl-en
+2-plus-2-is-4,5,sentence,2 plus 2 is 4!,Adding,clear,owl-en
+the-horse-says-neigh,5,sentence,The horse says Neigh!,Sound Safari,clear,owl-en
+the-hen-says-cluck-cluck-cluck,5,sentence,"The hen says Cluck, cluck, cluck!",Sound Safari,clear,owl-en
+who-says-maa,5,sentence,Who says maa?,Sound Safari,clear,owl-en
+the-baby-says-waah,5,sentence,The baby says Waah!,Sound Safari,clear,owl-en
+how-many-flowers,5,sentence,How many flowers?,Counting,clear,owl-en
+lets-put-one-flower-in-each-box,5,sentence,Let's put one flower in each box.,Counting,clear,owl-en
+how-many-balls,5,sentence,How many balls?,Counting,clear,owl-en
+lets-put-one-ball-in-each-box,5,sentence,Let's put one ball in each box.,Counting,clear,owl-en
+how-many-balloons,5,sentence,How many balloons?,Counting,clear,owl-en
+lets-put-one-balloon-in-each-box,5,sentence,Let's put one balloon in each box.,Counting,clear,owl-en
+is-the-bucket-more-than-half-full-or-less-than-h,5,sentence,"Is the bucket more than half full, or less than half full?",Sort It: Heavy and Full,clear,owl-en
+the-goat-says-maa,5,sentence,The goat says Maa!,Sound Safari,clear,owl-en
+the-snake-says-hiss,5,sentence,The snake says Hiss!,Sound Safari,clear,owl-en
+i-go-to-school-every-day,5,sentence,I go to school every day.,"Parrot Echo, Sentence Builder",clear,owl-en
+start-with-saturday,5,sentence,Start with Saturday.,Treasure Map: Days,clear,owl-en
+ten-more-adds-one-ten,5,sentence,Ten more adds one ten.,Build It: Numbers,clear,owl-en
+what-goes-beep-beep,5,sentence,What goes beep beep?,Sound Safari,clear,owl-en
+we-use-are-for-many,5,sentence,We use are for many.,Sort It: Grammar,clear,owl-en
+why-did-the-farmers-dance,5,sentence,Why did the farmers dance?,Read and Answer,clear,owl-en
+the-rain-would-help-their-farms,5,sentence,The rain would help their farms.,Read and Answer,clear,owl-en
+how-many-bananas,5,sentence,How many bananas?,Counting,clear,owl-en
+lets-put-one-banana-in-each-box,5,sentence,Let's put one banana in each box.,Counting,clear,owl-en
+which-side-has-more-sheep,5,sentence,Which side has more sheep?,More or Less,clear,owl-en
+here-are-3,5,sentence,Here are 3.,Build It: Make 10,clear,owl-en
+the-dog-says-woof,5,sentence,The dog says Woof!,Sound Safari,clear,owl-en
+the-car-goes-beep-beep,5,sentence,The car goes Beep beep!,Sound Safari,clear,owl-en
+how-many-chicks,5,sentence,How many chicks?,Counting,clear,owl-en
+lets-put-one-chick-in-each-box,5,sentence,Let's put one chick in each box.,Counting,clear,owl-en
+4-is-more-than-1,5,sentence,4 is more than 1.,More or Less,clear,owl-en
+5-is-more-than-1,5,sentence,5 is more than 1.,More or Less,clear,owl-en
+which-side-has-more-ladybugs,5,sentence,Which side has more ladybugs?,More or Less,clear,owl-en
+start-with-thursday,5,sentence,Start with Thursday.,Treasure Map: Days,clear,owl-en
+start-with-wednesday,5,sentence,Start with Wednesday.,Treasure Map: Days,clear,owl-en
+there-are-5-rows,5,sentence,There are 5 rows.,Equal Groups,clear,owl-en
+who-says-baa,5,sentence,Who says baa?,Sound Safari,clear,owl-en
+what-goes-pitter-patter,5,sentence,What goes pitter patter?,Sound Safari,clear,owl-en
+what-goes-ding-dong,5,sentence,What goes ding dong?,Sound Safari,clear,owl-en
+what-goes-ring-ring,5,sentence,What goes ring ring?,Sound Safari,clear,owl-en
+i-have-a-ball,5,sentence,I have a ball.,"Parrot Echo, Sentence Builder",clear,owl-en
+the-sun-is-hot,5,sentence,The sun is hot.,"Spelling Bee, Parrot Echo, Sentence Builder",clear,owl-en
+trace-the-letter-h,5,sentence,Trace the letter h.,Trace the Trail,clear,owl-en
+h-for-hat,5,sentence,"h, for hat.",Trace the Trail,clear,owl-en
+find-6,5,sentence,Find 6.,"Build It: Numbers, Find the Number",clear,owl-en
+here-are-4,5,sentence,Here are 4.,Build It: Make 10,clear,owl-en
+here-are-6,5,sentence,Here are 6.,Build It: Make 10,clear,owl-en
+the-bell-goes-ding-dong,5,sentence,The bell goes Ding dong!,Sound Safari,clear,owl-en
+count-with-me-2-3-4-hmm,5,sentence,"Count with me: 2, 3, 4, hmm.",Number Order,clear,owl-en
+1-plus-1-is-2,5,sentence,1 plus 1 is 2!,Adding,clear,owl-en
+is-the-jug-more-than-half-full-or-less-than-half,5,sentence,"Is the jug more than half full, or less than half full?",Sort It: Heavy and Full,clear,owl-en
+who-says-hoo,5,sentence,Who says hoo?,Sound Safari,clear,owl-en
+the-rain-goes-pitter-patter-pitter-patter,5,sentence,"The rain goes Pitter patter, pitter patter.",Sound Safari,clear,owl-en
+the-clock-goes-tick-tock,5,sentence,The clock goes Tick tock!,Sound Safari,clear,owl-en
+which-side-has-more-cars,5,sentence,Which side has more cars?,More or Less,clear,owl-en
+5-go-away,5,sentence,5 go away.,Taking Away,clear,owl-en
+3-rows-of-3-make-9,5,sentence,3 rows of 3 make 9.,Equal Groups,clear,owl-en
+the-duck-says-quack,5,sentence,The duck says Quack!,Sound Safari,clear,owl-en
+the-mouse-says-squeak,5,sentence,The mouse says Squeak!,Sound Safari,clear,owl-en
+the-phone-goes-ring-ring,5,sentence,The phone goes Ring ring!,Sound Safari,clear,owl-en
+we-use-this-for-one,5,sentence,We use this for one.,Sort It: Grammar,clear,owl-en
+we-use-that-for-one,5,sentence,We use that for one.,Sort It: Grammar,clear,owl-en
+trace-the-letter-e,5,sentence,Trace the letter e.,Trace the Trail,clear,owl-en
+e-for-egg,5,sentence,"e, for egg.",Trace the Trail,clear,owl-en
+how-many-camels-are-on-the-farm,5,sentence,How many camels are on the farm?,Read and Answer,clear,owl-en
+what-is-your-name,5,sentence,What is your name?,"Spelling Bee, Sentence Builder",clear,owl-en
+6-sides,5,sentence,6 sides.,Shapes,clear,owl-en
+which-side-has-more-chicks,5,sentence,Which side has more chicks?,More or Less,clear,owl-en
+the-left-side-is-9,5,sentence,The left side is 9.,Greater or Less,clear,owl-en
+9-and-1-make-10,5,sentence,9 and 1 make 10!,Build It: Make 10,clear,owl-en
+key-starts-with-k,5,sentence,key starts with k.,Letter Hunt,clear,owl-en
+how-many-pens-does-abdi-have-now,5,sentence,How many pens does Abdi have now?,Read and Answer,clear,owl-en
+find-the-shape-with-4-sides,5,sentence,Find the shape with 4 sides.,Shapes,clear,owl-en
+a-square-has-4-sides,5,sentence,A square has 4 sides.,Shapes,clear,owl-en
+find-the-one-with-4-sides,5,sentence,Find the one with 4 sides.,Shapes,clear,owl-en
+which-side-has-more-apples,5,sentence,Which side has more apples?,More or Less,clear,owl-en
+ten-less-adds-one-ten-less,5,sentence,Ten less adds one ten less.,Build It: Numbers,clear,owl-en
+6-and-4-make-10,5,sentence,6 and 4 make 10!,Build It: Make 10,clear,owl-en
+the-bird-says-tweet,5,sentence,The bird says Tweet!,Sound Safari,clear,owl-en
+the-owl-says-hoo,5,sentence,The owl says Hoo!,Sound Safari,clear,owl-en
+we-use-were-for-many,5,sentence,We use were for many.,Sort It: Grammar,clear,owl-en
+why-did-faduma-win-the-prize,5,sentence,Why did Faduma win the prize?,Read and Answer,clear,owl-en
+she-practised-a-lot,5,sentence,She practised a lot.,Read and Answer,clear,owl-en
+5-sides,5,sentence,5 sides.,Shapes,clear,owl-en
+3-sides,5,sentence,3 sides.,Shapes,clear,owl-en
+5-is-more-than-3,5,sentence,5 is more than 3.,More or Less,clear,owl-en
+4-take-away-1-is-3,5,sentence,4 take away 1 is 3.,Taking Away,clear,owl-en
+4-take-away-2-is-2,5,sentence,4 take away 2 is 2.,Taking Away,clear,owl-en
+is-the-bottle-full-half-full-or-empty,5,sentence,"Is the bottle full, half full, or empty?",Sort It: Heavy and Full,clear,owl-en
+start-with-friday,5,sentence,Start with Friday.,Treasure Map: Days,clear,owl-en
+start-with-tuesday,5,sentence,Start with Tuesday.,Treasure Map: Days,clear,owl-en
+what-is-half-of-6,5,sentence,What is half of 6?,Doubles and Halves,clear,owl-en
+here-are-2,5,sentence,Here are 2.,Build It: Make 10,clear,owl-en
+here-are-9,5,sentence,Here are 9.,Build It: Make 10,clear,owl-en
+find-the-5-coin,5,sentence,Find the 5 coin.,Owl's Market,clear,owl-en
+who-says-ooh-ooh,5,sentence,Who says ooh ooh?,Sound Safari,clear,owl-en
+the-bee-says-buzz,5,sentence,The bee says Buzz!,Sound Safari,clear,owl-en
+what-goes-choo-choo,5,sentence,What goes choo choo?,Sound Safari,clear,owl-en
+what-goes-tick-tock,5,sentence,What goes tick tock?,Sound Safari,clear,owl-en
+we-use-these-for-many,5,sentence,We use these for many.,Sort It: Grammar,clear,owl-en
+why-did-the-kite-look-like-a-tiny-dot,5,sentence,Why did the kite look like a tiny dot?,Read and Answer,clear,owl-en
+it-was-very-high,5,sentence,It was very high.,Read and Answer,clear,owl-en
+count-with-me-4-5-6-hmm,5,sentence,"Count with me: 4, 5, 6, hmm.",Number Order,clear,owl-en
+what-is-double-5,5,sentence,What is double 5?,Doubles and Halves,clear,owl-en
+here-are-1,5,sentence,Here are 1.,Build It: Make 10,clear,owl-en
+the-train-goes-choo-choo,5,sentence,The train goes Choo choo!,Sound Safari,clear,owl-en
+trace-the-letter-s,5,sentence,Trace the letter s.,Trace the Trail,clear,owl-en
+s-for-sun,5,sentence,"s, for sun.",Trace the Trail,clear,owl-en
+she-liked-it,5,sentence,She liked it.,Read and Answer,clear,owl-en
+spell-the-word-pen,5,sentence,Spell the word: pen.,Spell the Picture,clear,owl-en
+spell-the-word-bug,5,sentence,Spell the word: bug.,Spell the Picture,clear,owl-en
+that-is-6,5,sentence,That is 6!,Find the Number,clear,owl-en
+find-7,5,sentence,Find 7.,"Build It: Numbers, Find the Number",clear,owl-en
+find-8,5,sentence,Find 8.,"Build It: Numbers, Find the Number",clear,owl-en
+which-side-has-more-flowers,5,sentence,Which side has more flowers?,More or Less,clear,owl-en
+4-is-more-than-2,5,sentence,4 is more than 2.,More or Less,clear,owl-en
+start-with-40,5,sentence,Start with 40.,Treasure Map: Numbers,clear,owl-en
+start-with-60,5,sentence,Start with 60.,Treasure Map: Numbers,clear,owl-en
+find-the-2-coin,5,sentence,Find the 2 coin.,Owl's Market,clear,owl-en
+who-says-quack,5,sentence,Who says quack?,Sound Safari,clear,owl-en
+who-says-ribbit,5,sentence,Who says ribbit?,Sound Safari,clear,owl-en
+the-bus-is-big-and-yellow,5,sentence,The bus is big and yellow.,Parrot Echo,clear,owl-en
+how-are-you,5,sentence,How are you?,Parrot Echo,clear,owl-en
+i-am-fine-thank-you,5,sentence,"I am fine, thank you.",Parrot Echo,clear,owl-en
+i-wash-my-hands-before-i-eat,5,sentence,I wash my hands before I eat.,Parrot Echo,clear,owl-en
+look-at-the-parts-and-say-it-slowly-television,5,sentence,Look at the parts and say it slowly: television.,Clap the Beat,clear,owl-en
+where-does-the-cat-sleep,5,sentence,Where does the cat sleep?,Read and Answer,clear,owl-en
+under-the-table,5,sentence,under the table,Read and Answer,clear,owl-en
+what-was-the-weather-like,5,sentence,What was the weather like?,Read and Answer,clear,owl-en
+which-side-has-more-balls,5,sentence,Which side has more balls?,More or Less,clear,owl-en
+4-plus-2-is-6,5,sentence,4 plus 2 is 6!,Adding,clear,owl-en
+4-take-away-3-is-1,5,sentence,4 take away 3 is 1.,Taking Away,clear,owl-en
+here-are-8,5,sentence,Here are 8.,Build It: Make 10,clear,owl-en
+here-are-5,5,sentence,Here are 5.,Build It: Make 10,clear,owl-en
+the-monkey-says-ooh-ooh,5,sentence,The monkey says Ooh ooh!,Sound Safari,clear,owl-en
+look-at-the-parts-and-say-it-slowly-crocodile,5,sentence,Look at the parts and say it slowly: crocodile.,Clap the Beat,clear,owl-en
+trace-the-letter-m,5,sentence,Trace the letter m.,Trace the Trail,clear,owl-en
+m-for-moon,5,sentence,"m, for moon.",Trace the Trail,clear,owl-en
+trace-the-letter-d,5,sentence,Trace the letter d.,Trace the Trail,clear,owl-en
+d-for-dog,5,sentence,"d, for dog.",Trace the Trail,clear,owl-en
+trace-the-letter-c,5,sentence,Trace the letter c.,Trace the Trail,clear,owl-en
+c-for-cat,5,sentence,"c, for cat.",Trace the Trail,clear,owl-en
+why-did-ladan-wear-the-jumper,5,sentence,Why did Ladan wear the jumper?,Read and Answer,clear,owl-en
+it-was-a-gift-she-loved,5,sentence,It was a gift she loved.,Read and Answer,clear,owl-en
+what-does-this-sentence-tell-us,5,sentence,What does this sentence tell us?,Read and Answer,clear,owl-en
+the-library-was-very-quiet,5,sentence,The library was very quiet.,Read and Answer,clear,owl-en
+which-side-has-more-balloons,5,sentence,Which side has more balloons?,More or Less,clear,owl-en
+which-side-has-more-fish,5,sentence,Which side has more fish?,More or Less,clear,owl-en
+2-plus-3-is-5,5,sentence,2 plus 3 is 5!,Adding,clear,owl-en
+is-the-bucket-full-half-full-or-empty,5,sentence,"Is the bucket full, half full, or empty?",Sort It: Heavy and Full,clear,owl-en
+is-the-glass-more-than-half-full-or-less-than-ha,5,sentence,"Is the glass more than half full, or less than half full?",Sort It: Heavy and Full,clear,owl-en
+start-with-90,5,sentence,Start with 90.,Treasure Map: Numbers,clear,owl-en
+start-with-70,5,sentence,Start with 70.,Treasure Map: Numbers,clear,owl-en
+the-right-side-is-9,5,sentence,The right side is 9.,Greater or Less,clear,owl-en
+here-are-7,5,sentence,Here are 7.,Build It: Make 10,clear,owl-en
+find-the-1-coin,5,sentence,Find the 1 coin.,Owl's Market,clear,owl-en
+who-says-woof,5,sentence,Who says woof?,Sound Safari,clear,owl-en
+the-drum-goes-boom,5,sentence,The drum goes Boom!,Sound Safari,clear,owl-en
+we-use-is-for-one,5,sentence,We use is for one.,Sort It: Grammar,clear,owl-en
+water-starts-with-w,5,sentence,water starts with w.,Letter Hunt,clear,owl-en
+which-picture-starts-with-the-letter-c,5,sentence,Which picture starts with the letter c?,Letter Hunt,clear,owl-en
+find-the-one-that-starts-with-c,5,sentence,Find the one that starts with c.,Letter Hunt,clear,owl-en
+which-picture-starts-with-the-letter-f,5,sentence,Which picture starts with the letter f?,Letter Hunt,clear,owl-en
+find-the-one-that-starts-with-f,5,sentence,Find the one that starts with f.,Letter Hunt,clear,owl-en
+which-picture-starts-with-the-letter-g,5,sentence,Which picture starts with the letter g?,Letter Hunt,clear,owl-en
+find-the-one-that-starts-with-g,5,sentence,Find the one that starts with g.,Letter Hunt,clear,owl-en
+trace-the-letter-r,5,sentence,Trace the letter r.,Trace the Trail,clear,owl-en
+r-for-rain,5,sentence,"r, for rain.",Trace the Trail,clear,owl-en
+what-kind-of-friend-is-ali,5,sentence,What kind of friend is Ali?,Read and Answer,clear,owl-en
+what-is-double-1,5,sentence,What is double 1?,Doubles and Halves,clear,owl-en
+what-is-the-opposite-of-hot,5,sentence,What is the opposite of hot?,Opposites,clear,owl-en
+hot-and-cold-are-opposites,5,sentence,hot and cold are opposites.,Opposites,clear,owl-en
+we-use-was-for-one,5,sentence,We use was for one.,Sort It: Grammar,clear,owl-en
+king-starts-with-k,5,sentence,king starts with k.,Letter Hunt,clear,owl-en
+which-picture-starts-with-the-letter-p,5,sentence,Which picture starts with the letter p?,Letter Hunt,clear,owl-en
+find-the-one-that-starts-with-p,5,sentence,Find the one that starts with p.,Letter Hunt,clear,owl-en
+which-picture-starts-with-the-letter-t,5,sentence,Which picture starts with the letter t?,Letter Hunt,clear,owl-en
+find-the-one-that-starts-with-t,5,sentence,Find the one that starts with t.,Letter Hunt,clear,owl-en
+trace-the-letter-p,5,sentence,Trace the letter p.,Trace the Trail,clear,owl-en
+p-for-pen,5,sentence,"p, for pen.",Trace the Trail,clear,owl-en
+does-a-week-have-ten-days,5,sentence,Does a week have ten days?,Yes or No Island,clear,owl-en
+how-many-mangoes-are-left,5,sentence,How many mangoes are left?,Read and Answer,clear,owl-en
+spell-the-word-cat,5,sentence,Spell the word: cat.,Spell the Picture,clear,owl-en
+grandma-tells-me-a-story,5,sentence,Grandma tells me a story.,Sentence Builder,clear,owl-en
+can-you-help-me-please,5,sentence,Can you help me please?,Sentence Builder,clear,owl-en
+the-camel-was-thirsty-so-it-drank-water,5,sentence,The camel was thirsty so it drank water.,Sentence Builder,clear,owl-en
+that-is-7,5,sentence,That is 7!,Find the Number,clear,owl-en
+7-dots,5,sentence,7 dots!,Find the Number,clear,owl-en
+that-is-a-heart,5,sentence,That is a heart.,Shapes,clear,owl-en
+find-the-green-star,5,sentence,Find the green star.,Shapes,clear,owl-en
+which-number-is-smaller,5,sentence,Which number is smaller?,More or Less,clear,owl-en
+1-plus-3-is-4,5,sentence,1 plus 3 is 4!,Adding,clear,owl-en
+5-plus-1-is-6,5,sentence,5 plus 1 is 6!,Adding,clear,owl-en
+start-with-february,5,sentence,Start with February.,Treasure Map: Days,clear,owl-en
+start-with-december,5,sentence,Start with December.,Treasure Map: Days,clear,owl-en
+find-10,5,sentence,Find 10.,"Build It: Numbers, Owl's Market",clear,owl-en
+start-with-50,5,sentence,Start with 50.,Treasure Map: Numbers,clear,owl-en
+start-with-2,5,sentence,Start with 2.,Treasure Map: Numbers,clear,owl-en
+start-with-25,5,sentence,Start with 25.,Treasure Map: Numbers,clear,owl-en
+the-right-side-is-5,5,sentence,The right side is 5.,Greater or Less,clear,owl-en
+the-left-side-is-7,5,sentence,The left side is 7.,Greater or Less,clear,owl-en
+the-left-side-is-6,5,sentence,The left side is 6.,Greater or Less,clear,owl-en
+the-left-side-is-10,5,sentence,The left side is 10.,Greater or Less,clear,owl-en
+the-left-side-is-12,5,sentence,The left side is 12.,Greater or Less,clear,owl-en
+the-left-side-is-13,5,sentence,The left side is 13.,Greater or Less,clear,owl-en
+7-and-3-make-10,5,sentence,7 and 3 make 10!,Build It: Make 10,clear,owl-en
+you-have-50,5,sentence,You have 50.,Owl's Market,clear,owl-en
+that-is-more-than-50,5,sentence,That is more than 50.,Owl's Market,clear,owl-en
+the-frog-says-ribbit,5,sentence,The frog says Ribbit!,Sound Safari,clear,owl-en
+who-says-buzz,5,sentence,Who says buzz?,Sound Safari,clear,owl-en
+who-says-squeak,5,sentence,Who says squeak?,Sound Safari,clear,owl-en
+what-goes-boom,5,sentence,What goes boom?,Sound Safari,clear,owl-en
+a-tall-tree,5,sentence,a tall tree,Parrot Echo,clear,owl-en
+a-red-apple,5,sentence,a red apple,Parrot Echo,clear,owl-en
+a-white-goat,5,sentence,a white goat,Parrot Echo,clear,owl-en
+this-is-my-nose,5,sentence,This is my nose.,Parrot Echo,clear,owl-en
+my-mother-is-cooking-rice,5,sentence,My mother is cooking rice.,Parrot Echo,clear,owl-en
+look-at-the-parts-and-say-it-slowly-helicopter,5,sentence,Look at the parts and say it slowly: helicopter.,Clap the Beat,clear,owl-en
+trace-the-letter-n,5,sentence,Trace the letter n.,Trace the Trail,clear,owl-en
+n-for-nose,5,sentence,"n, for nose.",Trace the Trail,clear,owl-en
+trace-the-letter-i,5,sentence,Trace the letter i.,Trace the Trail,clear,owl-en
+i-for-insect,5,sentence,"i, for insect.",Trace the Trail,clear,owl-en
+what-is-the-dog-called,5,sentence,What is the dog called?,Read and Answer,clear,owl-en
+when-is-the-market-quiet,5,sentence,When is the market quiet?,Read and Answer,clear,owl-en
+why-did-abdi-sigh,5,sentence,Why did Abdi sigh?,Read and Answer,clear,owl-en
+he-missed-the-bus,5,sentence,He missed the bus.,Read and Answer,clear,owl-en
+spell-the-word-hen,5,sentence,Spell the word: hen.,Spell the Picture,clear,owl-en
+we-play-in-the-park,5,sentence,We play in the park.,"Spelling Bee, Sentence Builder",clear,owl-en
+my-sister-reads-a-book,5,sentence,My sister reads a book.,Sentence Builder,clear,owl-en
+who-is-at-the-door,5,sentence,Who is at the door?,Sentence Builder,clear,owl-en
+my-brother-kicked-the-ball-very-high,5,sentence,My brother kicked the ball very high.,Sentence Builder,clear,owl-en
+2-dots,5,sentence,2 dots!,Find the Number,clear,owl-en
+5-dots,5,sentence,5 dots!,Find the Number,clear,owl-en
+3-plus-2-is-5,5,sentence,3 plus 2 is 5!,Adding,clear,owl-en
+the-bottle-is-empty,5,sentence,The bottle is empty.,Sort It: Heavy and Full,clear,owl-en
+the-right-side-is-8,5,sentence,The right side is 8.,Greater or Less,clear,owl-en
+the-left-side-is-11,5,sentence,The left side is 11.,Greater or Less,clear,owl-en
+the-right-side-is-11,5,sentence,The right side is 11.,Greater or Less,clear,owl-en
+the-right-side-is-13,5,sentence,The right side is 13.,Greater or Less,clear,owl-en
+it-is-9-oclock,5,sentence,It is 9 o'clock.,Telling Time,clear,owl-en
+what-is-double-2,5,sentence,What is double 2?,Doubles and Halves,clear,owl-en
+what-is-half-of-10,5,sentence,What is half of 10?,Doubles and Halves,clear,owl-en
+8-and-2-make-10,5,sentence,8 and 2 make 10!,Build It: Make 10,clear,owl-en
+where-is-my-shoe,5,sentence,Where is my shoe?,"Spelling Bee, Parrot Echo",clear,owl-en
+we-use-those-for-many,5,sentence,We use those for many.,Sort It: Grammar,clear,owl-en
+watermelon-starts-with-w,5,sentence,watermelon starts with w.,Letter Hunt,clear,owl-en
+which-picture-starts-with-the-letter-d,5,sentence,Which picture starts with the letter d?,Letter Hunt,clear,owl-en
+find-the-one-that-starts-with-d,5,sentence,Find the one that starts with d.,Letter Hunt,clear,owl-en
+horse-starts-with-h,5,sentence,horse starts with h.,Letter Hunt,clear,owl-en
+trace-the-letter-t,5,sentence,Trace the letter t.,Trace the Trail,clear,owl-en
+t-for-tree,5,sentence,"t, for tree.",Trace the Trail,clear,owl-en
+trace-the-letter-o,5,sentence,Trace the letter o.,Trace the Trail,clear,owl-en
+o-for-octopus,5,sentence,"o, for octopus.",Trace the Trail,clear,owl-en
+how-did-the-boy-feel,5,sentence,How did the boy feel?,Read and Answer,clear,owl-en
+i-see-a-cat,5,sentence,I see a cat.,Sentence Builder,clear,owl-en
+find-the-green-circle,5,sentence,Find the green circle.,Shapes,clear,owl-en
+which-side-has-more-turtles,5,sentence,Which side has more turtles?,More or Less,clear,owl-en
+which-side-has-more-bananas,5,sentence,Which side has more bananas?,More or Less,clear,owl-en
+3-is-more-than-1,5,sentence,3 is more than 1.,More or Less,clear,owl-en
+2-plus-4-is-6,5,sentence,2 plus 4 is 6!,Adding,clear,owl-en
+there-are-2-chicks,5,sentence,There are 2 chicks.,Taking Away,clear,owl-en
+is-the-bottle-full-or-empty,5,sentence,Is the bottle full or empty?,Sort It: Heavy and Full,clear,owl-en
+start-with-march,5,sentence,Start with March.,Treasure Map: Days,clear,owl-en
+start-with-20,5,sentence,Start with 20.,Treasure Map: Numbers,clear,owl-en
+start-with-15,5,sentence,Start with 15.,Treasure Map: Numbers,clear,owl-en
+start-with-80,5,sentence,Start with 80.,Treasure Map: Numbers,clear,owl-en
+the-left-side-is-8,5,sentence,The left side is 8.,Greater or Less,clear,owl-en
+the-right-side-is-6,5,sentence,The right side is 6.,Greater or Less,clear,owl-en
+the-right-side-is-12,5,sentence,The right side is 12.,Greater or Less,clear,owl-en
+the-right-side-is-16,5,sentence,The right side is 16.,Greater or Less,clear,owl-en
+what-time-will-it-be-in-2-hours,5,sentence,What time will it be in 2 hours?,Telling Time,clear,owl-en
+what-is-double-4,5,sentence,What is double 4?,Doubles and Halves,clear,owl-en
+4-rows-of-4-make-16,5,sentence,4 rows of 4 make 16.,Equal Groups,clear,owl-en
+4-and-1-make-5,5,sentence,4 and 1 make 5!,Build It: Make 10,clear,owl-en
+3-and-7-make-10,5,sentence,3 and 7 make 10!,Build It: Make 10,clear,owl-en
+how-many-more-make-6,5,sentence,How many more make 6?,Build It: Make 10,clear,owl-en
+we-have-10,5,sentence,We have 10.,Build It: Make 10,clear,owl-en
+count-on-in-tens-from-10,5,sentence,Count on in tens from 10.,Build It: Make 10,clear,owl-en
+10-and-90-make-100,5,sentence,10 and 90 make 100!,Build It: Make 10,clear,owl-en
+we-have-60,5,sentence,We have 60.,Build It: Make 10,clear,owl-en
+count-on-in-tens-from-60,5,sentence,Count on in tens from 60.,Build It: Make 10,clear,owl-en
+60-and-40-make-100,5,sentence,60 and 40 make 100!,Build It: Make 10,clear,owl-en
+who-says-tweet,5,sentence,Who says tweet?,Sound Safari,clear,owl-en
+next-to-the-table,5,sentence,next to the table.,Simon Says Tap,clear,owl-en
+i-like-mango,5,sentence,I like mango.,Parrot Echo,clear,owl-en
+look-at-the-moon,5,sentence,Look at the moon.,Parrot Echo,clear,owl-en
+my-name-is-garaad,5,sentence,My name is Garaad.,Parrot Echo,clear,owl-en
+what-rhymes-with-pie,5,sentence,What rhymes with pie?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-door,5,sentence,What rhymes with door?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-snake,5,sentence,What rhymes with snake?,Rhyme Rocket,clear,owl-en
+look-at-the-parts-and-say-it-slowly-caterpillar,5,sentence,Look at the parts and say it slowly: caterpillar.,Clap the Beat,clear,owl-en
+what-is-the-opposite-of-night,5,sentence,What is the opposite of night?,Opposites,clear,owl-en
+night-and-day-are-opposites,5,sentence,night and day are opposites.,Opposites,clear,owl-en
+what-is-the-opposite-of-day,5,sentence,What is the opposite of day?,Opposites,clear,owl-en
+day-and-night-are-opposites,5,sentence,day and night are opposites.,Opposites,clear,owl-en
+what-is-the-opposite-of-old,5,sentence,What is the opposite of old?,Opposites,clear,owl-en
+old-and-young-are-opposites,5,sentence,old and young are opposites.,Opposites,clear,owl-en
+hmm-likes-football,5,sentence,hmm likes football.,Sort It: Grammar,clear,owl-en
+he-likes-football,5,sentence,He likes football.,Sort It: Grammar,clear,owl-en
+which-picture-starts-with-the-letter-w,5,sentence,Which picture starts with the letter w?,Letter Hunt,clear,owl-en
+find-the-one-that-starts-with-w,5,sentence,Find the one that starts with w.,Letter Hunt,clear,owl-en
+which-picture-starts-with-the-letter-k,5,sentence,Which picture starts with the letter k?,Letter Hunt,clear,owl-en
+find-the-one-that-starts-with-k,5,sentence,Find the one that starts with k.,Letter Hunt,clear,owl-en
+goat-starts-with-g,5,sentence,goat starts with g.,Letter Hunt,clear,owl-en
+trace-the-letter-u,5,sentence,Trace the letter u.,Trace the Trail,clear,owl-en
+u-for-umbrella,5,sentence,"u, for umbrella.",Trace the Trail,clear,owl-en
+trace-the-letter-f,5,sentence,Trace the letter f.,Trace the Trail,clear,owl-en
+f-for-fish,5,sentence,"f, for fish.",Trace the Trail,clear,owl-en
+trace-the-letter-w,5,sentence,Trace the letter w.,Trace the Trail,clear,owl-en
+w-for-water,5,sentence,"w, for water.",Trace the Trail,clear,owl-en
+can-you-see-the-sun-at-night,5,sentence,Can you see the sun at night?,Yes or No Island,clear,owl-en
+we-went-to-the-market-and-bought-fresh-fruit,5,sentence,We went to the market and bought fresh fruit.,Sentence Builder,clear,owl-en
+3-fish,5,sentence,3 fish!,Counting,clear,owl-en
+that-is-8,5,sentence,That is 8!,Find the Number,clear,owl-en
+what-colour-is-the-elephant,5,sentence,What colour is the elephant?,Colours,clear,owl-en
+the-elephant-is-grey,5,sentence,The elephant is grey.,Colours,clear,owl-en
+what-colour-is-the-bear,5,sentence,What colour is the bear?,Colours,clear,owl-en
+the-bear-is-brown,5,sentence,The bear is brown.,Colours,clear,owl-en
+what-colour-is-the-whale,5,sentence,What colour is the whale?,Colours,clear,owl-en
+the-whale-is-blue,5,sentence,The whale is blue.,Colours,clear,owl-en
+6-is-more-than-1,5,sentence,6 is more than 1.,More or Less,clear,owl-en
+there-are-3-ladybugs,5,sentence,There are 3 ladybugs.,Taking Away,clear,owl-en
+5-take-away-4-is-1,5,sentence,5 take away 4 is 1.,Taking Away,clear,owl-en
+start-with-breakfast,5,sentence,Start with breakfast.,Treasure Map: Days,clear,owl-en
+start-with-learn,5,sentence,Start with learn.,Treasure Map: Days,clear,owl-en
+find-the-tower-with-10-blocks,5,sentence,Find the tower with 10 blocks.,Build It: Numbers,clear,owl-en
+10-blocks,5,sentence,10 blocks!,Build It: Numbers,clear,owl-en
+the-left-side-is-4,5,sentence,The left side is 4.,Greater or Less,clear,owl-en
+the-left-side-is-3,5,sentence,The left side is 3.,Greater or Less,clear,owl-en
+the-right-side-is-7,5,sentence,The right side is 7.,Greater or Less,clear,owl-en
+the-right-side-is-1,5,sentence,The right side is 1.,Greater or Less,clear,owl-en
+the-right-side-is-10,5,sentence,The right side is 10.,Greater or Less,clear,owl-en
+the-right-side-is-14,5,sentence,The right side is 14.,Greater or Less,clear,owl-en
+each-jump-is-plus-5-so-the-answer-is-25,5,sentence,"Each jump is  plus 5, so the answer is 25.",Number Jumps,clear,owl-en
+it-is-2-oclock,5,sentence,It is 2 o'clock.,Telling Time,clear,owl-en
+what-time-will-it-be-in-1-hour,5,sentence,What time will it be in 1 hour?,Telling Time,clear,owl-en
+what-time-will-it-be-in-30-minutes,5,sentence,What time will it be in 30 minutes?,Telling Time,clear,owl-en
+2-rows-of-4-make-8,5,sentence,2 rows of 4 make 8.,Equal Groups,clear,owl-en
+5-and-5-make-10,5,sentence,5 and 5 make 10!,Build It: Make 10,clear,owl-en
+you-have-20,5,sentence,You have 20.,Owl's Market,clear,owl-en
+that-is-more-than-20,5,sentence,That is more than 20.,Owl's Market,clear,owl-en
+you-pay-with-10,5,sentence,You pay with 10.,Owl's Market,clear,owl-en
+you-pay-with-50,5,sentence,You pay with 50.,Owl's Market,clear,owl-en
+you-pay-with-100,5,sentence,You pay with 100.,Owl's Market,clear,owl-en
+the-lion-says-roar,5,sentence,The lion says Roar!,Sound Safari,clear,owl-en
+on-the-table,5,sentence,on the table.,Simon Says Tap,clear,owl-en
+what-rhymes-with-fish,5,sentence,What rhymes with fish?,Rhyme Rocket,clear,owl-en
+look-at-the-parts-and-say-it-slowly-avocado,5,sentence,Look at the parts and say it slowly: avocado.,Clap the Beat,clear,owl-en
+what-is-the-opposite-of-stop,5,sentence,What is the opposite of stop?,Opposites,clear,owl-en
+stop-and-go-are-opposites,5,sentence,stop and go are opposites.,Opposites,clear,owl-en
+the-mother-is-a-person,5,sentence,The mother is a person.,Word Sort,clear,owl-en
+which-picture-starts-with-the-letter-b,5,sentence,Which picture starts with the letter b?,Letter Hunt,clear,owl-en
+find-the-one-that-starts-with-b,5,sentence,Find the one that starts with b.,Letter Hunt,clear,owl-en
+which-picture-starts-with-the-letter-m,5,sentence,Which picture starts with the letter m?,Letter Hunt,clear,owl-en
+find-the-one-that-starts-with-m,5,sentence,Find the one that starts with m.,Letter Hunt,clear,owl-en
+which-picture-starts-with-the-letter-h,5,sentence,Which picture starts with the letter h?,Letter Hunt,clear,owl-en
+find-the-one-that-starts-with-h,5,sentence,Find the one that starts with h.,Letter Hunt,clear,owl-en
+trace-the-letter-a,5,sentence,Trace the letter a.,Trace the Trail,clear,owl-en
+a-for-apple,5,sentence,"a, for apple.",Trace the Trail,clear,owl-en
+if-it-is-raining-do-you-need-an-umbrella,5,sentence,"If it is raining, do you need an umbrella?",Yes or No Island,clear,owl-en
+do-you-wear-a-thick-coat-when-it-is-very-hot,5,sentence,Do you wear a thick coat when it is very hot?,Yes or No Island,clear,owl-en
+when-does-the-shop-open,5,sentence,When does the shop open?,Read and Answer,clear,owl-en
+what-does-wandered-mean,5,sentence,What does “wandered” mean?,Read and Answer,clear,owl-en
+walked-away-slowly,5,sentence,walked away slowly,Read and Answer,clear,owl-en
+which-letters-are-missing-in-chick,5,sentence,Which letters are missing in chick?,Missing Letter,clear,owl-en
+we-want-chick,5,sentence,We want chick.,Missing Letter,clear,owl-en
+the-camel-walks-in-the-sand,5,sentence,The camel walks in the sand.,Sentence Builder,clear,owl-en
+1-dots,5,sentence,1 dots!,Find the Number,clear,owl-en
+3-dots,5,sentence,3 dots!,Find the Number,clear,owl-en
+10-dots,5,sentence,10 dots!,Find the Number,clear,owl-en
+count-with-me-5-6-7-hmm,5,sentence,"Count with me: 5, 6, 7, hmm.",Number Order,clear,owl-en
+count-with-me-hmm-2-3-4,5,sentence,"Count with me: hmm, 2, 3, 4.",Number Order,clear,owl-en
+count-with-me-hmm-7-8-9,5,sentence,"Count with me: hmm, 7, 8, 9.",Number Order,clear,owl-en
+find-the-shape-with-6-sides,5,sentence,Find the shape with 6 sides.,Shapes,clear,owl-en
+a-hexagon-has-6-sides,5,sentence,A hexagon has 6 sides.,Shapes,clear,owl-en
+find-the-one-with-6-sides,5,sentence,Find the one with 6 sides.,Shapes,clear,owl-en
+1-plus-4-is-5,5,sentence,1 plus 4 is 5!,Adding,clear,owl-en
+4-plus-3-is-7,5,sentence,4 plus 3 is 7!,Adding,clear,owl-en
+is-the-glass-full-half-full-or-empty,5,sentence,"Is the glass full, half full, or empty?",Sort It: Heavy and Full,clear,owl-en
+start-with-may,5,sentence,Start with May.,Treasure Map: Days,clear,owl-en
+find-the-tower-with-3-blocks,5,sentence,Find the tower with 3 blocks.,Build It: Numbers,clear,owl-en
+3-blocks,5,sentence,3 blocks!,Build It: Numbers,clear,owl-en
+build-12,5,sentence,Build 12.,Build It: Numbers,clear,owl-en
+find-1-ten-and-2-ones,5,sentence,Find 1 ten and 2 ones.,Build It: Numbers,clear,owl-en
+we-need-1-tens-and-2-ones,5,sentence,We need 1 tens and 2 ones.,Build It: Numbers,clear,owl-en
+1-tens-and-2-ones-make-12,5,sentence,1 tens and 2 ones make 12!,Build It: Numbers,clear,owl-en
+start-with-4,5,sentence,Start with 4.,Treasure Map: Numbers,clear,owl-en
+start-with-12,5,sentence,Start with 12.,Treasure Map: Numbers,clear,owl-en
+the-left-side-is-17,5,sentence,The left side is 17.,Greater or Less,clear,owl-en
+the-left-side-is-16,5,sentence,The left side is 16.,Greater or Less,clear,owl-en
+the-left-side-is-14,5,sentence,The left side is 14.,Greater or Less,clear,owl-en
+each-jump-is-plus-2-so-the-answer-is-8,5,sentence,"Each jump is  plus 2, so the answer is 8.",Number Jumps,clear,owl-en
+each-jump-is-plus-5-so-the-answer-is-40,5,sentence,"Each jump is  plus 5, so the answer is 40.",Number Jumps,clear,owl-en
+it-is-4-oclock,5,sentence,It is 4 o'clock.,Telling Time,clear,owl-en
+it-is-10-oclock,5,sentence,It is 10 o'clock.,Telling Time,clear,owl-en
+what-is-half-of-4,5,sentence,What is half of 4?,Doubles and Halves,clear,owl-en
+1-and-9-make-10,5,sentence,1 and 9 make 10!,Build It: Make 10,clear,owl-en
+we-have-80,5,sentence,We have 80.,Build It: Make 10,clear,owl-en
+count-on-in-tens-from-80,5,sentence,Count on in tens from 80.,Build It: Make 10,clear,owl-en
+80-and-20-make-100,5,sentence,80 and 20 make 100!,Build It: Make 10,clear,owl-en
+we-have-50,5,sentence,We have 50.,Build It: Make 10,clear,owl-en
+count-on-in-tens-from-50,5,sentence,Count on in tens from 50.,Build It: Make 10,clear,owl-en
+50-and-50-make-100,5,sentence,50 and 50 make 100!,Build It: Make 10,clear,owl-en
+who-says-roar,5,sentence,Who says roar?,Sound Safari,clear,owl-en
+a-yellow-banana,5,sentence,a yellow banana,Parrot Echo,clear,owl-en
+a-cup-of-tea,5,sentence,a cup of tea,Parrot Echo,clear,owl-en
+a-small-cat,5,sentence,a small cat,Parrot Echo,clear,owl-en
+the-baby-is-sleeping,5,sentence,The baby is sleeping.,Parrot Echo,clear,owl-en
+can-i-have-some-water-please,5,sentence,"Can I have some water, please?",Parrot Echo,clear,owl-en
+what-rhymes-with-house,5,sentence,What rhymes with house?,Rhyme Rocket,clear,owl-en
+what-is-the-opposite-of-open,5,sentence,What is the opposite of open?,Opposites,clear,owl-en
+open-and-closed-are-opposites,5,sentence,open and closed are opposites.,Opposites,clear,owl-en
+house-starts-with-h,5,sentence,house starts with h.,Letter Hunt,clear,owl-en
+which-picture-starts-with-the-letter-l,5,sentence,Which picture starts with the letter l?,Letter Hunt,clear,owl-en
+find-the-one-that-starts-with-l,5,sentence,Find the one that starts with l.,Letter Hunt,clear,owl-en
+trace-the-letter-z,5,sentence,Trace the letter z.,Trace the Trail,clear,owl-en
+z-for-zebra,5,sentence,"z, for zebra.",Trace the Trail,clear,owl-en
+is-a-lion-big,5,sentence,Is a lion big?,Yes or No Island,clear,owl-en
+do-you-need-water-to-wash-your-hands,5,sentence,Do you need water to wash your hands?,Yes or No Island,clear,owl-en
+is-the-indian-ocean-next-to-somalia,5,sentence,Is the Indian Ocean next to Somalia?,Yes or No Island,clear,owl-en
+we-want-sheep,5,sentence,We want sheep.,Missing Letter,clear,owl-en
+spell-the-word-bat,5,sentence,Spell the word: bat.,Spell the Picture,clear,owl-en
+my-friend-has-a-kite,5,sentence,My friend has a kite.,Sentence Builder,clear,owl-en
+my-mother-cooks-rice,5,sentence,My mother cooks rice.,Sentence Builder,clear,owl-en
+we-eat-rice-for-dinner,5,sentence,We eat rice for dinner.,Sentence Builder,clear,owl-en
+where-is-my-blue-shoe,5,sentence,Where is my blue shoe?,Sentence Builder,clear,owl-en
+i-am-happy-because-it-is-my-birthday,5,sentence,I am happy because it is my birthday.,Sentence Builder,clear,owl-en
+2-balloons,5,sentence,2 balloons!,Counting,clear,owl-en
+find-9,5,sentence,Find 9.,"Build It: Numbers, Find the Number",clear,owl-en
+9-dots,5,sentence,9 dots!,Find the Number,clear,owl-en
+find-the-shape-with-5-sides,5,sentence,Find the shape with 5 sides.,Shapes,clear,owl-en
+a-pentagon-has-5-sides,5,sentence,A pentagon has 5 sides.,Shapes,clear,owl-en
+find-the-one-with-5-sides,5,sentence,Find the one with 5 sides.,Shapes,clear,owl-en
+find-the-shape-with-3-sides,5,sentence,Find the shape with 3 sides.,Shapes,clear,owl-en
+a-triangle-has-3-sides,5,sentence,A triangle has 3 sides.,Shapes,clear,owl-en
+find-the-one-with-3-sides,5,sentence,Find the one with 3 sides.,Shapes,clear,owl-en
+what-colour-is-the-apple,5,sentence,What colour is the apple?,Colours,clear,owl-en
+the-apple-is-red,5,sentence,The apple is red.,Colours,clear,owl-en
+what-colour-is-the-banana,5,sentence,What colour is the banana?,Colours,clear,owl-en
+the-banana-is-yellow,5,sentence,The banana is yellow.,Colours,clear,owl-en
+6-is-more-than-2,5,sentence,6 is more than 2.,More or Less,clear,owl-en
+3-plus-4-is-7,5,sentence,3 plus 4 is 7!,Adding,clear,owl-en
+there-are-3-turtles,5,sentence,There are 3 turtles.,Taking Away,clear,owl-en
+there-are-3-sheep,5,sentence,There are 3 sheep.,Taking Away,clear,owl-en
+5-take-away-3-is-2,5,sentence,5 take away 3 is 2.,Taking Away,clear,owl-en
+the-bucket-is-empty,5,sentence,The bucket is empty.,Sort It: Heavy and Full,clear,owl-en
+the-bucket-is-full,5,sentence,The bucket is full.,Sort It: Heavy and Full,clear,owl-en
+the-bottle-is-half-full,5,sentence,The bottle is half full.,Sort It: Heavy and Full,clear,owl-en
+start-with-brush-teeth,5,sentence,Start with brush teeth.,Treasure Map: Days,clear,owl-en
+start-with-go-to-school,5,sentence,Start with go to school.,Treasure Map: Days,clear,owl-en
+find-the-tower-with-2-blocks,5,sentence,Find the tower with 2 blocks.,Build It: Numbers,clear,owl-en
+2-blocks,5,sentence,2 blocks!,Build It: Numbers,clear,owl-en
+that-tower-has-5-blocks,5,sentence,That tower has 5 blocks.,Build It: Numbers,clear,owl-en
+that-tower-has-3-blocks,5,sentence,That tower has 3 blocks.,Build It: Numbers,clear,owl-en
+that-is-2-tens-and-1-ones,5,sentence,That is 2 tens and 1 ones.,Build It: Numbers,clear,owl-en
+that-makes-21,5,sentence,That makes 21.,Build It: Numbers,clear,owl-en
+the-left-side-is-15,5,sentence,The left side is 15.,Greater or Less,clear,owl-en
+each-jump-is-plus-2-so-the-answer-is-14,5,sentence,"Each jump is  plus 2, so the answer is 14.",Number Jumps,clear,owl-en
+it-is-half-past-7,5,sentence,It is half past 7.,Telling Time,clear,owl-en
+it-is-half-past-1,5,sentence,It is half past 1.,Telling Time,clear,owl-en
+what-is-double-3,5,sentence,What is double 3?,Doubles and Halves,clear,owl-en
+what-is-half-of-20,5,sentence,What is half of 20?,Doubles and Halves,clear,owl-en
+what-is-double-20,5,sentence,What is double 20?,Doubles and Halves,clear,owl-en
+3-rows-of-2-make-6,5,sentence,3 rows of 2 make 6.,Equal Groups,clear,owl-en
+4-rows-of-3-make-12,5,sentence,4 rows of 3 make 12.,Equal Groups,clear,owl-en
+3-rows-of-4-make-12,5,sentence,3 rows of 4 make 12.,Equal Groups,clear,owl-en
+4-and-3-make-7,5,sentence,4 and 3 make 7.,Build It: Make 10,clear,owl-en
+4-and-6-make-10,5,sentence,4 and 6 make 10!,Build It: Make 10,clear,owl-en
+how-many-more-make-9,5,sentence,How many more make 9?,Build It: Make 10,clear,owl-en
+we-have-90,5,sentence,We have 90.,Build It: Make 10,clear,owl-en
+count-on-in-tens-from-90,5,sentence,Count on in tens from 90.,Build It: Make 10,clear,owl-en
+90-and-10-make-100,5,sentence,90 and 10 make 100!,Build It: Make 10,clear,owl-en
+you-have-10,5,sentence,You have 10.,Owl's Market,clear,owl-en
+that-is-more-than-10,5,sentence,That is more than 10.,Owl's Market,clear,owl-en
+on-the-box,5,sentence,on the box.,Simon Says Tap,clear,owl-en
+a-big-dog,5,sentence,a big dog,"Caption Catch, Parrot Echo",clear,owl-en
+i-drink-milk,5,sentence,I drink milk.,"Spelling Bee, Parrot Echo",clear,owl-en
+what-rhymes-with-shell,5,sentence,What rhymes with shell?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-rain,5,sentence,What rhymes with rain?,Rhyme Rocket,clear,owl-en
+look-at-the-parts-and-say-it-slowly-gorilla,5,sentence,Look at the parts and say it slowly: gorilla.,Clap the Beat,clear,owl-en
+which-one-starts-like-wolf,5,sentence,Which one starts like wolf?,First Sound Fishing,clear,owl-en
+which-one-starts-like-watermelon,5,sentence,Which one starts like watermelon?,First Sound Fishing,clear,owl-en
+which-one-starts-like-mouse,5,sentence,Which one starts like mouse?,First Sound Fishing,clear,owl-en
+that-one-is-loud,5,sentence,That one is loud.,Opposites,clear,owl-en
+that-one-is-wet,5,sentence,That one is wet.,Opposites,clear,owl-en
+what-is-the-opposite-of-go,5,sentence,What is the opposite of go?,Opposites,clear,owl-en
+go-and-stop-are-opposites,5,sentence,go and stop are opposites.,Opposites,clear,owl-en
+what-is-the-opposite-of-up,5,sentence,What is the opposite of up?,Opposites,clear,owl-en
+up-and-down-are-opposites,5,sentence,up and down are opposites.,Opposites,clear,owl-en
+the-plane-is-something-you-can-ride-in,5,sentence,The plane is something you can ride in.,Word Sort,clear,owl-en
+this-is-my-bag,5,sentence,This is my bag.,"Spelling Bee, Sort It: Grammar",clear,owl-en
+lion-starts-with-l,5,sentence,lion starts with l.,Letter Hunt,clear,owl-en
+which-picture-starts-with-the-letter-r,5,sentence,Which picture starts with the letter r?,Letter Hunt,clear,owl-en
+find-the-one-that-starts-with-r,5,sentence,Find the one that starts with r.,Letter Hunt,clear,owl-en
+rain-starts-with-r,5,sentence,rain starts with r.,Letter Hunt,clear,owl-en
+fish-starts-with-f,5,sentence,fish starts with f.,Letter Hunt,clear,owl-en
+grapes-starts-with-g,5,sentence,grapes starts with g.,Letter Hunt,clear,owl-en
+does-a-spider-have-eight-legs,5,sentence,Does a spider have eight legs?,Yes or No Island,clear,owl-en
+is-ice-made-from-water,5,sentence,Is ice made from water?,Yes or No Island,clear,owl-en
+which-letter-is-missing-in-cup,5,sentence,Which letter is missing in cup?,Missing Letter,clear,owl-en
+we-want-cup,5,sentence,We want cup.,Missing Letter,clear,owl-en
+we-want-sock,5,sentence,We want sock.,Missing Letter,clear,owl-en
+spell-the-word-map,5,sentence,Spell the word: map.,Spell the Picture,clear,owl-en
+spell-the-word-box,5,sentence,Spell the word: box.,Spell the Picture,clear,owl-en
+spell-the-word-elephant,5,sentence,Spell the word: elephant.,Spell the Picture,clear,owl-en
+dad-drives-a-big-bus,5,sentence,Dad drives a big bus.,Sentence Builder,clear,owl-en
+the-baby-is-sleeping-in-her-bed,5,sentence,The baby is sleeping in her bed.,Sentence Builder,clear,owl-en
+i-drink-water-every-morning,5,sentence,I drink water every morning.,Sentence Builder,clear,owl-en
+she-took-an-umbrella-because-it-was-raining,5,sentence,She took an umbrella because it was raining.,Sentence Builder,clear,owl-en
+count-with-me-8-7-6-hmm,5,sentence,"Count with me: 8, 7, 6, hmm.",Number Order,clear,owl-en
+find-the-red-triangle,5,sentence,Find the red triangle.,Shapes,clear,owl-en
+the-green-star,5,sentence,The green star!,"Simon Says Tap, Shapes",clear,owl-en
+what-colour-is-the-orange,5,sentence,What colour is the orange?,Colours,clear,owl-en
+the-orange-is-orange,5,sentence,The orange is orange.,Colours,clear,owl-en
+what-colour-is-the-bunch-of-grapes,5,sentence,What colour is the bunch of grapes?,Colours,clear,owl-en
+the-bunch-of-grapes-is-purple,5,sentence,The bunch of grapes is purple.,Colours,clear,owl-en
+3-plus-3-is-6,5,sentence,3 plus 3 is 6!,Adding,clear,owl-en
+there-are-3-flowers,5,sentence,There are 3 flowers.,Taking Away,clear,owl-en
+there-are-2-balls,5,sentence,There are 2 balls.,Taking Away,clear,owl-en
+there-are-2-turtles,5,sentence,There are 2 turtles.,Taking Away,clear,owl-en
+there-are-2-sheep,5,sentence,There are 2 sheep.,Taking Away,clear,owl-en
+5-take-away-1-is-4,5,sentence,5 take away 1 is 4.,Taking Away,clear,owl-en
+is-the-glass-full-or-empty,5,sentence,Is the glass full or empty?,Sort It: Heavy and Full,clear,owl-en
+the-glass-is-full,5,sentence,The glass is full.,Sort It: Heavy and Full,clear,owl-en
+the-bottle-is-full,5,sentence,The bottle is full.,Sort It: Heavy and Full,clear,owl-en
+start-with-wake-up,5,sentence,Start with wake up.,Treasure Map: Days,clear,owl-en
+start-with-lunch,5,sentence,Start with lunch.,Treasure Map: Days,clear,owl-en
+start-with-july,5,sentence,Start with July.,Treasure Map: Days,clear,owl-en
+start-with-november,5,sentence,Start with November.,Treasure Map: Days,clear,owl-en
+start-with-august,5,sentence,Start with August.,Treasure Map: Days,clear,owl-en
+that-tower-has-1-blocks,5,sentence,That tower has 1 blocks.,Build It: Numbers,clear,owl-en
+that-tower-has-7-blocks,5,sentence,That tower has 7 blocks.,Build It: Numbers,clear,owl-en
+build-19,5,sentence,Build 19.,Build It: Numbers,clear,owl-en
+find-1-ten-and-9-ones,5,sentence,Find 1 ten and 9 ones.,Build It: Numbers,clear,owl-en
+we-need-1-tens-and-9-ones,5,sentence,We need 1 tens and 9 ones.,Build It: Numbers,clear,owl-en
+1-tens-and-9-ones-make-19,5,sentence,1 tens and 9 ones make 19!,Build It: Numbers,clear,owl-en
+start-with-14,5,sentence,Start with 14.,Treasure Map: Numbers,clear,owl-en
+the-right-side-is-3,5,sentence,The right side is 3.,Greater or Less,clear,owl-en
+the-right-side-is-17,5,sentence,The right side is 17.,Greater or Less,clear,owl-en
+each-jump-is-plus-10-so-the-answer-is-50,5,sentence,"Each jump is  plus 10, so the answer is 50.",Number Jumps,clear,owl-en
+it-is-6-oclock,5,sentence,It is 6 o'clock.,Telling Time,clear,owl-en
+it-is-5-oclock,5,sentence,It is 5 o'clock.,Telling Time,clear,owl-en
+it-is-11-oclock,5,sentence,It is 11 o'clock.,Telling Time,clear,owl-en
+it-is-quarter-to-4,5,sentence,It is quarter to 4.,Telling Time,clear,owl-en
+what-is-double-10,5,sentence,What is double 10?,Doubles and Halves,clear,owl-en
+what-is-half-of-8,5,sentence,What is half of 8?,Doubles and Halves,clear,owl-en
+what-is-half-of-14,5,sentence,What is half of 14?,Doubles and Halves,clear,owl-en
+tap-the-dog,5,sentence,Tap the dog.,Simon Says Tap,clear,owl-en
+in-the-box,6,sentence,in the box.,Simon Says Tap,clear,owl-en
+behind-the-box,6,sentence,behind the box.,Simon Says Tap,clear,owl-en
+a-hot-sun,6,sentence,a hot sun,Parrot Echo,clear,owl-en
+a-happy-baby,6,sentence,a happy baby,Parrot Echo,clear,owl-en
+two-birds-are-in-the-tree,6,sentence,Two birds are in the tree.,Parrot Echo,clear,owl-en
+the-goat-is-eating-grass,6,sentence,The goat is eating grass.,Parrot Echo,clear,owl-en
+look-at-the-parts-and-say-it-slowly-carrot,6,sentence,Look at the parts and say it slowly: carrot.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-chicken,6,sentence,Look at the parts and say it slowly: chicken.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-watermelon,6,sentence,Look at the parts and say it slowly: watermelon.,Clap the Beat,clear,owl-en
+which-one-starts-like-whale,6,sentence,Which one starts like whale?,First Sound Fishing,clear,owl-en
+which-one-starts-like-water,6,sentence,Which one starts like water?,First Sound Fishing,clear,owl-en
+that-one-is-happy,6,sentence,That one is happy.,Opposites,clear,owl-en
+that-one-is-night,6,sentence,That one is night.,Opposites,clear,owl-en
+what-is-the-opposite-of-cold,6,sentence,What is the opposite of cold?,Opposites,clear,owl-en
+cold-and-hot-are-opposites,6,sentence,cold and hot are opposites.,Opposites,clear,owl-en
+what-is-the-opposite-of-down,6,sentence,What is the opposite of down?,Opposites,clear,owl-en
+down-and-up-are-opposites,6,sentence,down and up are opposites.,Opposites,clear,owl-en
+what-is-the-opposite-of-fast,6,sentence,What is the opposite of fast?,Opposites,clear,owl-en
+fast-and-slow-are-opposites,6,sentence,fast and slow are opposites.,Opposites,clear,owl-en
+what-is-the-opposite-of-asleep,6,sentence,What is the opposite of asleep?,Opposites,clear,owl-en
+asleep-and-awake-are-opposites,6,sentence,asleep and awake are opposites.,Opposites,clear,owl-en
+the-car-is-something-you-can-ride-in,6,sentence,The car is something you can ride in.,Word Sort,clear,owl-en
+yesterday-the-dogs-hmm-busy,6,sentence,Yesterday the dogs hmm busy.,Sort It: Grammar,clear,owl-en
+yesterday-the-dogs-were-busy,6,sentence,Yesterday the dogs were busy.,Sort It: Grammar,clear,owl-en
+leg-starts-with-l,6,sentence,leg starts with l.,Letter Hunt,clear,owl-en
+dress-starts-with-d,6,sentence,dress starts with d.,Letter Hunt,clear,owl-en
+parrot-starts-with-p,6,sentence,parrot starts with p.,Letter Hunt,clear,owl-en
+dinosaur-starts-with-d,6,sentence,dinosaur starts with d.,Letter Hunt,clear,owl-en
+girl-starts-with-g,6,sentence,girl starts with g.,Letter Hunt,clear,owl-en
+hat-starts-with-h,6,sentence,hat starts with h.,Letter Hunt,clear,owl-en
+what-letter-does-key-start-with,6,sentence,What letter does key start with?,Letter Hunt,clear,owl-en
+listen-key,6,sentence,Listen: key.,Letter Hunt,clear,owl-en
+trace-the-letter-g,6,sentence,Trace the letter g.,Trace the Trail,clear,owl-en
+g-for-goat,6,sentence,"g, for goat.",Trace the Trail,clear,owl-en
+trace-the-letter-k,6,sentence,Trace the letter k.,Trace the Trail,clear,owl-en
+k-for-key,6,sentence,"k, for key.",Trace the Trail,clear,owl-en
+trace-the-letter-b,6,sentence,Trace the letter b.,Trace the Trail,clear,owl-en
+b-for-ball,6,sentence,"b, for ball.",Trace the Trail,clear,owl-en
+the-duck-is-on-the-table,6,sentence,The duck is on the table.,Caption Catch,clear,owl-en
+the-ball-is-on-the-box,6,sentence,The ball is on the box.,Caption Catch,clear,owl-en
+can-a-cow-sing,6,sentence,Can a cow sing?,Yes or No Island,clear,owl-en
+do-fish-live-in-trees,6,sentence,Do fish live in trees?,Yes or No Island,clear,owl-en
+is-somalia-in-africa,6,sentence,Is Somalia in Africa?,Yes or No Island,clear,owl-en
+are-there-twelve-months-in-a-year,6,sentence,Are there twelve months in a year?,Yes or No Island,clear,owl-en
+which-letter-is-missing-in-leg,6,sentence,Which letter is missing in leg?,Missing Letter,clear,owl-en
+we-want-leg,6,sentence,We want leg.,Missing Letter,clear,owl-en
+we-want-duck,6,sentence,We want duck.,Missing Letter,clear,owl-en
+we-want-king,6,sentence,We want king.,Missing Letter,clear,owl-en
+spell-the-word-leg,6,sentence,Spell the word: leg.,Spell the Picture,clear,owl-en
+spell-the-word-fox,6,sentence,Spell the word: fox.,Spell the Picture,clear,owl-en
+mum-is-here,6,sentence,Mum is here.,Sentence Builder,clear,owl-en
+the-dog-runs,6,sentence,The dog runs.,Sentence Builder,clear,owl-en
+the-cat-is-on-the-bed,6,sentence,The cat is on the bed.,Sentence Builder,clear,owl-en
+4-dots,6,sentence,4 dots!,Find the Number,clear,owl-en
+6-dots,6,sentence,6 dots!,Find the Number,clear,owl-en
+8-dots,6,sentence,8 dots!,Find the Number,clear,owl-en
+count-with-me-6-7-8-hmm,6,sentence,"Count with me: 6, 7, 8, hmm.",Number Order,clear,owl-en
+count-with-me-2-hmm-4-5,6,sentence,"Count with me: 2, hmm, 4, 5.",Number Order,clear,owl-en
+count-with-me-1-hmm-3-4,6,sentence,"Count with me: 1, hmm, 3, 4.",Number Order,clear,owl-en
+count-with-me-9-8-7-hmm,6,sentence,"Count with me: 9, 8, 7, hmm.",Number Order,clear,owl-en
+that-triangle-has-3-sides,6,sentence,That triangle has 3 sides.,Shapes,clear,owl-en
+what-colour-is-the-pig,6,sentence,What colour is the pig?,Colours,clear,owl-en
+the-pig-is-pink,6,sentence,The pig is pink.,Colours,clear,owl-en
+what-colour-is-the-broccoli,6,sentence,What colour is the broccoli?,Colours,clear,owl-en
+the-broccoli-is-green,6,sentence,The broccoli is green.,Colours,clear,owl-en
+7-is-more-than-3,6,sentence,7 is more than 3.,More or Less,clear,owl-en
+which-side-has-fewer-balloons,6,sentence,Which side has fewer balloons?,More or Less,clear,owl-en
+5-plus-2-is-7,6,sentence,5 plus 2 is 7!,Adding,clear,owl-en
+3-plus-5-is-8,6,sentence,3 plus 5 is 8!,Adding,clear,owl-en
+there-are-3-apples,6,sentence,There are 3 apples.,Taking Away,clear,owl-en
+there-are-2-apples,6,sentence,There are 2 apples.,Taking Away,clear,owl-en
+there-are-2-fish,6,sentence,There are 2 fish.,Taking Away,clear,owl-en
+there-are-4-flowers,6,sentence,There are 4 flowers.,Taking Away,clear,owl-en
+there-are-4-turtles,6,sentence,There are 4 turtles.,Taking Away,clear,owl-en
+5-take-away-2-is-3,6,sentence,5 take away 2 is 3.,Taking Away,clear,owl-en
+7-take-away-5-is-2,6,sentence,7 take away 5 is 2.,Taking Away,clear,owl-en
+2-take-away-2-is-0,6,sentence,2 take away 2 is 0.,Taking Away,clear,owl-en
+is-a-full-drum-of-water-heavy-or-light,6,sentence,Is a full drum of water heavy or light?,Sort It: Heavy and Full,clear,owl-en
+think-could-you-lift-a-full-drum-of-water-with-o,6,sentence,Think: could you lift a full drum of water with one hand?,Sort It: Heavy and Full,clear,owl-en
+a-full-drum-of-water-is-heavy,6,sentence,A full drum of water is heavy.,Sort It: Heavy and Full,clear,owl-en
+is-a-strawberry-heavy-or-light,6,sentence,Is a strawberry heavy or light?,Sort It: Heavy and Full,clear,owl-en
+think-could-you-lift-a-strawberry-with-one-hand,6,sentence,Think: could you lift a strawberry with one hand?,Sort It: Heavy and Full,clear,owl-en
+a-strawberry-is-light,6,sentence,A strawberry is light.,Sort It: Heavy and Full,clear,owl-en
+is-the-bucket-full-or-empty,6,sentence,Is the bucket full or empty?,Sort It: Heavy and Full,clear,owl-en
+the-glass-is-empty,6,sentence,The glass is empty.,Sort It: Heavy and Full,clear,owl-en
+is-the-jug-full-half-full-or-empty,6,sentence,"Is the jug full, half full, or empty?",Sort It: Heavy and Full,clear,owl-en
+learn-then-lunch-then-play,6,sentence,"Learn, then Lunch, then Play.",Treasure Map: Days,clear,owl-en
+start-with-play,6,sentence,Start with play.,Treasure Map: Days,clear,owl-en
+that-tower-has-4-blocks,6,sentence,That tower has 4 blocks.,Build It: Numbers,clear,owl-en
+find-the-tower-with-1-blocks,6,sentence,Find the tower with 1 blocks.,Build It: Numbers,clear,owl-en
+1-blocks,6,sentence,1 blocks!,Build It: Numbers,clear,owl-en
+find-the-tower-with-9-blocks,6,sentence,Find the tower with 9 blocks.,Build It: Numbers,clear,owl-en
+9-blocks,6,sentence,9 blocks!,Build It: Numbers,clear,owl-en
+that-tower-has-9-blocks,6,sentence,That tower has 9 blocks.,Build It: Numbers,clear,owl-en
+build-11,6,sentence,Build 11.,Build It: Numbers,clear,owl-en
+find-1-ten-and-1-one,6,sentence,Find 1 ten and 1 one.,Build It: Numbers,clear,owl-en
+we-need-1-tens-and-1-ones,6,sentence,We need 1 tens and 1 ones.,Build It: Numbers,clear,owl-en
+1-tens-and-1-ones-make-11,6,sentence,1 tens and 1 ones make 11!,Build It: Numbers,clear,owl-en
+build-17,6,sentence,Build 17.,Build It: Numbers,clear,owl-en
+find-1-ten-and-7-ones,6,sentence,Find 1 ten and 7 ones.,Build It: Numbers,clear,owl-en
+we-need-1-tens-and-7-ones,6,sentence,We need 1 tens and 7 ones.,Build It: Numbers,clear,owl-en
+1-tens-and-7-ones-make-17,6,sentence,1 tens and 7 ones make 17!,Build It: Numbers,clear,owl-en
+that-is-9-tens-and-1-ones,6,sentence,That is 9 tens and 1 ones.,Build It: Numbers,clear,owl-en
+that-makes-91,6,sentence,That makes 91.,Build It: Numbers,clear,owl-en
+1-tens-and-6-ones-make-16,6,sentence,1 tens and 6 ones make 16.,Tens and Ones,clear,owl-en
+the-right-side-is-4,6,sentence,The right side is 4.,Greater or Less,clear,owl-en
+the-right-side-is-2,6,sentence,The right side is 2.,Greater or Less,clear,owl-en
+the-right-side-is-0,6,sentence,The right side is 0.,Greater or Less,clear,owl-en
+the-right-side-is-15,6,sentence,The right side is 15.,Greater or Less,clear,owl-en
+each-jump-is-plus-2-so-the-answer-is-10,6,sentence,"Each jump is  plus 2, so the answer is 10.",Number Jumps,clear,owl-en
+each-jump-is-plus-10-so-the-answer-is-80,6,sentence,"Each jump is  plus 10, so the answer is 80.",Number Jumps,clear,owl-en
+each-jump-is-plus-10-so-the-answer-is-60,6,sentence,"Each jump is  plus 10, so the answer is 60.",Number Jumps,clear,owl-en
+it-is-3-oclock,6,sentence,It is 3 o'clock.,Telling Time,clear,owl-en
+you-pay-with-a-10-coin-for-something-that-costs,6,sentence,You pay with a 10 coin for something that costs 5.,Coins and Change,clear,owl-en
+what-is-double-25,6,sentence,What is double 25?,Doubles and Halves,clear,owl-en
+3-rows-of-5-make-15,6,sentence,3 rows of 5 make 15.,Equal Groups,clear,owl-en
+1-and-4-make-5,6,sentence,1 and 4 make 5!,Build It: Make 10,clear,owl-en
+3-and-2-make-5,6,sentence,3 and 2 make 5!,Build It: Make 10,clear,owl-en
+9-and-2-make-11,6,sentence,9 and 2 make 11.,Build It: Make 10,clear,owl-en
+how-many-more-make-8,6,sentence,How many more make 8?,Build It: Make 10,clear,owl-en
+here-are-18,6,sentence,Here are 18.,Build It: Make 10,clear,owl-en
+18-and-2-make-20,6,sentence,18 and 2 make 20!,Build It: Make 10,clear,owl-en
+here-are-17,6,sentence,Here are 17.,Build It: Make 10,clear,owl-en
+17-and-3-make-20,6,sentence,17 and 3 make 20!,Build It: Make 10,clear,owl-en
+we-have-20,6,sentence,We have 20.,Build It: Make 10,clear,owl-en
+count-on-in-tens-from-20,6,sentence,Count on in tens from 20.,Build It: Make 10,clear,owl-en
+20-and-80-make-100,6,sentence,20 and 80 make 100!,Build It: Make 10,clear,owl-en
+we-have-70,6,sentence,We have 70.,Build It: Make 10,clear,owl-en
+count-on-in-tens-from-70,6,sentence,Count on in tens from 70.,Build It: Make 10,clear,owl-en
+70-and-30-make-100,6,sentence,70 and 30 make 100!,Build It: Make 10,clear,owl-en
+find-the-100-note,6,sentence,Find the 100 note.,Owl's Market,clear,owl-en
+find-100,6,sentence,Find 100.,Owl's Market,clear,owl-en
+next-to-the-box,6,sentence,next to the box.,Simon Says Tap,clear,owl-en
+what-rhymes-with-bread,6,sentence,What rhymes with bread?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-frog,6,sentence,What rhymes with frog?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-four,6,sentence,What rhymes with four?,Rhyme Rocket,clear,owl-en
+look-at-the-parts-and-say-it-slowly-telephone,6,sentence,Look at the parts and say it slowly: telephone.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-tomato,6,sentence,Look at the parts and say it slowly: tomato.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-bicycle,6,sentence,Look at the parts and say it slowly: bicycle.,Clap the Beat,clear,owl-en
+which-one-starts-like-leaf,6,sentence,Which one starts like leaf?,First Sound Fishing,clear,owl-en
+which-one-starts-like-ring,6,sentence,Which one starts like ring?,First Sound Fishing,clear,owl-en
+that-one-is-big,6,sentence,That one is big.,Opposites,clear,owl-en
+that-one-is-dry,6,sentence,That one is dry.,Opposites,clear,owl-en
+that-one-is-cold,6,sentence,That one is cold.,Opposites,clear,owl-en
+what-is-the-opposite-of-big,6,sentence,What is the opposite of big?,Opposites,clear,owl-en
+big-and-small-are-opposites,6,sentence,big and small are opposites.,Opposites,clear,owl-en
+what-is-the-opposite-of-quiet,6,sentence,What is the opposite of quiet?,Opposites,clear,owl-en
+quiet-and-loud-are-opposites,6,sentence,quiet and loud are opposites.,Opposites,clear,owl-en
+what-is-the-opposite-of-closed,6,sentence,What is the opposite of closed?,Opposites,clear,owl-en
+closed-and-open-are-opposites,6,sentence,closed and open are opposites.,Opposites,clear,owl-en
+what-is-the-opposite-of-loud,6,sentence,What is the opposite of loud?,Opposites,clear,owl-en
+loud-and-quiet-are-opposites,6,sentence,loud and quiet are opposites.,Opposites,clear,owl-en
+the-finger-is-a-part-of-the-body,6,sentence,The finger is a part of the body.,Word Sort,clear,owl-en
+the-doctor-is-a-person,6,sentence,The doctor is a person.,Word Sort,clear,owl-en
+rose-starts-with-r,6,sentence,rose starts with r.,Letter Hunt,clear,owl-en
+leaf-starts-with-l,6,sentence,leaf starts with l.,Letter Hunt,clear,owl-en
+mouse-starts-with-m,6,sentence,mouse starts with m.,Letter Hunt,clear,owl-en
+sea-starts-with-s,6,sentence,sea starts with s.,Letter Hunt,clear,owl-en
+tooth-starts-with-t,6,sentence,tooth starts with t.,Letter Hunt,clear,owl-en
+trace-the-word-bus,6,sentence,Trace the word bus.,Trace the Trail,clear,owl-en
+can-a-plane-fly,6,sentence,Can a plane fly?,Yes or No Island,clear,owl-en
+is-a-banana-yellow-when-it-is-ready-to-eat,6,sentence,Is a banana yellow when it is ready to eat?,Yes or No Island,clear,owl-en
+do-we-wear-shoes-on-our-hands,6,sentence,Do we wear shoes on our hands?,Yes or No Island,clear,owl-en
+does-the-sun-rise-in-the-west,6,sentence,Does the sun rise in the west?,Yes or No Island,clear,owl-en
+can-people-breathe-under-water-without-help,6,sentence,Can people breathe under water without help?,Yes or No Island,clear,owl-en
+does-a-camel-live-under-the-sea,6,sentence,Does a camel live under the sea?,Yes or No Island,clear,owl-en
+do-plants-need-sunlight-to-grow,6,sentence,Do plants need sunlight to grow?,Yes or No Island,clear,owl-en
+which-letter-is-missing-in-bus,6,sentence,Which letter is missing in bus?,Missing Letter,clear,owl-en
+we-want-bus,6,sentence,We want bus.,Missing Letter,clear,owl-en
+we-want-shell,6,sentence,We want shell.,Missing Letter,clear,owl-en
+we-want-chair,6,sentence,We want chair.,Missing Letter,clear,owl-en
+which-letters-are-missing-in-sock,6,sentence,Which letters are missing in sock?,Missing Letter,clear,owl-en
+which-letters-are-missing-in-sheep,6,sentence,Which letters are missing in sheep?,Missing Letter,clear,owl-en
+we-want-rainbow,6,sentence,We want rainbow.,Missing Letter,clear,owl-en
+spell-the-word-web,6,sentence,Spell the word: web.,Spell the Picture,clear,owl-en
+a-bird-can-fly,6,sentence,A bird can fly.,Sentence Builder,clear,owl-en
+how-many-goats-are-there,6,sentence,How many goats are there?,Sentence Builder,clear,owl-en
+7-cars,6,sentence,7 cars!,Counting,clear,owl-en
+count-with-me-4-5-hmm-7,6,sentence,"Count with me: 4, 5, hmm, 7.",Number Order,clear,owl-en
+count-with-me-2-3-hmm-5,6,sentence,"Count with me: 2, 3, hmm, 5.",Number Order,clear,owl-en
+find-the-blue-square,6,sentence,Find the blue square.,Shapes,clear,owl-en
+find-the-red-circle,6,sentence,Find the red circle.,Shapes,clear,owl-en
+find-the-green-triangle,6,sentence,Find the green triangle.,Shapes,clear,owl-en
+find-the-blue-star,6,sentence,Find the blue star.,Shapes,clear,owl-en
+find-the-orange-star,6,sentence,Find the orange star.,Shapes,clear,owl-en
+find-the-red-rectangle,6,sentence,Find the red rectangle.,Shapes,clear,owl-en
+that-hexagon-has-6-sides,6,sentence,That hexagon has 6 sides.,Shapes,clear,owl-en
+6-is-more-than-3,6,sentence,6 is more than 3.,More or Less,clear,owl-en
+7-is-more-than-4,6,sentence,7 is more than 4.,More or Less,clear,owl-en
+2-balloons-and-2-more,6,sentence,2 balloons and 2 more.,Adding,clear,owl-en
+there-are-2-cars,6,sentence,There are 2 cars.,Taking Away,clear,owl-en
+there-are-3-strawberries,6,sentence,There are 3 strawberries.,Taking Away,clear,owl-en
+there-are-4-apples,6,sentence,There are 4 apples.,Taking Away,clear,owl-en
+there-are-5-cars,6,sentence,There are 5 cars.,Taking Away,clear,owl-en
+8-go-away,6,sentence,8 go away.,Taking Away,clear,owl-en
+is-a-sweet-heavy-or-light,6,sentence,Is a sweet heavy or light?,Sort It: Heavy and Full,clear,owl-en
+think-could-you-lift-a-sweet-with-one-hand,6,sentence,Think: could you lift a sweet with one hand?,Sort It: Heavy and Full,clear,owl-en
+a-sweet-is-light,6,sentence,A sweet is light.,Sort It: Heavy and Full,clear,owl-en
+the-jug-is-empty,6,sentence,The jug is empty.,Sort It: Heavy and Full,clear,owl-en
+start-with-june,6,sentence,Start with June.,Treasure Map: Days,clear,owl-en
+start-with-april,6,sentence,Start with April.,Treasure Map: Days,clear,owl-en
+start-with-october,6,sentence,Start with October.,Treasure Map: Days,clear,owl-en
+that-tower-has-8-blocks,6,sentence,That tower has 8 blocks.,Build It: Numbers,clear,owl-en
+that-is-1-tens-and-3-ones,6,sentence,That is 1 tens and 3 ones.,Build It: Numbers,clear,owl-en
+that-makes-13,6,sentence,That makes 13.,Build It: Numbers,clear,owl-en
+build-18,6,sentence,Build 18.,Build It: Numbers,clear,owl-en
+find-1-ten-and-8-ones,6,sentence,Find 1 ten and 8 ones.,Build It: Numbers,clear,owl-en
+we-need-1-tens-and-8-ones,6,sentence,We need 1 tens and 8 ones.,Build It: Numbers,clear,owl-en
+1-tens-and-8-ones-make-18,6,sentence,1 tens and 8 ones make 18!,Build It: Numbers,clear,owl-en
+start-with-8,6,sentence,Start with 8.,Treasure Map: Numbers,clear,owl-en
+start-with-5,6,sentence,Start with 5.,Treasure Map: Numbers,clear,owl-en
+the-left-side-is-5,6,sentence,The left side is 5.,Greater or Less,clear,owl-en
+the-left-side-is-2,6,sentence,The left side is 2.,Greater or Less,clear,owl-en
+the-right-side-is-18,6,sentence,The right side is 18.,Greater or Less,clear,owl-en
+the-right-side-is-22,6,sentence,The right side is 22.,Greater or Less,clear,owl-en
+the-right-side-is-26,6,sentence,The right side is 26.,Greater or Less,clear,owl-en
+each-jump-is-plus-2-so-the-answer-is-12,6,sentence,"Each jump is  plus 2, so the answer is 12.",Number Jumps,clear,owl-en
+it-is-7-oclock,6,sentence,It is 7 o'clock.,Telling Time,clear,owl-en
+you-pay-with-a-10-coin-for-something-that-costs-2,6,sentence,You pay with a 10 coin for something that costs 3.,Coins and Change,clear,owl-en
+what-is-half-of-2,6,sentence,What is half of 2?,Doubles and Halves,clear,owl-en
+what-is-half-of-16,6,sentence,What is half of 16?,Doubles and Halves,clear,owl-en
+4-rows-of-2-make-8,6,sentence,4 rows of 2 make 8.,Equal Groups,clear,owl-en
+5-rows-of-5-make-25,6,sentence,5 rows of 5 make 25.,Equal Groups,clear,owl-en
+there-are-4-groups-with-3-in-each,6,sentence,There are 4 groups with 3 in each.,Equal Groups,clear,owl-en
+4-groups-of-3-is-12,6,sentence,4 groups of 3 is 12.,Equal Groups,clear,owl-en
+how-much-is-6-groups-of-ten,6,sentence,How much is 6 groups of ten?,Equal Groups,clear,owl-en
+6-tens-make-60,6,sentence,6 tens make 60.,Equal Groups,clear,owl-en
+2-and-3-make-5,6,sentence,2 and 3 make 5!,Build It: Make 10,clear,owl-en
+6-and-3-make-9,6,sentence,6 and 3 make 9.,Build It: Make 10,clear,owl-en
+9-and-3-make-12,6,sentence,9 and 3 make 12.,Build It: Make 10,clear,owl-en
+7-and-6-make-13,6,sentence,7 and 6 make 13.,Build It: Make 10,clear,owl-en
+2-and-8-make-10,6,sentence,2 and 8 make 10!,Build It: Make 10,clear,owl-en
+here-are-14,6,sentence,Here are 14.,Build It: Make 10,clear,owl-en
+14-and-6-make-20,6,sentence,14 and 6 make 20!,Build It: Make 10,clear,owl-en
+here-are-16,6,sentence,Here are 16.,Build It: Make 10,clear,owl-en
+16-and-4-make-20,6,sentence,16 and 4 make 20!,Build It: Make 10,clear,owl-en
+here-are-19,6,sentence,Here are 19.,Build It: Make 10,clear,owl-en
+19-and-1-make-20,6,sentence,19 and 1 make 20!,Build It: Make 10,clear,owl-en
+we-have-30,6,sentence,We have 30.,Build It: Make 10,clear,owl-en
+count-on-in-tens-from-30,6,sentence,Count on in tens from 30.,Build It: Make 10,clear,owl-en
+30-and-70-make-100,6,sentence,30 and 70 make 100!,Build It: Make 10,clear,owl-en
+tap-the-tree,6,sentence,Tap the tree.,Simon Says Tap,clear,owl-en
+tap-the-shoe,6,sentence,Tap the shoe.,Simon Says Tap,clear,owl-en
+tap-the-bus,6,sentence,Tap the bus.,Simon Says Tap,clear,owl-en
+a-blue-car,6,sentence,a blue car,Parrot Echo,clear,owl-en
+i-am-happy,6,sentence,I am happy.,Parrot Echo,clear,owl-en
+i-see-a-camel,6,sentence,I see a camel.,Parrot Echo,clear,owl-en
+hello-teacher,6,sentence,"Hello, teacher!",Parrot Echo,clear,owl-en
+it-is-raining-today,6,sentence,It is raining today.,Parrot Echo,clear,owl-en
+what-rhymes-with-fox,6,sentence,What rhymes with fox?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-two,6,sentence,What rhymes with two?,Rhyme Rocket,clear,owl-en
+look-at-the-parts-and-say-it-slowly-octopus,6,sentence,Look at the parts and say it slowly: octopus.,Clap the Beat,clear,owl-en
+which-one-starts-like-lion,6,sentence,Which one starts like lion?,First Sound Fishing,clear,owl-en
+which-one-starts-like-monkey,6,sentence,Which one starts like monkey?,First Sound Fishing,clear,owl-en
+which-one-starts-like-frog,6,sentence,Which one starts like frog?,First Sound Fishing,clear,owl-en
+that-one-is-hot,6,sentence,That one is hot.,Opposites,clear,owl-en
+that-one-is-awake,6,sentence,That one is awake.,Opposites,clear,owl-en
+that-one-is-small,6,sentence,That one is small.,Opposites,clear,owl-en
+what-is-the-opposite-of-young,6,sentence,What is the opposite of young?,Opposites,clear,owl-en
+young-and-old-are-opposites,6,sentence,young and old are opposites.,Opposites,clear,owl-en
+what-is-the-opposite-of-sad,6,sentence,What is the opposite of sad?,Opposites,clear,owl-en
+sad-and-happy-are-opposites,6,sentence,sad and happy are opposites.,Opposites,clear,owl-en
+what-is-the-opposite-of-wet,6,sentence,What is the opposite of wet?,Opposites,clear,owl-en
+wet-and-dry-are-opposites,6,sentence,wet and dry are opposites.,Opposites,clear,owl-en
+what-is-the-opposite-of-small,6,sentence,What is the opposite of small?,Opposites,clear,owl-en
+small-and-big-are-opposites,6,sentence,small and big are opposites.,Opposites,clear,owl-en
+the-bike-is-something-you-can-ride-in,6,sentence,The bike is something you can ride in.,Word Sort,clear,owl-en
+the-mouth-is-a-part-of-the-body,6,sentence,The mouth is a part of the body.,Word Sort,clear,owl-en
+the-bus-is-something-you-can-ride-in,6,sentence,The bus is something you can ride in.,Word Sort,clear,owl-en
+the-teacher-is-a-person,6,sentence,The teacher is a person.,Word Sort,clear,owl-en
+the-sock-is-something-to-wear,6,sentence,The sock is something to wear.,Word Sort,clear,owl-en
+the-arm-is-a-part-of-the-body,6,sentence,The arm is a part of the body.,Word Sort,clear,owl-en
+the-train-is-something-you-can-ride-in,6,sentence,The train is something you can ride in.,Word Sort,clear,owl-en
+person-means-just-one,6,sentence,person means just one.,Sort It: Grammar,clear,owl-en
+many-is-people,6,sentence,Many is people.,Sort It: Grammar,clear,owl-en
+yesterday-the-dog-hmm-busy,6,sentence,Yesterday the dog hmm busy.,Sort It: Grammar,clear,owl-en
+yesterday-the-dog-was-busy,6,sentence,Yesterday the dog was busy.,Sort It: Grammar,clear,owl-en
+yesterday-the-shops-hmm-busy,6,sentence,Yesterday the shops hmm busy.,Sort It: Grammar,clear,owl-en
+yesterday-the-shops-were-busy,6,sentence,Yesterday the shops were busy.,Sort It: Grammar,clear,owl-en
+hmm-is-my-bag,6,sentence,hmm is my bag.,Sort It: Grammar,clear,owl-en
+my-mother-is-my-friend,6,sentence,My mother is my friend.,Sort It: Grammar,clear,owl-en
+hmm-cooks-rice,6,sentence,hmm cooks rice.,Sort It: Grammar,clear,owl-en
+she-cooks-rice,6,sentence,She cooks rice.,Sort It: Grammar,clear,owl-en
+the-children-are-my-friends,6,sentence,The children are my friends.,Sort It: Grammar,clear,owl-en
+hmm-play-outside,6,sentence,hmm play outside.,Sort It: Grammar,clear,owl-en
+they-play-outside,6,sentence,They play outside.,Sort It: Grammar,clear,owl-en
+hmm-likes-reading,6,sentence,hmm likes reading.,Sort It: Grammar,clear,owl-en
+she-likes-reading,6,sentence,She likes reading.,Sort It: Grammar,clear,owl-en
+book-starts-with-a-consonant-sound-so-we-say-a-b,6,sentence,"book starts with a consonant sound, so we say a book.",Sort It: Grammar,clear,owl-en
+star-starts-with-s,6,sentence,star starts with s.,Letter Hunt,clear,owl-en
+tomato-starts-with-t,6,sentence,tomato starts with t.,Letter Hunt,clear,owl-en
+moon-starts-with-m,6,sentence,moon starts with m.,Letter Hunt,clear,owl-en
+foot-starts-with-f,6,sentence,foot starts with f.,Letter Hunt,clear,owl-en
+monkey-starts-with-m,6,sentence,monkey starts with m.,Letter Hunt,clear,owl-en
+gift-starts-with-g,6,sentence,gift starts with g.,Letter Hunt,clear,owl-en
+hand-starts-with-h,6,sentence,hand starts with h.,Letter Hunt,clear,owl-en
+lemon-starts-with-l,6,sentence,lemon starts with l.,Letter Hunt,clear,owl-en
+cat-starts-with-c,6,sentence,cat starts with c.,Letter Hunt,clear,owl-en
+trace-the-letter-y,6,sentence,Trace the letter y.,Trace the Trail,clear,owl-en
+y-for-yellow,6,sentence,"y, for yellow.",Trace the Trail,clear,owl-en
+trace-the-word-cat,6,sentence,Trace the word cat.,Trace the Trail,clear,owl-en
+the-cat-is-under-the-table,6,sentence,The cat is under the table.,Caption Catch,clear,owl-en
+the-dog-is-under-the-table,6,sentence,The dog is under the table.,Caption Catch,clear,owl-en
+the-duck-is-under-the-table,6,sentence,The duck is under the table.,Caption Catch,clear,owl-en
+the-apple-is-behind-the-box,6,sentence,The apple is behind the box.,Caption Catch,clear,owl-en
+the-duck-is-on-the-box,6,sentence,The duck is on the box.,Caption Catch,clear,owl-en
+the-cat-is-in-the-box,6,sentence,The cat is in the box.,Caption Catch,clear,owl-en
+the-apple-is-on-the-box,6,sentence,The apple is on the box.,Caption Catch,clear,owl-en
+the-apple-is-next-to-the-box,6,sentence,The apple is next to the box.,Caption Catch,clear,owl-en
+the-ball-is-in-the-box,6,sentence,The ball is in the box.,Caption Catch,clear,owl-en
+the-ball-is-behind-the-box,6,sentence,The ball is behind the box.,Caption Catch,clear,owl-en
+can-a-dog-run,6,sentence,Can a dog run?,Yes or No Island,clear,owl-en
+can-a-car-fly,6,sentence,Can a car fly?,Yes or No Island,clear,owl-en
+do-we-sleep-in-a-bed,6,sentence,Do we sleep in a bed?,Yes or No Island,clear,owl-en
+can-a-baby-drive-a-bus,6,sentence,Can a baby drive a bus?,Yes or No Island,clear,owl-en
+is-a-whale-a-kind-of-fish,6,sentence,Is a whale a kind of fish?,Yes or No Island,clear,owl-en
+which-letter-is-missing-in-web,6,sentence,Which letter is missing in web?,Missing Letter,clear,owl-en
+we-want-web,6,sentence,We want web.,Missing Letter,clear,owl-en
+which-letter-is-missing-in-ant,6,sentence,Which letter is missing in ant?,Missing Letter,clear,owl-en
+we-want-ant,6,sentence,We want ant.,Missing Letter,clear,owl-en
+which-letters-are-missing-in-clock,6,sentence,Which letters are missing in clock?,Missing Letter,clear,owl-en
+we-want-clock,6,sentence,We want clock.,Missing Letter,clear,owl-en
+which-letters-are-missing-in-chair,6,sentence,Which letters are missing in chair?,Missing Letter,clear,owl-en
+which-letters-are-missing-in-ship,6,sentence,Which letters are missing in ship?,Missing Letter,clear,owl-en
+we-want-ship,6,sentence,We want ship.,Missing Letter,clear,owl-en
+which-letters-are-missing-in-fish,6,sentence,Which letters are missing in fish?,Missing Letter,clear,owl-en
+we-want-fish,6,sentence,We want fish.,Missing Letter,clear,owl-en
+which-letters-are-missing-in-spoon,6,sentence,Which letters are missing in spoon?,Missing Letter,clear,owl-en
+we-want-spoon,6,sentence,We want spoon.,Missing Letter,clear,owl-en
+we-want-flower,6,sentence,We want flower.,Missing Letter,clear,owl-en
+we-want-teacher,6,sentence,We want teacher.,Missing Letter,clear,owl-en
+we-want-school,6,sentence,We want school.,Missing Letter,clear,owl-en
+spell-the-word-hat,6,sentence,Spell the word: hat.,Spell the Picture,clear,owl-en
+spell-the-word-bus,6,sentence,Spell the word: bus.,Spell the Picture,clear,owl-en
+spell-the-word-bag,6,sentence,Spell the word: bag.,Spell the Picture,clear,owl-en
+spell-the-word-sun,6,sentence,Spell the word: sun.,Spell the Picture,clear,owl-en
+spell-the-word-king,6,sentence,Spell the word: king.,Spell the Picture,clear,owl-en
+spell-the-word-thumb,6,sentence,Spell the word: thumb.,Spell the Picture,clear,owl-en
+spell-the-word-umbrella,6,sentence,Spell the word: umbrella.,Spell the Picture,clear,owl-en
+spell-the-word-banana,6,sentence,Spell the word: banana.,Spell the Picture,clear,owl-en
+spell-desk,6,sentence,Spell: desk.,Spelling Bee,clear,owl-en
+sit-at-your-desk,6,sentence,Sit at your desk.,Spelling Bee,clear,owl-en
+3-balls,6,sentence,3 balls!,Counting,clear,owl-en
+7-flowers,6,sentence,7 flowers!,Counting,clear,owl-en
+count-with-me-7-8-9-hmm,6,sentence,"Count with me: 7, 8, 9, hmm.",Number Order,clear,owl-en
+count-with-me-hmm-6-7-8,6,sentence,"Count with me: hmm, 6, 7, 8.",Number Order,clear,owl-en
+count-with-me-hmm-5-6-7,6,sentence,"Count with me: hmm, 5, 6, 7.",Number Order,clear,owl-en
+count-with-me-7-8-hmm-10,6,sentence,"Count with me: 7, 8, hmm, 10.",Number Order,clear,owl-en
+count-with-me-5-4-3-hmm,6,sentence,"Count with me: 5, 4, 3, hmm.",Number Order,clear,owl-en
+count-with-me-6-5-4-hmm,6,sentence,"Count with me: 6, 5, 4, hmm.",Number Order,clear,owl-en
+count-with-me-11-12-13-hmm,6,sentence,"Count with me: 11, 12, 13, hmm.",Number Order,clear,owl-en
+the-green-circle,6,sentence,The green circle!,Shapes,clear,owl-en
+the-red-triangle,6,sentence,The red triangle!,"Simon Says Tap, Shapes",clear,owl-en
+that-pentagon-has-5-sides,6,sentence,That pentagon has 5 sides.,Shapes,clear,owl-en
+that-square-has-4-sides,6,sentence,That square has 4 sides.,Shapes,clear,owl-en
+6-is-more-than-4,6,sentence,6 is more than 4.,More or Less,clear,owl-en
+7-is-more-than-2,6,sentence,7 is more than 2.,More or Less,clear,owl-en
+which-side-has-fewer-turtles,6,sentence,Which side has fewer turtles?,More or Less,clear,owl-en
+which-side-has-fewer-cars,6,sentence,Which side has fewer cars?,More or Less,clear,owl-en
+2-plus-5-is-7,6,sentence,2 plus 5 is 7!,Adding,clear,owl-en
+1-plus-5-is-6,6,sentence,1 plus 5 is 6!,Adding,clear,owl-en
+there-are-2-ladybugs,6,sentence,There are 2 ladybugs.,Taking Away,clear,owl-en
+there-are-3-balls,6,sentence,There are 3 balls.,Taking Away,clear,owl-en
+there-are-4-chicks,6,sentence,There are 4 chicks.,Taking Away,clear,owl-en
+there-are-3-balloons,6,sentence,There are 3 balloons.,Taking Away,clear,owl-en
+there-are-4-bananas,6,sentence,There are 4 bananas.,Taking Away,clear,owl-en
+6-take-away-4-is-2,6,sentence,6 take away 4 is 2.,Taking Away,clear,owl-en
+there-are-7-sheep,6,sentence,There are 7 sheep.,Taking Away,clear,owl-en
+6-take-away-2-is-4,6,sentence,6 take away 2 is 4.,Taking Away,clear,owl-en
+is-a-lorry-heavy-or-light,6,sentence,Is a lorry heavy or light?,Sort It: Heavy and Full,clear,owl-en
+think-could-you-lift-a-lorry-with-one-hand,6,sentence,Think: could you lift a lorry with one hand?,Sort It: Heavy and Full,clear,owl-en
+a-lorry-is-heavy,6,sentence,A lorry is heavy.,Sort It: Heavy and Full,clear,owl-en
+is-a-full-school-bag-heavy-or-light,6,sentence,Is a full school bag heavy or light?,Sort It: Heavy and Full,clear,owl-en
+think-could-you-lift-a-full-school-bag-with-one,6,sentence,Think: could you lift a full school bag with one hand?,Sort It: Heavy and Full,clear,owl-en
+a-full-school-bag-is-heavy,6,sentence,A full school bag is heavy.,Sort It: Heavy and Full,clear,owl-en
+is-a-watermelon-heavy-or-light,6,sentence,Is a watermelon heavy or light?,Sort It: Heavy and Full,clear,owl-en
+think-could-you-lift-a-watermelon-with-one-hand,6,sentence,Think: could you lift a watermelon with one hand?,Sort It: Heavy and Full,clear,owl-en
+a-watermelon-is-heavy,6,sentence,A watermelon is heavy.,Sort It: Heavy and Full,clear,owl-en
+is-the-jug-full-or-empty,6,sentence,Is the jug full or empty?,Sort It: Heavy and Full,clear,owl-en
+breakfast-then-go-to-school-then-learn,6,sentence,"Breakfast, then Go to school, then Learn.",Treasure Map: Days,clear,owl-en
+lunch-then-play-then-wash-then-dinner,6,sentence,"Lunch, then Play, then Wash, then Dinner.",Treasure Map: Days,clear,owl-en
+play-then-wash-then-dinner-then-sleep,6,sentence,"Play, then Wash, then Dinner, then Sleep.",Treasure Map: Days,clear,owl-en
+that-tower-has-6-blocks,6,sentence,That tower has 6 blocks.,Build It: Numbers,clear,owl-en
+find-the-tower-with-6-blocks,6,sentence,Find the tower with 6 blocks.,Build It: Numbers,clear,owl-en
+6-blocks,6,sentence,6 blocks!,Build It: Numbers,clear,owl-en
+find-the-tower-with-8-blocks,6,sentence,Find the tower with 8 blocks.,Build It: Numbers,clear,owl-en
+8-blocks,6,sentence,8 blocks!,Build It: Numbers,clear,owl-en
+build-15,6,sentence,Build 15.,Build It: Numbers,clear,owl-en
+find-1-ten-and-5-ones,6,sentence,Find 1 ten and 5 ones.,Build It: Numbers,clear,owl-en
+we-need-1-tens-and-5-ones,6,sentence,We need 1 tens and 5 ones.,Build It: Numbers,clear,owl-en
+1-tens-and-5-ones-make-15,6,sentence,1 tens and 5 ones make 15!,Build It: Numbers,clear,owl-en
+build-13,6,sentence,Build 13.,Build It: Numbers,clear,owl-en
+find-1-ten-and-3-ones,6,sentence,Find 1 ten and 3 ones.,Build It: Numbers,clear,owl-en
+we-need-1-tens-and-3-ones,6,sentence,We need 1 tens and 3 ones.,Build It: Numbers,clear,owl-en
+1-tens-and-3-ones-make-13,6,sentence,1 tens and 3 ones make 13!,Build It: Numbers,clear,owl-en
+build-16,6,sentence,Build 16.,Build It: Numbers,clear,owl-en
+find-1-ten-and-6-ones,6,sentence,Find 1 ten and 6 ones.,Build It: Numbers,clear,owl-en
+we-need-1-tens-and-6-ones,6,sentence,We need 1 tens and 6 ones.,Build It: Numbers,clear,owl-en
+1-tens-and-4-ones-make-14,6,sentence,1 tens and 4 ones make 14.,Tens and Ones,clear,owl-en
+the-left-side-is-0,6,sentence,The left side is 0.,Greater or Less,clear,owl-en
+the-left-side-is-1,6,sentence,The left side is 1.,Greater or Less,clear,owl-en
+the-left-side-is-20,6,sentence,The left side is 20.,Greater or Less,clear,owl-en
+each-jump-is-plus-10-so-the-answer-is-40,6,sentence,"Each jump is  plus 10, so the answer is 40.",Number Jumps,clear,owl-en
+each-jump-is-plus-5-so-the-answer-is-35,6,sentence,"Each jump is  plus 5, so the answer is 35.",Number Jumps,clear,owl-en
+each-jump-is-plus-3-so-the-answer-is-13,6,sentence,"Each jump is  plus 3, so the answer is 13.",Number Jumps,clear,owl-en
+each-jump-is-plus-4-so-the-answer-is-21,6,sentence,"Each jump is  plus 4, so the answer is 21.",Number Jumps,clear,owl-en
+each-jump-is-plus-25-so-the-answer-is-175,6,sentence,"Each jump is  plus 25, so the answer is 175.",Number Jumps,clear,owl-en
+how-many-pencils-now,6,sentence,How many pencils now?,Story Sums,clear,owl-en
+how-many-goats-now,6,sentence,How many goats now?,Story Sums,clear,owl-en
+how-many-goats-altogether,6,sentence,How many goats altogether?,Story Sums,clear,owl-en
+how-many-sweets-altogether,6,sentence,How many sweets altogether?,Story Sums,clear,owl-en
+it-is-half-past-8,6,sentence,It is half past 8.,Telling Time,clear,owl-en
+it-is-quarter-to-9,6,sentence,It is quarter to 9.,Telling Time,clear,owl-en
+what-is-double-8,6,sentence,What is double 8?,Doubles and Halves,clear,owl-en
+what-is-double-40,6,sentence,What is double 40?,Doubles and Halves,clear,owl-en
+what-is-13-plus-14,6,sentence,What is 13 plus 14?,Doubles and Halves,clear,owl-en
+double-13-is-26-plus-1-is-27,6,sentence,"Double 13 is 26, plus 1 is 27.",Doubles and Halves,clear,owl-en
+what-is-11-plus-12,6,sentence,What is 11 plus 12?,Doubles and Halves,clear,owl-en
+double-11-is-22-plus-1-is-23,6,sentence,"Double 11 is 22, plus 1 is 23.",Doubles and Halves,clear,owl-en
+5-lots-of-5-is-25,6,sentence,5 lots of 5 is 25.,Equal Groups,clear,owl-en
+how-much-is-7-groups-of-ten,6,sentence,How much is 7 groups of ten?,Equal Groups,clear,owl-en
+7-tens-make-70,6,sentence,7 tens make 70.,Equal Groups,clear,owl-en
+how-much-is-4-groups-of-ten,6,sentence,How much is 4 groups of ten?,Equal Groups,clear,owl-en
+4-tens-make-40,6,sentence,4 tens make 40.,Equal Groups,clear,owl-en
+3-and-4-make-7,6,sentence,3 and 4 make 7.,Build It: Make 10,clear,owl-en
+9-and-4-make-13,6,sentence,9 and 4 make 13.,Build It: Make 10,clear,owl-en
+1-and-8-make-9,6,sentence,1 and 8 make 9.,Build It: Make 10,clear,owl-en
+7-change,6,sentence,7 change.,Owl's Market,clear,owl-en
+what-rhymes-with-dish,6,sentence,What rhymes with dish?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-dog,6,sentence,What rhymes with dog?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-ring,6,sentence,What rhymes with ring?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-box,6,sentence,What rhymes with box?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-nose,6,sentence,What rhymes with nose?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-whale,6,sentence,What rhymes with whale?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-bed,6,sentence,What rhymes with bed?,Rhyme Rocket,clear,owl-en
+look-at-the-parts-and-say-it-slowly-camel,6,sentence,Look at the parts and say it slowly: camel.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-mango,6,sentence,Look at the parts and say it slowly: mango.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-car,6,sentence,Look at the parts and say it slowly: car.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-strawberry,6,sentence,Look at the parts and say it slowly: strawberry.,Clap the Beat,clear,owl-en
+which-one-starts-like-foot,6,sentence,Which one starts like foot?,First Sound Fishing,clear,owl-en
+which-one-starts-like-girl,6,sentence,Which one starts like girl?,First Sound Fishing,clear,owl-en
+which-one-starts-like-cake,6,sentence,Which one starts like cake?,First Sound Fishing,clear,owl-en
+which-one-starts-like-rocket,6,sentence,Which one starts like rocket?,First Sound Fishing,clear,owl-en
+which-one-starts-like-duck,6,sentence,Which one starts like duck?,First Sound Fishing,clear,owl-en
+that-one-is-slow,6,sentence,That one is slow.,Opposites,clear,owl-en
+that-one-is-young,6,sentence,That one is young.,Opposites,clear,owl-en
+what-is-the-opposite-of-slow,6,sentence,What is the opposite of slow?,Opposites,clear,owl-en
+slow-and-fast-are-opposites,6,sentence,slow and fast are opposites.,Opposites,clear,owl-en
+what-is-the-opposite-of-dry,6,sentence,What is the opposite of dry?,Opposites,clear,owl-en
+dry-and-wet-are-opposites,6,sentence,dry and wet are opposites.,Opposites,clear,owl-en
+the-shoe-is-something-to-wear,6,sentence,The shoe is something to wear.,Word Sort,clear,owl-en
+the-book-is-something-in-the-house,6,sentence,The book is something in the house.,Word Sort,clear,owl-en
+the-elephant-is-an-animal,6,sentence,The elephant is an animal.,Word Sort,clear,owl-en
+the-cap-is-something-to-wear,6,sentence,The cap is something to wear.,Word Sort,clear,owl-en
+the-bus-is-not,6,sentence,The bus is not.,Word Sort,clear,owl-en
+the-car-is-not,6,sentence,The car is not.,Word Sort,clear,owl-en
+yesterday-my-teacher-hmm-busy,6,sentence,Yesterday my teacher hmm busy.,Sort It: Grammar,clear,owl-en
+yesterday-my-teacher-was-busy,6,sentence,Yesterday my teacher was busy.,Sort It: Grammar,clear,owl-en
+which-picture-starts-with-the-letter-s,6,sentence,Which picture starts with the letter s?,Letter Hunt,clear,owl-en
+find-the-one-that-starts-with-s,6,sentence,Find the one that starts with s.,Letter Hunt,clear,owl-en
+robot-starts-with-r,6,sentence,robot starts with r.,Letter Hunt,clear,owl-en
+duck-starts-with-d,6,sentence,duck starts with d.,Letter Hunt,clear,owl-en
+carrot-starts-with-c,6,sentence,carrot starts with c.,Letter Hunt,clear,owl-en
+pineapple-starts-with-p,6,sentence,pineapple starts with p.,Letter Hunt,clear,owl-en
+train-starts-with-t,6,sentence,train starts with t.,Letter Hunt,clear,owl-en
+wolf-starts-with-w,6,sentence,wolf starts with w.,Letter Hunt,clear,owl-en
+whale-starts-with-w,6,sentence,whale starts with w.,Letter Hunt,clear,owl-en
+turtle-starts-with-t,6,sentence,turtle starts with t.,Letter Hunt,clear,owl-en
+sun-starts-with-s,6,sentence,sun starts with s.,Letter Hunt,clear,owl-en
+bee-starts-with-b,6,sentence,bee starts with b.,Letter Hunt,clear,owl-en
+what-letter-does-king-start-with,6,sentence,What letter does king start with?,Letter Hunt,clear,owl-en
+listen-king,6,sentence,Listen: king.,Letter Hunt,clear,owl-en
+trace-the-letter-q,6,sentence,Trace the letter q.,Trace the Trail,clear,owl-en
+q-for-queen,6,sentence,"q, for queen.",Trace the Trail,clear,owl-en
+trace-the-letter-j,6,sentence,Trace the letter j.,Trace the Trail,clear,owl-en
+j-for-juice,6,sentence,"j, for juice.",Trace the Trail,clear,owl-en
+trace-the-word-cup,6,sentence,Trace the word cup.,Trace the Trail,clear,owl-en
+can-a-bird-fly,6,sentence,Can a bird fly?,Yes or No Island,clear,owl-en
+can-a-hen-lay-eggs,6,sentence,Can a hen lay eggs?,Yes or No Island,clear,owl-en
+can-a-baby-read,6,sentence,Can a baby read?,Yes or No Island,clear,owl-en
+can-a-cup-run,6,sentence,Can a cup run?,Yes or No Island,clear,owl-en
+is-milk-red,6,sentence,Is milk red?,Yes or No Island,clear,owl-en
+do-birds-have-four-legs,6,sentence,Do birds have four legs?,Yes or No Island,clear,owl-en
+do-we-read-with-our-ears,6,sentence,Do we read with our ears?,Yes or No Island,clear,owl-en
+is-the-moon-a-star,6,sentence,Is the moon a star?,Yes or No Island,clear,owl-en
+is-a-kilometre-longer-than-a-metre,6,sentence,Is a kilometre longer than a metre?,Yes or No Island,clear,owl-en
+who-is-the-youngest,6,sentence,Who is the youngest?,Read and Answer,clear,owl-en
+which-letter-is-missing-in-bed,6,sentence,Which letter is missing in bed?,Missing Letter,clear,owl-en
+we-want-bed,6,sentence,We want bed.,Missing Letter,clear,owl-en
+which-letter-is-missing-in-van,6,sentence,Which letter is missing in van?,Missing Letter,clear,owl-en
+we-want-van,6,sentence,We want van.,Missing Letter,clear,owl-en
+which-letter-is-missing-in-pen,6,sentence,Which letter is missing in pen?,Missing Letter,clear,owl-en
+we-want-pen,6,sentence,We want pen.,Missing Letter,clear,owl-en
+which-letters-are-missing-in-shell,6,sentence,Which letters are missing in shell?,Missing Letter,clear,owl-en
+we-want-thumb,6,sentence,We want thumb.,Missing Letter,clear,owl-en
+which-letters-are-missing-in-cheese,6,sentence,Which letters are missing in cheese?,Missing Letter,clear,owl-en
+we-want-cheese,6,sentence,We want cheese.,Missing Letter,clear,owl-en
+which-letters-are-missing-in-snail,6,sentence,Which letters are missing in snail?,Missing Letter,clear,owl-en
+we-want-snail,6,sentence,We want snail.,Missing Letter,clear,owl-en
+which-letters-are-missing-in-goat,6,sentence,Which letters are missing in goat?,Missing Letter,clear,owl-en
+we-want-goat,6,sentence,We want goat.,Missing Letter,clear,owl-en
+which-letter-is-missing-in-rabbit,6,sentence,Which letter is missing in rabbit?,Missing Letter,clear,owl-en
+we-want-rabbit,6,sentence,We want rabbit.,Missing Letter,clear,owl-en
+spell-the-word-dog,6,sentence,Spell the word: dog.,Spell the Picture,clear,owl-en
+spell-the-word-ant,6,sentence,Spell the word: ant.,Spell the Picture,clear,owl-en
+spell-the-word-sheep,6,sentence,Spell the word: sheep.,Spell the Picture,clear,owl-en
+spell-the-word-bee,6,sentence,Spell the word: bee.,Spell the Picture,clear,owl-en
+spell-the-word-tomato,6,sentence,Spell the word: tomato.,Spell the Picture,clear,owl-en
+spell-fish,6,sentence,Spell: fish.,Spelling Bee,clear,owl-en
+the-fish-can-swim,6,sentence,The fish can swim.,Spelling Bee,clear,owl-en
+spell-boxes,6,sentence,Spell: boxes.,Spelling Bee,clear,owl-en
+two-boxes-of-books,6,sentence,Two boxes of books.,Spelling Bee,clear,owl-en
+i-like-milk,6,sentence,I like milk.,Sentence Builder,clear,owl-en
+we-can-jump,6,sentence,We can jump.,Sentence Builder,clear,owl-en
+the-goat-eats-green-grass,6,sentence,The goat eats green grass.,Sentence Builder,clear,owl-en
+1-flower,6,sentence,1 flower!,Counting,clear,owl-en
+2-sheep,6,sentence,2 sheep!,Counting,clear,owl-en
+5-apples,6,sentence,5 apples!,Counting,clear,owl-en
+5-flowers,6,sentence,5 flowers!,Counting,clear,owl-en
+6-turtles,6,sentence,6 turtles!,Counting,clear,owl-en
+7-ladybugs,6,sentence,7 ladybugs!,Counting,clear,owl-en
+7-balls,6,sentence,7 balls!,Counting,clear,owl-en
+6-chicks,6,sentence,6 chicks!,Counting,clear,owl-en
+8-turtles,6,sentence,8 turtles!,Counting,clear,owl-en
+8-apples,6,sentence,8 apples!,Counting,clear,owl-en
+count-with-me-hmm-8-9-10,6,sentence,"Count with me: hmm, 8, 9, 10.",Number Order,clear,owl-en
+count-with-me-8-9-10-hmm,6,sentence,"Count with me: 8, 9, 10, hmm.",Number Order,clear,owl-en
+count-with-me-12-13-14-hmm,6,sentence,"Count with me: 12, 13, 14, hmm.",Number Order,clear,owl-en
+that-is-a-yellow-circle,6,sentence,That is a yellow circle.,Shapes,clear,owl-en
+find-the-yellow-triangle,6,sentence,Find the yellow triangle.,Shapes,clear,owl-en
+find-the-red-star,6,sentence,Find the red star.,Shapes,clear,owl-en
+find-the-blue-circle,6,sentence,Find the blue circle.,Shapes,clear,owl-en
+the-blue-square,6,sentence,The blue square!,"Simon Says Tap, Shapes",clear,owl-en
+find-the-orange-circle,6,sentence,Find the orange circle.,Shapes,clear,owl-en
+the-red-circle,6,sentence,The red circle!,"Simon Says Tap, Shapes",clear,owl-en
+find-the-orange-square,6,sentence,Find the orange square.,Shapes,clear,owl-en
+find-the-orange-triangle,6,sentence,Find the orange triangle.,Shapes,clear,owl-en
+the-orange-triangle,6,sentence,The orange triangle!,"Simon Says Tap, Shapes",clear,owl-en
+find-the-purple-square,6,sentence,Find the purple square.,Shapes,clear,owl-en
+the-orange-star,6,sentence,The orange star!,"Simon Says Tap, Shapes",clear,owl-en
+find-the-purple-heart,6,sentence,Find the purple heart.,Shapes,clear,owl-en
+find-the-blue-oval,6,sentence,Find the blue oval.,Shapes,clear,owl-en
+find-the-yellow-heart,6,sentence,Find the yellow heart.,Shapes,clear,owl-en
+8-is-more-than-4,6,sentence,8 is more than 4.,More or Less,clear,owl-en
+which-side-has-fewer-fish,6,sentence,Which side has fewer fish?,More or Less,clear,owl-en
+1-turtle-and-2-more,6,sentence,1 turtle and 2 more.,Adding,clear,owl-en
+1-banana-and-2-more,6,sentence,1 banana and 2 more.,Adding,clear,owl-en
+2-apples-and-1-more,6,sentence,2 apples and 1 more.,Adding,clear,owl-en
+3-cars-and-1-more,6,sentence,3 cars and 1 more.,Adding,clear,owl-en
+3-balloons-and-1-more,6,sentence,3 balloons and 1 more.,Adding,clear,owl-en
+there-are-3-cars,6,sentence,There are 3 cars.,Taking Away,clear,owl-en
+there-are-2-balloons,6,sentence,There are 2 balloons.,Taking Away,clear,owl-en
+there-are-3-fish,6,sentence,There are 3 fish.,Taking Away,clear,owl-en
+there-are-5-apples,6,sentence,There are 5 apples.,Taking Away,clear,owl-en
+6-take-away-1-is-5,6,sentence,6 take away 1 is 5.,Taking Away,clear,owl-en
+there-are-6-balloons,6,sentence,There are 6 balloons.,Taking Away,clear,owl-en
+6-go-away,6,sentence,6 go away.,Taking Away,clear,owl-en
+7-take-away-4-is-3,6,sentence,7 take away 4 is 3.,Taking Away,clear,owl-en
+7-go-away,6,sentence,7 go away.,Taking Away,clear,owl-en
+is-a-television-heavy-or-light,6,sentence,Is a television heavy or light?,Sort It: Heavy and Full,clear,owl-en
+think-could-you-lift-a-television-with-one-hand,6,sentence,Think: could you lift a television with one hand?,Sort It: Heavy and Full,clear,owl-en
+a-television-is-heavy,6,sentence,A television is heavy.,Sort It: Heavy and Full,clear,owl-en
+brush-teeth-then-breakfast-then-go-to-school,6,sentence,"Brush teeth, then Breakfast, then Go to school.",Treasure Map: Days,clear,owl-en
+breakfast-then-go-to-school-then-learn-then-lunc,6,sentence,"Breakfast, then Go to school, then Learn, then Lunch.",Treasure Map: Days,clear,owl-en
+go-to-school-then-learn-then-lunch-then-play,6,sentence,"Go to school, then Learn, then Lunch, then Play.",Treasure Map: Days,clear,owl-en
+start-with-september,6,sentence,Start with September.,Treasure Map: Days,clear,owl-en
+that-is-1-tens-and-9-ones,6,sentence,That is 1 tens and 9 ones.,Build It: Numbers,clear,owl-en
+that-makes-19,6,sentence,That makes 19.,Build It: Numbers,clear,owl-en
+build-20,6,sentence,Build 20.,Build It: Numbers,clear,owl-en
+find-2-tens-and-0-ones,6,sentence,Find 2 tens and 0 ones.,Build It: Numbers,clear,owl-en
+we-need-2-tens-and-0-ones,6,sentence,We need 2 tens and 0 ones.,Build It: Numbers,clear,owl-en
+2-tens-and-0-ones-make-20,6,sentence,2 tens and 0 ones make 20!,Build It: Numbers,clear,owl-en
+6-tens-and-5-ones,6,sentence,6 tens and 5 ones.,Build It: Numbers,clear,owl-en
+what-is-6-plus-7,6,sentence,What is 6 plus 7?,"Plus and Minus, Doubles and Halves",clear,owl-en
+4-tens-and-4-ones-make-44,6,sentence,4 tens and 4 ones make 44.,Tens and Ones,clear,owl-en
+the-right-side-is-31,6,sentence,The right side is 31.,Greater or Less,clear,owl-en
+each-jump-is-plus-5-so-the-answer-is-30,6,sentence,"Each jump is  plus 5, so the answer is 30.",Number Jumps,clear,owl-en
+each-jump-is-minus-10-so-the-answer-is-40,6,sentence,"Each jump is  minus 10, so the answer is 40.",Number Jumps,clear,owl-en
+how-many-mangoes-altogether,6,sentence,How many mangoes altogether?,Story Sums,clear,owl-en
+how-many-pencils-altogether,6,sentence,How many pencils altogether?,Story Sums,clear,owl-en
+it-is-8-oclock,6,sentence,It is 8 o'clock.,Telling Time,clear,owl-en
+it-is-1-oclock,6,sentence,It is 1 o'clock.,Telling Time,clear,owl-en
+it-is-half-past-12,6,sentence,It is half past 12.,Telling Time,clear,owl-en
+it-is-quarter-past-9,6,sentence,It is quarter past 9.,Telling Time,clear,owl-en
+it-is-quarter-past-12,6,sentence,It is quarter past 12.,Telling Time,clear,owl-en
+it-is-quarter-to-6,6,sentence,It is quarter to 6.,Telling Time,clear,owl-en
+what-is-half-of-42,6,sentence,What is half of 42?,Doubles and Halves,clear,owl-en
+what-is-half-of-24,6,sentence,What is half of 24?,Doubles and Halves,clear,owl-en
+there-are-2-groups-with-2-in-each,6,sentence,There are 2 groups with 2 in each.,Equal Groups,clear,owl-en
+2-groups-of-2-is-4,6,sentence,2 groups of 2 is 4.,Equal Groups,clear,owl-en
+there-are-3-groups-with-4-in-each,6,sentence,There are 3 groups with 4 in each.,Equal Groups,clear,owl-en
+3-groups-of-4-is-12,6,sentence,3 groups of 4 is 12.,Equal Groups,clear,owl-en
+there-are-3-groups-with-2-in-each,6,sentence,There are 3 groups with 2 in each.,Equal Groups,clear,owl-en
+3-groups-of-2-is-6,6,sentence,3 groups of 2 is 6.,Equal Groups,clear,owl-en
+4-rows-of-6-make-24,6,sentence,4 rows of 6 make 24.,Equal Groups,clear,owl-en
+how-much-is-2-groups-of-ten,6,sentence,How much is 2 groups of ten?,Equal Groups,clear,owl-en
+2-tens-make-20,6,sentence,2 tens make 20.,Equal Groups,clear,owl-en
+8-and-5-make-13,6,sentence,8 and 5 make 13.,Build It: Make 10,clear,owl-en
+7-and-4-make-11,6,sentence,7 and 4 make 11.,Build It: Make 10,clear,owl-en
+6-and-7-make-13,6,sentence,6 and 7 make 13.,Build It: Make 10,clear,owl-en
+3-and-5-make-8,6,sentence,3 and 5 make 8.,Build It: Make 10,clear,owl-en
+3-plus-what-makes-10,6,sentence,3 plus what makes 10?,Build It: Make 10,clear,owl-en
+7-plus-what-makes-10,6,sentence,7 plus what makes 10?,Build It: Make 10,clear,owl-en
+5-plus-what-makes-10,6,sentence,5 plus what makes 10?,Build It: Make 10,clear,owl-en
+4-plus-what-makes-10,6,sentence,4 plus what makes 10?,Build It: Make 10,clear,owl-en
+how-many-more-make-7,6,sentence,How many more make 7?,Build It: Make 10,clear,owl-en
+3-and-17-make-20,6,sentence,3 and 17 make 20!,Build It: Make 10,clear,owl-en
+we-have-40,6,sentence,We have 40.,Build It: Make 10,clear,owl-en
+count-on-in-tens-from-40,6,sentence,Count on in tens from 40.,Build It: Make 10,clear,owl-en
+40-and-60-make-100,6,sentence,40 and 60 make 100!,Build It: Make 10,clear,owl-en
+that-is-50,6,sentence,That is 50.,Owl's Market,clear,owl-en
+26-altogether,6,sentence,26 altogether.,Owl's Market,clear,owl-en
+50-is-not-more-than-50,6,sentence,50 is not more than 50.,Owl's Market,clear,owl-en
+the-train-came-last,6,sentence,The train came last.,Sound Safari,clear,owl-en
+tap-the-key,6,sentence,Tap the key.,Simon Says Tap,clear,owl-en
+tap-the-cap,6,sentence,Tap the cap.,Simon Says Tap,clear,owl-en
+tap-the-book,6,sentence,Tap the book.,Simon Says Tap,clear,owl-en
+tap-the-cat,6,sentence,Tap the cat.,Simon Says Tap,clear,owl-en
+tap-the-banana,6,sentence,Tap the banana.,Simon Says Tap,clear,owl-en
+tap-the-big-key,6,sentence,Tap the big key.,Simon Says Tap,clear,owl-en
+tap-the-small-spoon,6,sentence,Tap the small spoon.,Simon Says Tap,clear,owl-en
+tap-the-small-bus,6,sentence,Tap the small bus.,Simon Says Tap,clear,owl-en
+tap-the-yellow-circle,6,sentence,Tap the yellow circle.,Simon Says Tap,clear,owl-en
+tap-the-orange-triangle,6,sentence,Tap the orange triangle.,Simon Says Tap,clear,owl-en
+tap-the-green-square,6,sentence,Tap the green square.,Simon Says Tap,clear,owl-en
+tap-the-big-orange-star,6,sentence,Tap the big orange star.,Simon Says Tap,clear,owl-en
+big-orange-star,6,sentence,big orange star.,Simon Says Tap,clear,owl-en
+tap-the-small-purple-square,6,sentence,Tap the small purple square.,Simon Says Tap,clear,owl-en
+small-purple-square,6,sentence,small purple square.,Simon Says Tap,clear,owl-en
+tap-the-key-then-tap-the-fish,6,sentence,"Tap the key, then tap the fish.",Simon Says Tap,clear,owl-en
+what-rhymes-with-toes,6,sentence,What rhymes with toes?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-sock,6,sentence,What rhymes with sock?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-car,6,sentence,What rhymes with car?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-spoon,6,sentence,What rhymes with spoon?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-lock,6,sentence,What rhymes with lock?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-shoe,6,sentence,What rhymes with shoe?,Rhyme Rocket,clear,owl-en
+what-rhymes-with-cake,6,sentence,What rhymes with cake?,Rhyme Rocket,clear,owl-en
+chair-rhymes-with-the-others,6,sentence,chair rhymes with the others.,Rhyme Rocket,clear,owl-en
+bear-rhymes-with-the-others,6,sentence,bear rhymes with the others.,Rhyme Rocket,clear,owl-en
+look-at-the-parts-and-say-it-slowly-bread,6,sentence,Look at the parts and say it slowly: bread.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-fish,6,sentence,Look at the parts and say it slowly: fish.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-hand,6,sentence,Look at the parts and say it slowly: hand.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-frog,6,sentence,Look at the parts and say it slowly: frog.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-bed,6,sentence,Look at the parts and say it slowly: bed.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-book,6,sentence,Look at the parts and say it slowly: book.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-candle,6,sentence,Look at the parts and say it slowly: candle.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-apple,6,sentence,Look at the parts and say it slowly: apple.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-milk,6,sentence,Look at the parts and say it slowly: milk.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-egg,6,sentence,Look at the parts and say it slowly: egg.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-rabbit,6,sentence,Look at the parts and say it slowly: rabbit.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-kangaroo,6,sentence,Look at the parts and say it slowly: kangaroo.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-butterfly,6,sentence,Look at the parts and say it slowly: butterfly.,Clap the Beat,clear,owl-en
+look-at-the-parts-and-say-it-slowly-elephant,6,sentence,Look at the parts and say it slowly: elephant.,Clap the Beat,clear,owl-en
+which-one-starts-like-turtle,6,sentence,Which one starts like turtle?,First Sound Fishing,clear,owl-en
+which-one-starts-like-mountain,6,sentence,Which one starts like mountain?,First Sound Fishing,clear,owl-en
+which-one-starts-like-lock,6,sentence,Which one starts like lock?,First Sound Fishing,clear,owl-en
+which-one-starts-like-horse,6,sentence,Which one starts like horse?,First Sound Fishing,clear,owl-en
+which-one-starts-like-door,6,sentence,Which one starts like door?,First Sound Fishing,clear,owl-en
+which-one-starts-like-gift,6,sentence,Which one starts like gift?,First Sound Fishing,clear,owl-en
+which-one-starts-like-ball,6,sentence,Which one starts like ball?,First Sound Fishing,clear,owl-en
+which-one-starts-like-panda,6,sentence,Which one starts like panda?,First Sound Fishing,clear,owl-en
+which-one-starts-like-lemon,6,sentence,Which one starts like lemon?,First Sound Fishing,clear,owl-en
+which-one-starts-like-rain,6,sentence,Which one starts like rain?,First Sound Fishing,clear,owl-en
+which-one-starts-like-grapes,6,sentence,Which one starts like grapes?,First Sound Fishing,clear,owl-en
+which-one-starts-like-goat,6,sentence,Which one starts like goat?,First Sound Fishing,clear,owl-en
+which-one-starts-like-moon,6,sentence,Which one starts like moon?,First Sound Fishing,clear,owl-en
+that-one-is-old,6,sentence,That one is old.,Opposites,clear,owl-en
+that-one-is-sad,6,sentence,That one is sad.,Opposites,clear,owl-en
+that-one-is-open,6,sentence,That one is open.,Opposites,clear,owl-en
+what-is-the-opposite-of-happy,6,sentence,What is the opposite of happy?,Opposites,clear,owl-en
+happy-and-sad-are-opposites,6,sentence,happy and sad are opposites.,Opposites,clear,owl-en
+what-is-the-opposite-of-awake,6,sentence,What is the opposite of awake?,Opposites,clear,owl-en
+awake-and-asleep-are-opposites,6,sentence,awake and asleep are opposites.,Opposites,clear,owl-en
+the-father-is-a-person,6,sentence,The father is a person.,Word Sort,clear,owl-en
+the-umbrella-is-something-to-wear,6,sentence,The umbrella is something to wear.,Word Sort,clear,owl-en
+the-bajaj-is-something-you-can-ride-in,6,sentence,The bajaj is something you can ride in.,Word Sort,clear,owl-en
+the-camel-is-an-animal,6,sentence,The camel is an animal.,Word Sort,clear,owl-en
+the-duck-is-an-animal,6,sentence,The duck is an animal.,Word Sort,clear,owl-en
+the-apple-is-something-to-eat-or-drink,6,sentence,The apple is something to eat or drink.,Word Sort,clear,owl-en
+the-phone-is-something-in-the-house,6,sentence,The phone is something in the house.,Word Sort,clear,owl-en
+the-nose-is-not,6,sentence,The nose is not.,Word Sort,clear,owl-en
+the-cap-goes-with-the-others,6,sentence,The cap goes with the others.,Word Sort,clear,owl-en
+the-tooth-is-not,6,sentence,The tooth is not.,Word Sort,clear,owl-en
+the-ring-is-not,6,sentence,The ring is not.,Word Sort,clear,owl-en
+the-egg-goes-with-the-others,6,sentence,The egg goes with the others.,Word Sort,clear,owl-en
+the-soap-is-not,6,sentence,The soap is not.,Word Sort,clear,owl-en
+the-train-goes-with-the-others,6,sentence,The train goes with the others.,Word Sort,clear,owl-en
+mouse-means-just-one,6,sentence,mouse means just one.,Sort It: Grammar,clear,owl-en
+many-is-mice,6,sentence,Many is mice.,Sort It: Grammar,clear,owl-en
+hmm-are-my-bags,6,sentence,hmm are my bags.,Sort It: Grammar,clear,owl-en
+these-are-my-bags,6,sentence,These are my bags.,Sort It: Grammar,clear,owl-en
+hmm-is-a-big-bird,6,sentence,hmm is a big bird.,Sort It: Grammar,clear,owl-en
+that-is-a-big-bird,6,sentence,That is a big bird.,Sort It: Grammar,clear,owl-en
+hmm-are-big-stars,6,sentence,hmm are big stars.,Sort It: Grammar,clear,owl-en
+those-are-big-stars,6,sentence,Those are big stars.,Sort It: Grammar,clear,owl-en
+my-brother-is-my-friend,6,sentence,My brother is my friend.,Sort It: Grammar,clear,owl-en
+hmm-runs-fast,6,sentence,hmm runs fast.,Sort It: Grammar,clear,owl-en
+he-runs-fast,6,sentence,He runs fast.,Sort It: Grammar,clear,owl-en
+egg-starts-with-a-vowel-sound-so-we-say-an-egg,6,sentence,"egg starts with a vowel sound, so we say an egg.",Sort It: Grammar,clear,owl-en
+book-starts-with-b,6,sentence,book starts with b.,Letter Hunt,clear,owl-en
+sock-starts-with-s,6,sentence,sock starts with s.,Letter Hunt,clear,owl-en
+car-starts-with-c,6,sentence,car starts with c.,Letter Hunt,clear,owl-en
+fire-starts-with-f,6,sentence,fire starts with f.,Letter Hunt,clear,owl-en
+pencil-starts-with-p,6,sentence,pencil starts with p.,Letter Hunt,clear,owl-en
+pear-starts-with-p,6,sentence,pear starts with p.,Letter Hunt,clear,owl-en
+gorilla-starts-with-g,6,sentence,gorilla starts with g.,Letter Hunt,clear,owl-en
+milk-starts-with-m,6,sentence,milk starts with m.,Letter Hunt,clear,owl-en
+flower-starts-with-f,6,sentence,flower starts with f.,Letter Hunt,clear,owl-en
+ring-starts-with-r,6,sentence,ring starts with r.,Letter Hunt,clear,owl-en
+drum-starts-with-d,6,sentence,drum starts with d.,Letter Hunt,clear,owl-en
+mountain-starts-with-m,6,sentence,mountain starts with m.,Letter Hunt,clear,owl-en
+tiger-starts-with-t,6,sentence,tiger starts with t.,Letter Hunt,clear,owl-en
+frog-starts-with-f,6,sentence,frog starts with f.,Letter Hunt,clear,owl-en
+lock-starts-with-l,6,sentence,lock starts with l.,Letter Hunt,clear,owl-en
+what-letter-does-horse-start-with,6,sentence,What letter does horse start with?,Letter Hunt,clear,owl-en
+listen-horse,6,sentence,Listen: horse.,Letter Hunt,clear,owl-en
+trace-the-letter-l,6,sentence,Trace the letter l.,Trace the Trail,clear,owl-en
+l-for-lion,6,sentence,"l, for lion.",Trace the Trail,clear,owl-en
+trace-the-letter-v,6,sentence,Trace the letter v.,Trace the Trail,clear,owl-en
+v-for-van,6,sentence,"v, for van.",Trace the Trail,clear,owl-en
+trace-the-word-dog,6,sentence,Trace the word dog.,Trace the Trail,clear,owl-en
+trace-the-word-hen,6,sentence,Trace the word hen.,Trace the Trail,clear,owl-en
+the-cat-is-next-to-the-table,6,sentence,The cat is next to the table.,Caption Catch,clear,owl-en
+the-apple-is-under-the-table,6,sentence,The apple is under the table.,Caption Catch,clear,owl-en
+the-ball-is-next-to-the-table,6,sentence,The ball is next to the table.,Caption Catch,clear,owl-en
+the-ball-is-under-the-table,6,sentence,The ball is under the table.,Caption Catch,clear,owl-en
+the-ball-is-next-to-the-box,6,sentence,The ball is next to the box.,Caption Catch,clear,owl-en
+is-the-sun-hot,6,sentence,Is the sun hot?,Yes or No Island,clear,owl-en
+can-a-fish-swim,6,sentence,Can a fish swim?,Yes or No Island,clear,owl-en
+is-grass-green,6,sentence,Is grass green?,Yes or No Island,clear,owl-en
+can-you-write-with-a-pencil,6,sentence,Can you write with a pencil?,Yes or No Island,clear,owl-en
+is-january-the-first-month-of-the-year,6,sentence,Is January the first month of the year?,Yes or No Island,clear,owl-en
+which-letter-is-missing-in-dog,6,sentence,Which letter is missing in dog?,Missing Letter,clear,owl-en
+we-want-dog,6,sentence,We want dog.,Missing Letter,clear,owl-en
+which-letter-is-missing-in-hen,6,sentence,Which letter is missing in hen?,Missing Letter,clear,owl-en
+we-want-hen,6,sentence,We want hen.,Missing Letter,clear,owl-en
+which-letter-is-missing-in-sun,6,sentence,Which letter is missing in sun?,Missing Letter,clear,owl-en
+we-want-sun,6,sentence,We want sun.,Missing Letter,clear,owl-en
+which-letter-is-missing-in-map,6,sentence,Which letter is missing in map?,Missing Letter,clear,owl-en
+we-want-map,6,sentence,We want map.,Missing Letter,clear,owl-en
+which-letters-are-missing-in-duck,6,sentence,Which letters are missing in duck?,Missing Letter,clear,owl-en
+which-letters-are-missing-in-king,6,sentence,Which letters are missing in king?,Missing Letter,clear,owl-en
+which-letters-are-missing-in-rain,6,sentence,Which letters are missing in rain?,Missing Letter,clear,owl-en
+we-want-rain,6,sentence,We want rain.,Missing Letter,clear,owl-en
+which-letters-are-missing-in-night,6,sentence,Which letters are missing in night?,Missing Letter,clear,owl-en
+we-want-night,6,sentence,We want night.,Missing Letter,clear,owl-en
+which-letters-are-missing-in-train,6,sentence,Which letters are missing in train?,Missing Letter,clear,owl-en
+we-want-train,6,sentence,We want train.,Missing Letter,clear,owl-en
+which-letter-is-missing-in-banana,6,sentence,Which letter is missing in banana?,Missing Letter,clear,owl-en
+we-want-banana,6,sentence,We want banana.,Missing Letter,clear,owl-en
+which-letter-is-missing-in-rainbow,6,sentence,Which letter is missing in rainbow?,Missing Letter,clear,owl-en
+which-letter-is-missing-in-elephant,6,sentence,Which letter is missing in elephant?,Missing Letter,clear,owl-en
+we-want-elephant,6,sentence,We want elephant.,Missing Letter,clear,owl-en
+which-letters-are-missing-in-school,6,sentence,Which letters are missing in school?,Missing Letter,clear,owl-en
+which-letter-is-missing-in-monkey,6,sentence,Which letter is missing in monkey?,Missing Letter,clear,owl-en
+we-want-monkey,6,sentence,We want monkey.,Missing Letter,clear,owl-en
+spell-the-word-moon,6,sentence,Spell the word: moon.,Spell the Picture,clear,owl-en
+spell-the-word-coat,6,sentence,Spell the word: coat.,Spell the Picture,clear,owl-en
+spell-the-word-goat,6,sentence,Spell the word: goat.,Spell the Picture,clear,owl-en
+spell-the-word-pencil,6,sentence,Spell the word: pencil.,Spell the Picture,clear,owl-en
+spell-the-word-school,6,sentence,Spell the word: school.,Spell the Picture,clear,owl-en
+spell-the-word-giraffe,6,sentence,Spell the word: giraffe.,Spell the Picture,clear,owl-en
+spell-red,6,sentence,Spell: red.,Spelling Bee,clear,owl-en
+spell-dog,6,sentence,Spell: dog.,Spelling Bee,clear,owl-en
+my-dog-can-run-fast,6,sentence,My dog can run fast.,Spelling Bee,clear,owl-en
+spell-cup,6,sentence,Spell: cup.,Spelling Bee,clear,owl-en
+spell-swim,6,sentence,Spell: swim.,Spelling Bee,clear,owl-en
+fish-can-swim,6,sentence,Fish can swim.,Spelling Bee,clear,owl-en
+spell-king,6,sentence,Spell: king.,Spelling Bee,clear,owl-en
+the-king-has-a-crown,6,sentence,The king has a crown.,Spelling Bee,clear,owl-en
+spell-light,6,sentence,Spell: light.,Spelling Bee,clear,owl-en
+turn-on-the-light,6,sentence,Turn on the light.,Spelling Bee,clear,owl-en
+spell-make,6,sentence,Spell: make.,Spelling Bee,clear,owl-en
+let-us-make-tea,6,sentence,Let us make tea.,Spelling Bee,clear,owl-en
+spell-rope,6,sentence,Spell: rope.,Spelling Bee,clear,owl-en
+jump-over-the-rope,6,sentence,Jump over the rope.,Spelling Bee,clear,owl-en
+spell-were,6,sentence,Spell: were.,Spelling Bee,clear,owl-en
+we-were-late,6,sentence,We were late.,Spelling Bee,clear,owl-en
+spell-jumping,6,sentence,Spell: jumping.,Spelling Bee,clear,owl-en
+i-am-jumping,6,sentence,I am jumping.,Spelling Bee,clear,owl-en
+spell-smiled,6,sentence,Spell: smiled.,Spelling Bee,clear,owl-en
+the-baby-smiled,6,sentence,The baby smiled.,Spelling Bee,clear,owl-en
+spell-shopping,6,sentence,Spell: shopping.,Spelling Bee,clear,owl-en
+mum-went-shopping,6,sentence,Mum went shopping.,Spelling Bee,clear,owl-en
+spell-believe,6,sentence,Spell: believe.,Spelling Bee,clear,owl-en
+i-believe-in-you,6,sentence,I believe in you.,Spelling Bee,clear,owl-en
+i-wash-my-hands,6,sentence,I wash my hands.,Sentence Builder,clear,owl-en
+2-cars,6,sentence,2 cars!,Counting,clear,owl-en
+1-car,6,sentence,1 car!,Counting,clear,owl-en
+1-fish,6,sentence,1 fish!,Counting,clear,owl-en
+2-fish,6,sentence,2 fish!,Counting,clear,owl-en
+1-apple,6,sentence,1 apple!,Counting,clear,owl-en
+3-cars,6,sentence,3 cars!,Counting,clear,owl-en
+4-strawberries,6,sentence,4 strawberries!,Counting,clear,owl-en
+5-strawberries,6,sentence,5 strawberries!,Counting,clear,owl-en

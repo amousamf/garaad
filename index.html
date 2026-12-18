@@ -1180,12 +1180,21 @@ async function speakPart(text, rate, token){
   for(let i=0;i<ss.length;){
     let j=ss.length; while(j>i && !REC_EN.has(recKey(ss.slice(i,j).join(' ')))) j--;
     if(j>i){ steps.push({f:REC_EN.get(recKey(ss.slice(i,j).join(' '))), t:ss.slice(i,j).join(' ')}); i=j; }
-    else { const last=steps[steps.length-1]; if(last && !last.f) last.t+=' '+ss[i]; else steps.push({t:ss[i]}); i++; }
+    else {
+      const items=ss[i].split(',').map(recKey);   // a list like "1, 2, 3" or "Monday, Tuesday" plays each recorded word in turn
+      if(items.length>1 && items.every(x=>REC_EN.has(x))) steps.push({list:items.map(x=>REC_EN.get(x)), t:ss[i]});
+      else { const last=steps[steps.length-1]; if(last && !last.f && !last.list) last.t+=' '+ss[i]; else steps.push({t:ss[i]}); }
+      i++; }
   }
-  if(!steps.some(x=>x.f)) return speakOne(text, rate, token);
+  if(!steps.some(x=>x.f||x.list)) return speakOne(text, rate, token);
   for(let k=0;k<steps.length;k++){
     if(token!==sayToken) return;
-    if(!(steps[k].f && await playClip(steps[k].f, token))) await speakOne(steps[k].t, rate, token);
+    const st=steps[k];
+    if(st.list){
+      let n=0; for(; n<st.list.length; n++){ if(token!==sayToken) return; if(!await playClip(st.list[n], token)) break; if(n<st.list.length-1) await wait(60); }
+      if(n<st.list.length) await speakOne(st.t.split(',').slice(n).join(','), rate, token);
+    }
+    else if(!(st.f && await playClip(st.f, token))) await speakOne(st.t, rate, token);
     if(k<steps.length-1) await wait(150);
   }
 }
@@ -1193,6 +1202,7 @@ loadRecEn();
 /* say(text) or say([part, part, …]) — parts are spoken one by one with a short pause between them */
 let revealing=false;   // true while showing an answer the child did not get: no "Yes!" or "Well done!"
 const PRAISE_START=/^\s*(yes|well done|great|correct|brilliant|good job|you did it)[^.!?]*[.!?]\s*/i;
+/* The child's name is shown on screen but not spoken, so every greeting can use the recorded voice. */
 async function say(parts,opts){
   opts=opts||{}; parts=Array.isArray(parts)?parts:[parts];
   if(revealing) parts=parts.map(p=>typeof p==='string'?p.replace(PRAISE_START,''):p).filter(p=>p!=='');
@@ -3169,7 +3179,7 @@ function startStarting(kind){
   $('pTitle').textContent=ASSESS_NAME[kind];
   $('pText').textContent=ASSESS_NAME[kind];
   $('stage').innerHTML=`<div class="cele">${mascotSVG('happy')}</div><p style="font-size:20px;font-weight:600;text-align:center;margin:0">${kind==='baseline'?`A few questions to find<br>where ${esc(me.name)} should start.`:`A few questions to see<br>how much ${esc(me.name)} has learned.`}</p>`;
-  say(`Hi ${me.name}! Let's start with a few questions.`).then(()=>{ if(placing) placeQ(); });
+  say(`Hi! Let's start with a few questions.`).then(()=>{ if(placing) placeQ(); });
 }
 function finishStarting(){
   const kind=placing.kind||'baseline', hist=placing.hist; placing=null; SCH.assess=null;
@@ -3186,7 +3196,7 @@ function finishStarting(){
   $('result').innerHTML=`<div class="cele">${mascotSVG('cheer')}</div><h2>All done, ${esc(me.name)}!</h2><p>${kind==='baseline'?'Your games are ready.':'Thank you for trying your best.'}</p>
     <div class="placednote">For the teacher: ${right} of ${total} right.${split} ${kind==='baseline'?`${esc(me.name)} starts at <b>level ${start}</b> in each game.`:`Saved as the <b>${ASSESS_NAME[kind].toLowerCase()}</b>.`}</div>
     <div class="btns"><button class="btn primary" id="placedGo">Let's play ▶</button></div>`;
-  say(`Great job, ${me.name}! ${kind==='baseline'?'Your games are ready. ':''}Let's play!`);
+  say(`Great job! ${kind==='baseline'?'Your games are ready. ':''}Let's play!`);
 }
 
 /* ---------- home page doors and the family code ---------- */
@@ -4725,11 +4735,11 @@ function openGames(){
     $('subjTabs').innerHTML='';
     $('gamesSub').innerHTML=`<span class="tag">${grp.label}</span>&nbsp; Your teacher set today's practice.`;
     $('games').innerHTML=card+(isTablet()?`<button class="card game tap" id="tbFinish" style="--acc:#596282"><span class="gicon">✓</span><b>I'm finished</b><small>Back to the class, for the next child</small></button>`:'');
-    if(grp.voice) say(doneToday?`Well done, ${me.name}! You finished today's practice. You can play it again.`:`Hi ${me.name}! Tap start for today's practice.`);
+    if(grp.voice) say(doneToday?`Well done! You finished today's practice. You can play it again.`:`Hi! Tap start for today's practice.`);
     return; }
   const banner = SCH.preview ? `<div class="banner" style="grid-column:1/-1">Preview: try any game to check the questions. Nothing is saved.</div>` : '';
   $('games').innerHTML=banner+'<h2 class="stephead">Start here</h2>'+(eng||me.placement||SCH.cls?card:check+card)+garden+rev+list;
-  if(grp.voice) say(eng?`Hi ${me.name}! Let's learn English. Pick a game.`:`Hi ${me.name}! Tap today's practice, or pick a game.`);
+  if(grp.voice) say(eng?`Hi! Let's learn English. Pick a game.`:`Hi! Tap today's practice, or pick a game.`);
 }
 
 /* ---------- home rows (idea from LogicLike): Start here, then free-choice rows ---------- */
@@ -4759,7 +4769,7 @@ function openGarden(){
       return `<div class="card bed"><h3>${WORLDS[k].name} <span>${have}/${ws.length}</span></h3><div class="plots">${ws.map(([w,e])=>got[w]
         ? `<button class="plot grown tap" data-gword="${esc(w)}" aria-label="${esc(w)}"><span class="pe">${e}</span><span class="pw">${esc(w)}</span></button>`
         : `<span class="plot seed" aria-label="not grown yet"><span class="pe">🌱</span></span>`).join('')}</div></div>`; }).join('');
-  say(n?`Welcome to your garden, ${me.name}! You have ${n} words.`:`This is your word garden, ${me.name}. Learn words to grow flowers!`);
+  say(n?[`Welcome to your garden!`, `You have ${n} words.`]:`This is your word garden. Learn words to grow flowers!`);
 }
 
 /* ---------- levels ---------- */
@@ -5257,7 +5267,7 @@ function finishLevel(){
     show('sDone'); bigCelebration();
     $('result').innerHTML=`<div class="cele">${mascotSVG('cheer')}</div><h2>Review done, ${esc(me.name)}!</h2><p>${right} of ${per} right first time.${left?` ${left} will come back later.`:' All fixed!'}</p>
       ${pb?pb.note:''}<div class="btns">${pb?pb.btns:'<button class="btn primary" id="levelsBtn">Back to games</button>'}</div>`;
-    say(pb?[`Well done, ${me.name}! You fixed ${right} of them.`, pb.say]:`Well done, ${me.name}! You are making very good progress!`);
+    say(pb?[`Well done! You fixed ${right} of them.`, pb.say]:`Well done! You are making very good progress!`);
     return;
   }
   let stars = ratio>=0.99?3 : ratio>=0.7?2 : ratio>=0.5?1 : 0;
@@ -5297,7 +5307,7 @@ function startPlacement(p){
   game='placement'; level=0; plan=[];
   round={game:'placement', level:0, started:Date.now(), items:[], logged:false};
   show('sPlay'); $('qbar').style.width='0%'; $('storyTrack').hidden=true;
-  say(`Hi ${p.name}! Let's play a few warm-up questions.`).then(()=>{ if(placing) placeQ(); });
+  say(`Hi! Let's play a few warm-up questions.`).then(()=>{ if(placing) placeQ(); });
   $('pText').textContent='Warm-up'; $('stage').innerHTML=`<div class="cele">${mascotSVG('happy')}</div><p style="font-size:20px;font-weight:600;text-align:center;margin:0">A few warm-up questions<br>to find the best games for you.</p>`;
 }
 function placeQ(){
@@ -5342,7 +5352,7 @@ function finishPlacement(){
   $('result').innerHTML=`<div class="cele">${mascotSVG('cheer')}</div><h2>All done, ${esc(p.name)}!</h2><p>Your games are ready.</p>
     <div class="placednote">For grown-ups: ${esc(p.name)} will play the <b>${GROUPS[r.band].label.replace('Ages','ages')}</b> games, starting at <b>level ${r.start}</b>. You can change this in the Parent area.</div>
     <div class="btns"><button class="btn primary" id="placedGo">Let's play ▶</button></div>`;
-  say(`Great job, ${p.name}! Your games are ready. Let's play!`);
+  say(`Great job! Your games are ready. Let's play!`);
 }
 
 /* ---------- 60-second challenge ---------- */
